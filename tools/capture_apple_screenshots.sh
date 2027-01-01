@@ -94,6 +94,43 @@ capture_device() {
   xcrun simctl shutdown "$udid" >/dev/null 2>&1 || true
 }
 
+crop_mac_window() {
+  local src="$1"
+  local box
+  box="$(MFB_CROP_PATH="$src" swift -e 'import AppKit
+let path = ProcessInfo.processInfo.environment["MFB_CROP_PATH"] ?? ""
+guard let image = NSImage(contentsOfFile: path),
+      let tiff = image.tiffRepresentation,
+      let rep = NSBitmapImageRep(data: tiff) else { exit(1) }
+let width = rep.pixelsWide
+let height = rep.pixelsHigh
+let top = Int(Double(height) * 0.08)
+let bottom = Int(Double(height) * 0.84)
+var minX = width, minY = height, maxX = 0, maxY = 0
+for screenY in top..<bottom {
+  let bitmapY = height - 1 - screenY
+  for x in 0..<width {
+    guard let color = rep.colorAt(x: x, y: bitmapY) else { continue }
+    if color.brightnessComponent > 0.45 {
+      if x < minX { minX = x }
+      if screenY < minY { minY = screenY }
+      if x > maxX { maxX = x }
+      if screenY > maxY { maxY = screenY }
+    }
+  }
+}
+if maxX > minX && maxY > minY {
+  print("\(minX) \(minY) \(maxX - minX + 1) \(maxY - minY + 1)")
+}' 2>/dev/null || true)"
+  if [ -n "$box" ]; then
+    # sips cropOffset is y x from the top-left? Use sips -c height width after offset.
+    local x y w h
+    read -r x y w h <<< "$box"
+    sips -c "$h" "$w" --cropOffset "$y" "$x" "$src" >/dev/null || true
+    log "CROPPED $src $box"
+  fi
+}
+
 capture_mac() {
   local app="$1"
   xattr -cr "$app" >/dev/null 2>&1 || true
@@ -127,8 +164,9 @@ for window in info {
     if [ -n "$wid" ]; then
       screencapture -l "$wid" -x "$dest" || screencapture -x "$dest"
     else
-      log "Mac window id missing for $scene; capturing the screen."
+      log "Mac window id missing for $scene; capturing the screen and cropping to the app window."
       screencapture -x "$dest"
+      crop_mac_window "$dest"
     fi
     sips -Z 1280 "$dest" >/dev/null
     sips -p 800 1280 --padColor 3A2720 "$dest" >/dev/null
