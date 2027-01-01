@@ -1,0 +1,1154 @@
+{
+  "planId": "guided-gift",
+  "title": "The Gift We Keep Trying to Own",
+  "subtitle": "An 18-session guided study across Scripture",
+  "category": "guided-studies",
+  "order": 2,
+  "advanced": false,
+  "optional": false,
+  "description": "An 18-session guided study across the whole Bible: God gives life so that creation may live with him; humanity repeatedly turns that gift into something to possess and control; and God acts to restore communion through covenant, judgment, mercy, and the self-giving death and resurrection of Jesus Christ.",
+  "howToUse": "Read the passages in order directly in the Miller Family Bible, pause to consider the connection, work through the discussion questions, and test the theme against the challenging passage where included. Expect about 15–25 minutes per session.",
+  "scriptureMode": "dynamic-reference",
+  "sessions": [
+    {
+      "session": 1,
+      "title": "Already given, already keepers",
+      "focus": "Before anything is grasped, life and likeness are given — and keeping is the first calling.",
+      "passages": [
+        {
+          "reference": "Genesis 1:26-31",
+          "book": "Genesis",
+          "bookId": 1,
+          "chapter": 1,
+          "verseStart": 26,
+          "verseEnd": 31
+        },
+        {
+          "reference": "Genesis 2:15",
+          "book": "Genesis",
+          "bookId": 1,
+          "chapter": 2,
+          "verseStart": 15,
+          "verseEnd": 15
+        },
+        {
+          "reference": "Genesis 3:5-6",
+          "book": "Genesis",
+          "bookId": 1,
+          "chapter": 3,
+          "verseStart": 5,
+          "verseEnd": 6
+        },
+        {
+          "reference": "Genesis 4:9-10",
+          "book": "Genesis",
+          "bookId": 1,
+          "chapter": 4,
+          "verseStart": 9,
+          "verseEnd": 10
+        }
+      ],
+      "connection": "This session begins with what is already true: humanity is made in God's image and placed in a good world, then set in the garden to work and keep it. He points out that the Hebrew word for keeping in Genesis 2:15 is the same root Cain uses when he asks whether he is his brother's keeper. Here, the problem in Genesis 3 is not curiosity or ambition as such, but mistrust that turns a generous gift into something to take — and the fracture quickly reaches brother and ground.",
+      "questions": [
+        "What has God already given in Genesis 1-2 before any boundary is mentioned?",
+        "Where do you hear the word 'keep' change its meaning between the garden and Cain's question?",
+        "What is the difference, in these passages, between receiving likeness and trying to seize it?"
+      ],
+      "testItHardest": null,
+      "closing": "Giver of life, teach me to receive what you have given and to keep what you have entrusted to me."
+    },
+    {
+      "session": 2,
+      "title": "A name given, not seized",
+      "focus": "Greatness grasped to secure ourselves is set beside greatness given to bless others.",
+      "passages": [
+        {
+          "reference": "Genesis 11:4",
+          "book": "Genesis",
+          "bookId": 1,
+          "chapter": 11,
+          "verseStart": 4,
+          "verseEnd": 4
+        },
+        {
+          "reference": "Genesis 12:2-3",
+          "book": "Genesis",
+          "bookId": 1,
+          "chapter": 12,
+          "verseStart": 2,
+          "verseEnd": 3
+        },
+        {
+          "reference": "Deuteronomy 8:10-18",
+          "book": "Deuteronomy",
+          "bookId": 5,
+          "chapter": 8,
+          "verseStart": 10,
+          "verseEnd": 18
+        },
+        {
+          "reference": "2 Peter 1:4",
+          "book": "2 Peter",
+          "bookId": 61,
+          "chapter": 1,
+          "verseStart": 4,
+          "verseEnd": 4
+        }
+      ],
+      "connection": "This session pairs Babel, which wants to make a name for itself, with God's promise to make Abram's name great so that he can be a blessing; the same Hebrew word for 'name' links them. Deuteronomy then warns a prosperous people not to credit their own power for wealth, since even the capacity to produce it is received. Notice also the far end of the arc: in 2 Peter, sharing in the divine nature is granted through God's promises, not taken.",
+      "questions": [
+        "What is each group in Genesis 11 and 12 trying to secure, and for whom?",
+        "In Deuteronomy 8, what exactly does forgetting look like — and what does it lead people to say about themselves?",
+        "How does 2 Peter 1:4 change the way you hear the temptation in Genesis 3?"
+      ],
+      "testItHardest": {
+        "reference": "Genesis 47:13-26",
+        "book": "Genesis",
+        "bookId": 1,
+        "chapter": 47,
+        "verseStart": 13,
+        "verseEnd": 26,
+        "note": "Consider to test this reading against Joseph, who refuses vengeance in Genesis 50 yet earlier consolidates land and labor under Pharaoh during famine. The Egyptians describe their survival with gratitude, and this study notes the narrative gives no simple modern political verdict — both passages must be held together."
+      },
+      "closing": "Lord, make whatever name or strength I have a means of blessing, not a wall to hide behind."
+    },
+    {
+      "session": 3,
+      "title": "The king who must not take: Law and warning",
+      "focus": "Israel's law restrains the king from hoarding power, and Samuel warns what happens when a ruler takes instead of serves.",
+      "passages": [
+        {
+          "reference": "Deuteronomy 17:14-20",
+          "book": "Deuteronomy",
+          "bookId": 5,
+          "chapter": 17,
+          "verseStart": 14,
+          "verseEnd": 20
+        },
+        {
+          "reference": "1 Samuel 8:11-18",
+          "book": "1 Samuel",
+          "bookId": 9,
+          "chapter": 8,
+          "verseStart": 11,
+          "verseEnd": 18
+        }
+      ],
+      "connection": "Set the law of kingship in Deuteronomy 17 — no accumulating horses, wives, or riches, and no heart lifted above brothers — beside Samuel's warning about a king who will repeatedly take. God's design for leadership is stewardship under his word, not ownership of people.",
+      "questions": [
+        "Which specific accumulations does Deuteronomy forbid the king, and what inner change are they meant to prevent?",
+        "How many times does Samuel's king 'take' — and who ends up serving whom?"
+      ],
+      "testItHardest": {
+        "reference": "Judges 8:22-27",
+        "book": "Judges",
+        "bookId": 7,
+        "chapter": 8,
+        "verseStart": 22,
+        "verseEnd": 27,
+        "note": "This passage shows Gideon as an ambiguous hero: he refuses royal office, yet the gold he collects becomes a snare. A pattern, may expose tensions in people that no single character fully resolves."
+      },
+      "closing": "God of heaven, keep my heart from rising above my brothers and sisters."
+    },
+    {
+      "session": 4,
+      "title": "The king who must not take: Solomon and Nebuchadnezzar",
+      "focus": "Even great wisdom and splendor curdle into self-credit when rulers forget that everything they hold is a gift.",
+      "passages": [
+        {
+          "reference": "1 Kings 10:14-29",
+          "book": "1 Kings",
+          "bookId": 11,
+          "chapter": 10,
+          "verseStart": 14,
+          "verseEnd": 29
+        },
+        {
+          "reference": "1 Kings 11:1-8",
+          "book": "1 Kings",
+          "bookId": 11,
+          "chapter": 11,
+          "verseStart": 1,
+          "verseEnd": 8
+        },
+        {
+          "reference": "Daniel 4:27-37",
+          "book": "Daniel",
+          "bookId": 27,
+          "chapter": 4,
+          "verseStart": 27,
+          "verseEnd": 37
+        }
+      ],
+      "connection": "Solomon genuinely received wisdom from God, yet came to accumulate the very wealth, horses, and alliances Deuteronomy warned against. Nebuchadnezzar's boast in Daniel 4 shows the same temptation in a Gentile empire — and how God humbles pride to restore true sight.",
+      "questions": [
+        "What is similar in Solomon's story and Nebuchadnezzar's boast, and what is different in how each ends?",
+        "Where do you see the subtle shift from receiving a blessing gratefully to claiming credit for it?"
+      ],
+      "testItHardest": null,
+      "closing": "Lord, keep us from mistaking your gifts for our own greatness. Give us humble hearts that steward what you entrust to us for the good of others. Amen."
+    },
+    {
+      "session": 5,
+      "title": "All things in his hands — and a towel",
+      "focus": "This session places Jesus washing feet, with full knowledge of his authority, at the center of the Bible's test of power.",
+      "passages": [
+        {
+          "reference": "Psalms 72:1-14",
+          "book": "Psalms",
+          "bookId": 19,
+          "chapter": 72,
+          "verseStart": 1,
+          "verseEnd": 14
+        },
+        {
+          "reference": "Isaiah 11:1-9",
+          "book": "Isaiah",
+          "bookId": 23,
+          "chapter": 11,
+          "verseStart": 1,
+          "verseEnd": 9
+        },
+        {
+          "reference": "Mark 10:42-45",
+          "book": "Mark",
+          "bookId": 41,
+          "chapter": 10,
+          "verseStart": 42,
+          "verseEnd": 45
+        },
+        {
+          "reference": "John 13:3-5",
+          "book": "John",
+          "bookId": 43,
+          "chapter": 13,
+          "verseStart": 3,
+          "verseEnd": 5
+        }
+      ],
+      "connection": "this study notes that if he had to choose one scene for the center of this study, it would be John 13:3-5: Jesus knows the Father has given all things into his hands, and the next thing he does is take a towel. The footwashing happens not from lack of authority but in full knowledge of it. Read beside Psalm 72 and Isaiah 11, where the true ruler is measured by rescue of those who cannot rescue themselves, and beside Mark 10, where the Son of Man serves and gives his life as a ransom, Scripture presents one coherent vision of what authority is for.",
+      "questions": [
+        "In Psalm 72 and Isaiah 11, how would you tell whether a ruler is ruling well? Who benefits first?",
+        "What does John tell you Jesus knows in John 13:3 before he picks up the towel — and why might that order matter?",
+        "Where does Mark 10 place ambition: is Jesus abolishing greatness, or redefining it?"
+      ],
+      "testItHardest": {
+        "reference": "Romans 3:21-26",
+        "book": "Romans",
+        "bookId": 45,
+        "chapter": 3,
+        "verseStart": 21,
+        "verseEnd": 26,
+        "note": "Notice this is more than an ethical example: the cross deals with sin and reconciles enemies, and resurrection overcomes death. A reading that kept only the towel and lost the saving death would, in his words, fail to account for the Gospels and Romans."
+      },
+      "closing": "Lord Jesus, you who hold all things, teach my hands the towel as well as the task."
+    },
+    {
+      "session": 6,
+      "title": "Not grasping, and exalted by God",
+      "focus": "Christ does not exploit equality with God, but takes a servant's form — and exaltation, when it comes, is given.",
+      "passages": [
+        {
+          "reference": "John 17:2-3",
+          "book": "John",
+          "bookId": 43,
+          "chapter": 17,
+          "verseStart": 2,
+          "verseEnd": 3
+        },
+        {
+          "reference": "Philippians 2:5-11",
+          "book": "Philippians",
+          "bookId": 50,
+          "chapter": 2,
+          "verseStart": 5,
+          "verseEnd": 11
+        },
+        {
+          "reference": "1 Peter 5:2-4",
+          "book": "1 Peter",
+          "bookId": 60,
+          "chapter": 5,
+          "verseStart": 2,
+          "verseEnd": 4
+        },
+        {
+          "reference": "Revelation 5:5-10",
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 5,
+          "verseStart": 5,
+          "verseEnd": 10
+        }
+      ],
+      "connection": "This session reads Philippians 2 as the reverse of grasping: Christ does not treat equality with God as something to seize or exploit, takes a servant's form, obeys to death, and receives exaltation from God. He is candid that the Adam/Christ link here is a plausible thematic reading rather than an explicit quotation, and that the key Greek word is disputed — the larger movement, he says, is clear. The same shape appears in John 17, where authority over all flesh is given so that Jesus may give eternal life, in 1 Peter's non-domineering shepherds, and in Revelation, where the announced Lion is seen as a Lamb standing as slain.",
+      "questions": [
+        "Trace the verbs in Philippians 2: what does Christ refuse, what does he take, and what does God then do?",
+        "In John 17:2-3, what is authority for, and how is eternal life defined?",
+        "What do you actually see in Revelation 5 when you expect a Lion — and what does the Lamb then receive?"
+      ],
+      "testItHardest": {
+        "reference": "Ephesians 2:8-10",
+        "book": "Ephesians",
+        "bookId": 49,
+        "chapter": 2,
+        "verseStart": 8,
+        "verseEnd": 10,
+        "note": "The test here is grace: good deeds do not purchase salvation. They are, he says, the fruit of a gift — service follows receiving, it does not buy it."
+      },
+      "closing": "Father, let me hold whatever I have been given the way your Son held his: open-handed, for others."
+    },
+    {
+      "session": 7,
+      "title": "Remember you were slaves",
+      "focus": "In the Torah, remembering deliverance becomes rest, open hands, and harvest left for the vulnerable.",
+      "passages": [
+        {
+          "reference": "Exodus 20:8-11",
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 20,
+          "verseStart": 8,
+          "verseEnd": 11
+        },
+        {
+          "reference": "Exodus 22:21-27",
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 22,
+          "verseStart": 21,
+          "verseEnd": 27
+        },
+        {
+          "reference": "Leviticus 25:23",
+          "book": "Leviticus",
+          "bookId": 3,
+          "chapter": 25,
+          "verseStart": 23,
+          "verseEnd": 23
+        },
+        {
+          "reference": "Deuteronomy 5:12-15",
+          "book": "Deuteronomy",
+          "bookId": 5,
+          "chapter": 5,
+          "verseStart": 12,
+          "verseEnd": 15
+        },
+        {
+          "reference": "Deuteronomy 15:7-15",
+          "book": "Deuteronomy",
+          "bookId": 5,
+          "chapter": 15,
+          "verseStart": 7,
+          "verseEnd": 15
+        },
+        {
+          "reference": "Deuteronomy 24:17-22",
+          "book": "Deuteronomy",
+          "bookId": 5,
+          "chapter": 24,
+          "verseStart": 17,
+          "verseEnd": 22
+        }
+      ],
+      "connection": "This study suggests that the exodus is not complete if the rescued become Pharaoh: the Torah spends enormous effort teaching freed people how not to reproduce Egypt. Sabbath is grounded both in creation and in the memory of slavery, so servants rest too; treatment of foreigners, release of servants, and gleanings left in the field are all tied to remembering. Even landowners are sojourners with God, since the land is his. Memory, is not mere recall — it becomes calendars, wages, rest, harvests, debt, and hospitality.",
+      "questions": [
+        "Compare the two reasons given for Sabbath in Exodus 20 and Deuteronomy 5. Who is protected by each?",
+        "How often do these laws say 'remember' — and what concrete action does remembering produce each time?",
+        "What changes if the land, and everything on it, ultimately belongs to God rather than to its current holder?"
+      ],
+      "testItHardest": {
+        "reference": "Leviticus 25:44-46",
+        "book": "Leviticus",
+        "bookId": 3,
+        "chapter": 25,
+        "verseStart": 44,
+        "verseEnd": 46,
+        "note": "Scripture does not hide this: the same chapter that calls Israel sojourners with God permits perpetual possession of foreign slaves, and Deuteronomy's liberation provisions are not identical in reach. He calls this a genuine moral and historical tension that cannot be resolved by calling the ancient legal Scripture abolitionist."
+      },
+      "closing": "God who brought your people out, keep my memory of mercy stronger than my comfort."
+    },
+    {
+      "session": 8,
+      "title": "When the rescued rebuild Egypt: Debt and mercy",
+      "focus": "Communities that have received mercy can still re-enslave and refuse to forgive — and Scripture names that failure plainly.",
+      "passages": [
+        {
+          "reference": "Nehemiah 5:1-13",
+          "book": "Nehemiah",
+          "bookId": 16,
+          "chapter": 5,
+          "verseStart": 1,
+          "verseEnd": 13
+        },
+        {
+          "reference": "Matthew 18:23-35",
+          "book": "Matthew",
+          "bookId": 40,
+          "chapter": 18,
+          "verseStart": 23,
+          "verseEnd": 35
+        }
+      ],
+      "connection": "Nehemiah 5 records a striking act of self-criticism: a people released from exile is enslaving its own brothers through debt, and Nehemiah demands restoration. Set beside it Jesus' parable of the servant whose huge debt is canceled and who then chokes a fellow servant over a small sum.",
+      "questions": [
+        "In Nehemiah 5, what exactly has the community done, and what does Nehemiah make them give back?",
+        "In Matthew 18, is the servant's failure that he misunderstood the size of his debt, or something else?"
+      ],
+      "testItHardest": null,
+      "closing": "Lord, when we have been forgiven much, keep us from demanding harshly from others. Teach us to pass on the mercy we have received. Amen."
+    },
+    {
+      "session": 9,
+      "title": "When the rescued rebuild Egypt: Freedom to serve",
+      "focus": "Remembering the grace that rescued us turns freedom from a tool of domination into loving service.",
+      "passages": [
+        {
+          "reference": "Galatians 5:13",
+          "book": "Galatians",
+          "bookId": 48,
+          "chapter": 5,
+          "verseStart": 13,
+          "verseEnd": 13
+        },
+        {
+          "reference": "Ephesians 2:11-22",
+          "book": "Ephesians",
+          "bookId": 49,
+          "chapter": 2,
+          "verseStart": 11,
+          "verseEnd": 22
+        },
+        {
+          "reference": "Titus 3:3-8",
+          "book": "Titus",
+          "bookId": 56,
+          "chapter": 3,
+          "verseStart": 3,
+          "verseEnd": 8
+        }
+      ],
+      "connection": "Paul calls believers to remember who they were before grace — alienated, powerless, rescued solely by God's mercy — so that freedom in Christ becomes mutual service rather than a new hierarchy.",
+      "questions": [
+        "What do Ephesians 2 and Titus 3 ask believers to remember before they talk about good works?",
+        "How does Philemon 1:8-17 challenge believers to treat every brother and sister in Christ?"
+      ],
+      "testItHardest": {
+        "reference": "Philemon 1:8-17",
+        "book": "Philemon",
+        "bookId": 57,
+        "chapter": 1,
+        "verseStart": 8,
+        "verseEnd": 17,
+        "note": "Notice that Philemon reimagines an enslaved person as a beloved brother, yet does not explicitly abolish slavery. Readers are invited not to ignore that continuing context, even while hearing the appeal grounded in love rather than compulsion."
+      },
+      "closing": "Merciful God, let the mercy I have received decide how I treat the next person who owes me anything."
+    },
+    {
+      "session": 10,
+      "title": "Is not this to know me?",
+      "focus": "Jeremiah ties knowing God to defending the poor; John ties eternal life to knowing the Father and the Son.",
+      "passages": [
+        {
+          "reference": "Isaiah 58:6-10",
+          "book": "Isaiah",
+          "bookId": 23,
+          "chapter": 58,
+          "verseStart": 6,
+          "verseEnd": 10
+        },
+        {
+          "reference": "Jeremiah 22:13-17",
+          "book": "Jeremiah",
+          "bookId": 24,
+          "chapter": 22,
+          "verseStart": 13,
+          "verseEnd": 17
+        },
+        {
+          "reference": "Hosea 6:6",
+          "book": "Hosea",
+          "bookId": 28,
+          "chapter": 6,
+          "verseStart": 6,
+          "verseEnd": 6
+        },
+        {
+          "reference": "John 17:3",
+          "book": "John",
+          "bookId": 43,
+          "chapter": 17,
+          "verseStart": 3,
+          "verseEnd": 3
+        },
+        {
+          "reference": "1 John 4:7-21",
+          "book": "1 John",
+          "bookId": 62,
+          "chapter": 4,
+          "verseStart": 7,
+          "verseEnd": 21
+        }
+      ],
+      "connection": "this session lingers over Jeremiah 22, where a ruler building with unpaid labor is contrasted with a father who defended the poor and needy, and God asks, 'Is not this to know me?' Set beside John 17:3, where eternal life is knowing the Father and the Son, and beside Hosea, Isaiah 58, and 1 this session, a pattern forms: knowing God is not mere information, nor is it reduced to charity, but a gap keeps appearing between accurate religious speech and actual acquaintance with the God described. In 1 this session, Notice, loving the visible brother and receiving God's prior love cannot be separated — and God sending the Son as atoning sacrifice stands behind both.",
+      "questions": [
+        "What does the father in Jeremiah 22 actually do, and what does God call it?",
+        "How does Isaiah 58 describe the fast God chooses? Who eats, who is housed, who is freed?",
+        "In 1 John 4, what test does the writer give for a claim to love God — and what came first, our love or God's?"
+      ],
+      "testItHardest": null,
+      "closing": "God, let knowing you make me the kind of person who notices who is being left unpaid and unseen."
+    },
+    {
+      "session": 11,
+      "title": "The mercy we would rather ration",
+      "focus": "Jonah's theology is accurate — and that is exactly why he ran.",
+      "passages": [
+        {
+          "reference": "Exodus 34:6-7",
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 34,
+          "verseStart": 6,
+          "verseEnd": 7
+        },
+        {
+          "reference": "Joel 2:12-13",
+          "book": "Joel",
+          "bookId": 29,
+          "chapter": 2,
+          "verseStart": 12,
+          "verseEnd": 13
+        },
+        {
+          "reference": "Jonah 4:1-11",
+          "book": "Jonah",
+          "bookId": 32,
+          "chapter": 4,
+          "verseStart": 1,
+          "verseEnd": 11
+        },
+        {
+          "reference": "Nahum 1:3",
+          "book": "Nahum",
+          "bookId": 34,
+          "chapter": 1,
+          "verseStart": 3,
+          "verseEnd": 3
+        },
+        {
+          "reference": "James 1:22-27",
+          "book": "James",
+          "bookId": 59,
+          "chapter": 1,
+          "verseStart": 22,
+          "verseEnd": 27
+        },
+        {
+          "reference": "James 3:13-18",
+          "book": "James",
+          "bookId": 59,
+          "chapter": 3,
+          "verseStart": 13,
+          "verseEnd": 18
+        },
+        {
+          "reference": "Ruth 1:16",
+          "book": "Ruth",
+          "bookId": 8,
+          "chapter": 1,
+          "verseStart": 16,
+          "verseEnd": 16
+        },
+        {
+          "reference": "Isaiah 56:6-7",
+          "book": "Isaiah",
+          "bookId": 23,
+          "chapter": 56,
+          "verseStart": 6,
+          "verseEnd": 7
+        }
+      ],
+      "connection": "Jonah is both beautiful and uncomfortable: Jonah knows God is gracious, compassionate, and slow to anger, and flees precisely because that mercy might reach Nineveh. The same divine self-description from Exodus 34 becomes, in Joel, a reason to return; in Jonah, a stumbling block; in Nahum, assurance that a violent oppressor will face judgment. Mercy is not indifference to evil, and justice is not permission to enjoy another's destruction. James adds the companion warning: hearing without doing, and wisdom driven by envy, turn knowledge into a possession for ranking oneself.",
+      "questions": [
+        "Compare how Exodus 34, Joel 2, Jonah 4, and Nahum 1 each use God's slowness to anger. What is each writer hoping for?",
+        "What reason does Jonah himself give for fleeing — and what does God's final question include that Jonah had not considered?",
+        "In James 3, how can you tell the two kinds of wisdom apart by their fruit?"
+      ],
+      "testItHardest": {
+        "reference": "Ezra 10:10-12",
+        "book": "Ezra",
+        "bookId": 15,
+        "chapter": 10,
+        "verseStart": 10,
+        "verseEnd": 12,
+        "note": "This session sets Ruth's incorporation and Isaiah 56's invitation in genuine tension with the separations of Ezra 10, whose context centers on covenant identity. He says such texts demand separate treatment, not selective quotation."
+      },
+      "closing": "Slow-to-anger God, widen my heart where I would rather keep your mercy rationed."
+    },
+    {
+      "session": 12,
+      "title": "A cry that travels",
+      "focus": "Blood, groaning, stones, and withheld wages all find a voice — and God hears.",
+      "passages": [
+        {
+          "reference": "Genesis 4:10",
+          "book": "Genesis",
+          "bookId": 1,
+          "chapter": 4,
+          "verseStart": 10,
+          "verseEnd": 10
+        },
+        {
+          "reference": "Exodus 2:23-25",
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 2,
+          "verseStart": 23,
+          "verseEnd": 25
+        },
+        {
+          "reference": "Exodus 3:7-12",
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 3,
+          "verseStart": 7,
+          "verseEnd": 12
+        },
+        {
+          "reference": "Habakkuk 2:6-12",
+          "book": "Habakkuk",
+          "bookId": 35,
+          "chapter": 2,
+          "verseStart": 6,
+          "verseEnd": 12
+        },
+        {
+          "reference": "James 5:1-6",
+          "book": "James",
+          "bookId": 59,
+          "chapter": 5,
+          "verseStart": 1,
+          "verseEnd": 6
+        }
+      ],
+      "connection": "This session traces a voice that the powerful can otherwise ignore: Abel's blood crying from the ground, Israel groaning in Egypt while God hears, remembers, sees, and knows, the stone crying from the wall of a city built by injustice, and withheld wages crying out in James. He is careful to say these are not all quotations of one earlier verse, but variations on a recurring image — injustice leaves testimony even when the victim is silenced or absent. And in Exodus, hearing leads to God coming down to deliver and promising his presence.",
+      "questions": [
+        "List what God does in Exodus 2:23-25 before he speaks to Moses. Which verb surprises you most?",
+        "In Habakkuk 2 and James 5, what inanimate things are given a voice, and what have they witnessed?",
+        "Who in these passages cannot make themselves heard by human courts — and who hears them anyway?"
+      ],
+      "testItHardest": {
+        "reference": "Habakkuk 1:2-4",
+        "book": "Habakkuk",
+        "bookId": 35,
+        "chapter": 1,
+        "verseStart": 2,
+        "verseEnd": 4,
+        "note": "Notice the Bible refuses to pretend every cry gets a visible answer at once: Habakkuk asks how long he will cry without apparent intervention. The pattern must make room for that question, not silence it."
+      },
+      "closing": "God who hears, give me ears for the cries I could most easily walk past."
+    },
+    {
+      "session": 13,
+      "title": "How long — and tears wiped away",
+      "focus": "Lament is allowed to be lament, even inside a story that ends with crying abolished.",
+      "passages": [
+        {
+          "reference": "Psalms 22:1",
+          "book": "Psalms",
+          "bookId": 19,
+          "chapter": 22,
+          "verseStart": 1,
+          "verseEnd": 1
+        },
+        {
+          "reference": "Lamentations 2:18-19",
+          "book": "Lamentations",
+          "bookId": 25,
+          "chapter": 2,
+          "verseStart": 18,
+          "verseEnd": 19
+        },
+        {
+          "reference": "Mark 15:34",
+          "book": "Mark",
+          "bookId": 41,
+          "chapter": 15,
+          "verseStart": 34,
+          "verseEnd": 34
+        },
+        {
+          "reference": "Hebrews 2:14-18",
+          "book": "Hebrews",
+          "bookId": 58,
+          "chapter": 2,
+          "verseStart": 14,
+          "verseEnd": 18
+        },
+        {
+          "reference": "Revelation 6:9-11",
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 6,
+          "verseStart": 9,
+          "verseEnd": 11
+        },
+        {
+          "reference": "Revelation 21:4",
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 21,
+          "verseStart": 4,
+          "verseEnd": 4
+        }
+      ],
+      "connection": "Scripture will not let the cry be tidied up: Psalm 22 begins in abandonment, Habakkuk asks how long, Lamentations weeps over starving children, and Revelation's slain witnesses must wait. In the Christian narrative, he says, God does not remain a distant auditor — Jesus cries the opening of Psalm 22 on the cross, and Hebrews ties his shared flesh, death, and suffering to liberation and merciful priesthood. Revelation 21:4 then presents death, mourning, crying, and pain abolished: the cry is finally answered, because sufferers mattered to God even when the world denied them a voice.",
+      "questions": [
+        "What is actually being asked for in Lamentations 2 and Revelation 6 — and what answer is given, or delayed?",
+        "What does it mean that Jesus' cry in Mark 15:34 is a quotation of Psalm 22's opening line?",
+        "In Hebrews 2, what does Jesus share with those he helps, and what does that sharing accomplish?"
+      ],
+      "testItHardest": {
+        "reference": "Job 21:7-13",
+        "book": "Job",
+        "bookId": 18,
+        "chapter": 21,
+        "verseStart": 7,
+        "verseEnd": 13,
+        "note": "Job resists neat explanations: the wicked can prosper, and the speeches of Job's friends do not settle suffering. He warns against telling the bereaved their pain is necessary for a grand narrative, or that faith guarantees immediate deliverance."
+      },
+      "closing": "God of the psalmist's cry, hold my unanswered questions and my hope in the same hands.",
+      "interpretationNote": ", held with lament"
+    },
+    {
+      "session": 14,
+      "title": "Gifts are not private monopolies",
+      "focus": "Moses, Jesus, and Peter each refuse to treat God's gift as their group's exclusive property.",
+      "passages": [
+        {
+          "reference": "Numbers 11:24-29",
+          "book": "Numbers",
+          "bookId": 4,
+          "chapter": 11,
+          "verseStart": 24,
+          "verseEnd": 29
+        },
+        {
+          "reference": "Joel 2:28-29",
+          "book": "Joel",
+          "bookId": 29,
+          "chapter": 2,
+          "verseStart": 28,
+          "verseEnd": 29
+        },
+        {
+          "reference": "Mark 9:38-41",
+          "book": "Mark",
+          "bookId": 41,
+          "chapter": 9,
+          "verseStart": 38,
+          "verseEnd": 41
+        },
+        {
+          "reference": "Acts 2:16-21",
+          "book": "Acts",
+          "bookId": 44,
+          "chapter": 2,
+          "verseStart": 16,
+          "verseEnd": 21
+        },
+        {
+          "reference": "Acts 8:18-23",
+          "book": "Acts",
+          "bookId": 44,
+          "chapter": 8,
+          "verseStart": 18,
+          "verseEnd": 23
+        },
+        {
+          "reference": "Acts 10:44-48",
+          "book": "Acts",
+          "bookId": 44,
+          "chapter": 10,
+          "verseStart": 44,
+          "verseEnd": 48
+        },
+        {
+          "reference": "1 Corinthians 12:12-27",
+          "book": "1 Corinthians",
+          "bookId": 46,
+          "chapter": 12,
+          "verseStart": 12,
+          "verseEnd": 27
+        }
+      ],
+      "connection": "Notice Numbers 11, where Joshua wants Moses to stop two men prophesying outside the expected gathering and Moses wishes all God's people were prophets. Joel imagines the Spirit poured out across age, sex, and standing, and Acts 2 keeps human languages rather than erasing them. The disciples try to stop an outsider acting in Jesus' name and are told not to; Peter must reckon with God giving the Spirit to Gentiles before Peter has approved it. In 1 Corinthians 12, Notice, Paul does not solve rivalry by making everyone the same — the apparently weaker members prove necessary. Simon's attempt to buy the Spirit shows the opposite error: treating gift as commercial privilege.",
+      "questions": [
+        "What is Joshua, and later the disciples, actually worried about — and how do Moses and Jesus answer?",
+        "In Acts 10, what has God already done before Peter finishes speaking, and what question does Peter ask himself?",
+        "In 1 Corinthians 12, which members are called necessary, and what does that do to ranking gifts?"
+      ],
+      "testItHardest": {
+        "reference": "2 John 1:7-11",
+        "book": "2 John",
+        "bookId": 63,
+        "chapter": 1,
+        "verseStart": 7,
+        "verseEnd": 11,
+        "note": "Keep this qualification in mind: Acts and the letters insist on discernment, and 2 This study refuses hospitality that would endorse false teaching. The principle is not that every voice is God's voice, but that being entrusted with a gift is not owning the giver."
+      },
+      "closing": "Spirit of God, keep me from confusing being entrusted with your gift with owning you."
+    },
+    {
+      "session": 15,
+      "title": "The world is not disposable scenery",
+      "focus": "Creation has a relation to God that is not exhausted by its usefulness to us.",
+      "passages": [
+        {
+          "reference": "Genesis 9:8-17",
+          "book": "Genesis",
+          "bookId": 1,
+          "chapter": 9,
+          "verseStart": 8,
+          "verseEnd": 17
+        },
+        {
+          "reference": "Exodus 23:10-12",
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 23,
+          "verseStart": 10,
+          "verseEnd": 12
+        },
+        {
+          "reference": "Job 38:25-27",
+          "book": "Job",
+          "bookId": 18,
+          "chapter": 38,
+          "verseStart": 25,
+          "verseEnd": 27
+        },
+        {
+          "reference": "Job 39:5-8",
+          "book": "Job",
+          "bookId": 18,
+          "chapter": 39,
+          "verseStart": 5,
+          "verseEnd": 8
+        },
+        {
+          "reference": "Psalms 104:24-30",
+          "book": "Psalms",
+          "bookId": 19,
+          "chapter": 104,
+          "verseStart": 24,
+          "verseEnd": 30
+        },
+        {
+          "reference": "Hosea 4:1-3",
+          "book": "Hosea",
+          "bookId": 28,
+          "chapter": 4,
+          "verseStart": 1,
+          "verseEnd": 3
+        },
+        {
+          "reference": "Jonah 4:11",
+          "book": "Jonah",
+          "bookId": 32,
+          "chapter": 4,
+          "verseStart": 11,
+          "verseEnd": 11
+        },
+        {
+          "reference": "Romans 8:18-25",
+          "book": "Romans",
+          "bookId": 45,
+          "chapter": 8,
+          "verseStart": 18,
+          "verseEnd": 25
+        }
+      ],
+      "connection": "Keep in mind that a human-centered reading can turn creation into a stage for our story. Against that he sets the post-flood covenant made with living creatures, fallow land that feeds the poor and wildlife, rain sent on wilderness with no human inhabitant, the wild donkey beyond human labor, creatures depending on God's life-giving spirit, land mourning under human violence, and God's final question to Jonah, which includes Nineveh's animals. Romans 8, he notes, has creation itself groaning in hope of liberation alongside the redemption of human bodies. Salvation, in this reading, is not escape from materiality.",
+      "questions": [
+        "Who is included in the covenant in Genesis 9, and who is rested in Exodus 23?",
+        "In Job 38-39, what does God provide for places and creatures no human uses?",
+        "In Romans 8, what is creation waiting for — and how does that sit beside human hope rather than beneath it?"
+      ],
+      "testItHardest": {
+        "reference": "Isaiah 65:17-25",
+        "book": "Isaiah",
+        "bookId": 23,
+        "chapter": 65,
+        "verseStart": 17,
+        "verseEnd": 25,
+        "note": "Be careful not to flattening the visions: Isaiah's new heavens and earth still depict long mortal life, homes, gardens, and the fruit of labor, while Revelation 21-22 has death itself gone. They should not be treated as identical descriptions."
+      },
+      "closing": "Creator God, teach me to keep your world as something you love, not scenery I use up.",
+      "interpretationNote": "strong textual pattern; stewardship implication interpretive"
+    },
+    {
+      "session": 16,
+      "title": "Love cannot be bought",
+      "focus": "From Job's question to Babylon's cargo list, Scripture refuses to put God — or people — up for sale.",
+      "passages": [
+        {
+          "reference": "Job 1:9",
+          "book": "Job",
+          "bookId": 18,
+          "chapter": 1,
+          "verseStart": 9,
+          "verseEnd": 9
+        },
+        {
+          "reference": "Psalms 50:9-15",
+          "book": "Psalms",
+          "bookId": 19,
+          "chapter": 50,
+          "verseStart": 9,
+          "verseEnd": 15
+        },
+        {
+          "reference": "Song of Solomon 8:6-7",
+          "book": "Song of Solomon",
+          "bookId": 22,
+          "chapter": 8,
+          "verseStart": 6,
+          "verseEnd": 7
+        },
+        {
+          "reference": "Isaiah 55:1-3",
+          "book": "Isaiah",
+          "bookId": 23,
+          "chapter": 55,
+          "verseStart": 1,
+          "verseEnd": 3
+        },
+        {
+          "reference": "Matthew 10:8",
+          "book": "Matthew",
+          "bookId": 40,
+          "chapter": 10,
+          "verseStart": 8,
+          "verseEnd": 8
+        },
+        {
+          "reference": "Acts 17:24-28",
+          "book": "Acts",
+          "bookId": 44,
+          "chapter": 17,
+          "verseStart": 24,
+          "verseEnd": 28
+        },
+        {
+          "reference": "Revelation 18:9-13",
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 18,
+          "verseStart": 9,
+          "verseEnd": 13
+        },
+        {
+          "reference": "Revelation 22:17",
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 22,
+          "verseStart": 17,
+          "verseEnd": 17
+        }
+      ],
+      "connection": "This session begins with the accuser's question in Job: is devotion just a transaction for protection? Psalm 50 and Acts 17 answer that God needs nothing from us — he is the giver of life and breath, not a debtor to be fed. Song of Songs, heard first as human love poetry and not dissolved into allegory, says love cannot be bought; Isaiah invites the thirsty without payment; Jesus says give freely; Revelation ends with water of life given freely. Against all that stands Babylon in Revelation 18, whose long commercial inventory ends, with human bodies and lives — people themselves become purchasable.",
+      "questions": [
+        "What exactly is the accuser claiming about Job in Job 1:9, and what would prove or disprove it?",
+        "In Psalm 50 and Acts 17, what does God say he does not need — and what does he ask for instead?",
+        "Read the cargo list in Revelation 18 slowly. What is listed last, and why might its position matter?"
+      ],
+      "testItHardest": {
+        "reference": "Malachi 3:5-10",
+        "book": "Malachi",
+        "bookId": 39,
+        "chapter": 3,
+        "verseStart": 5,
+        "verseEnd": 10,
+        "note": "Notice that Malachi and other covenant texts do speak of blessing connected with faithfulness; Scripture is not hostile to hope of reward. The target is reducing the relationship to a bargain, not gratitude or expectation."
+      },
+      "closing": "God who cannot be bought, free me from treating you — or anyone — as a transaction."
+    },
+    {
+      "session": 17,
+      "title": "Enough, shared at the table",
+      "focus": "Manna in the wilderness and grace in Christ both ask whether others have enough.",
+      "passages": [
+        {
+          "reference": "Exodus 16:14-30",
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 16,
+          "verseStart": 14,
+          "verseEnd": 30
+        },
+        {
+          "reference": "1 Corinthians 11:20-29",
+          "book": "1 Corinthians",
+          "bookId": 46,
+          "chapter": 11,
+          "verseStart": 20,
+          "verseEnd": 29
+        },
+        {
+          "reference": "2 Corinthians 8:9-15",
+          "book": "2 Corinthians",
+          "bookId": 47,
+          "chapter": 8,
+          "verseStart": 9,
+          "verseEnd": 15
+        },
+        {
+          "reference": "2 Corinthians 9:6-8",
+          "book": "2 Corinthians",
+          "bookId": 47,
+          "chapter": 9,
+          "verseStart": 6,
+          "verseEnd": 8
+        }
+      ],
+      "connection": "This study highlights this one of the clearest bridges between Torah and New Testament life. In 1 Corinthians 11, a meal remembering Christ's gift contradicts itself when one person goes hungry while another has plenty and the needy are shamed. In 2 Corinthians 8, Paul speaks of Christ's grace and the churches' generosity aiming at equality, and explicitly recalls the manna distribution of Exodus 16:18; in chapter 9 he rejects compulsion. The gift of bread and the grace of Christ, are not only topics for contemplation — they give reasons to care whether others have enough.",
+      "questions": [
+        "In Exodus 16, what happens to manna that is hoarded, and what rule governs how much each household gathers?",
+        "What precisely goes wrong at the table in 1 Corinthians 11 — who is shamed, and how?",
+        "How does Paul use the manna story in 2 Corinthians 8, and what does he say giving must not be in chapter 9?"
+      ],
+      "testItHardest": {
+        "reference": "Acts 5:4",
+        "book": "Acts",
+        "bookId": 44,
+        "chapter": 5,
+        "verseStart": 4,
+        "verseEnd": 4,
+        "note": "Notice that Acts 5:4 retains the voluntary character of property decisions. Sharing, in this reading, is the free fruit of grace — not compulsion dressed as generosity."
+      },
+      "closing": "Lord of the table, show me who is going hungry within reach of what I have been given."
+    },
+    {
+      "session": 18,
+      "title": "Dwelling, not merely escape",
+      "focus": "The story that began with a home in God's creation ends with God dwelling with his peoples.",
+      "passages": [
+        {
+          "reference": "Exodus 19:4",
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 19,
+          "verseStart": 4,
+          "verseEnd": 4
+        },
+        {
+          "reference": "Exodus 25:8",
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 25,
+          "verseStart": 8,
+          "verseEnd": 8
+        },
+        {
+          "reference": "Leviticus 26:11-13",
+          "book": "Leviticus",
+          "bookId": 3,
+          "chapter": 26,
+          "verseStart": 11,
+          "verseEnd": 13
+        },
+        {
+          "reference": "Ezekiel 37:26-28",
+          "book": "Ezekiel",
+          "bookId": 26,
+          "chapter": 37,
+          "verseStart": 26,
+          "verseEnd": 28
+        },
+        {
+          "reference": "Ezekiel 47:7-12",
+          "book": "Ezekiel",
+          "bookId": 26,
+          "chapter": 47,
+          "verseStart": 7,
+          "verseEnd": 12
+        },
+        {
+          "reference": "John 1:14",
+          "book": "John",
+          "bookId": 43,
+          "chapter": 1,
+          "verseStart": 14,
+          "verseEnd": 14
+        },
+        {
+          "reference": "John 14:23",
+          "book": "John",
+          "bookId": 43,
+          "chapter": 14,
+          "verseStart": 23,
+          "verseEnd": 23
+        },
+        {
+          "reference": "Ephesians 2:19-22",
+          "book": "Ephesians",
+          "bookId": 49,
+          "chapter": 2,
+          "verseStart": 19,
+          "verseEnd": 22
+        },
+        {
+          "reference": "Revelation 21:3",
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 21,
+          "verseStart": 3,
+          "verseEnd": 3
+        },
+        {
+          "reference": "Revelation 21:22",
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 21,
+          "verseStart": 22,
+          "verseEnd": 22
+        },
+        {
+          "reference": "Revelation 22:1-5",
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 22,
+          "verseStart": 1,
+          "verseEnd": 5
+        },
+        {
+          "reference": "Ezekiel 36:26",
+          "book": "Ezekiel",
+          "bookId": 26,
+          "chapter": 36,
+          "verseStart": 26,
+          "verseEnd": 26
+        }
+      ],
+      "connection": "This study highlights presence the strongest literary thread uniting beginning, middle, and end. God carries Israel out of Egypt and brings them to himself, directs a sanctuary so he may dwell among them, and in Leviticus ties that dwelling to the God who broke their yoke. Ezekiel envisions a new heart, God's dwelling, and a river from the sanctuary bringing healing; John 1:14 uses a word suggesting pitching a tent for the Word's dwelling among humans; Ephesians presents reconciled people as God's dwelling in the Spirit. In Revelation 21-22 there is no temple, because God and the Lamb are its temple, the river and tree return, and God's servants see his face, bear his name, and reign — likeness received, not grasped.",
+      "questions": [
+        "Trace the word 'dwell' through these passages: who moves toward whom, each time?",
+        "What flows from the sanctuary in Ezekiel 47, and where does that river reappear in Revelation 22?",
+        "Compare Genesis 3 with Revelation 22: what was grasped at in the garden, and what is given in the city?"
+      ],
+      "testItHardest": {
+        "reference": "Deuteronomy 7:1-6",
+        "book": "Deuteronomy",
+        "bookId": 5,
+        "chapter": 7,
+        "verseStart": 1,
+        "verseEnd": 6,
+        "note": "This study faces hard texts honestly: commands of destruction in Deuteronomy, Joshua, and 1 Samuel, and judgment in Revelation, remain difficult, and distinguishing divine justice from human grasping does not by itself resolve every ethical problem. He claims no single formula settles them, and the restored city still excludes evil."
+      },
+      "closing": "God who comes to dwell with us, make my life a place where your presence is welcome and your gift is shared."
+    }
+  ]
+}

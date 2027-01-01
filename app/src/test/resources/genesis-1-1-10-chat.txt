@@ -1,0 +1,78 @@
+Genesis 1:1
+Accepted original-language text: בְּרֵאשִׁית בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם וְאֵת הָאָֽרֶץ
+English translation: In the beginning God created the heavens and the earth.
+Notable textual variants: Stable in the Masoretic Text, Samaritan Pentateuch, and major Dead Sea Scrolls (4QGen^b, 4QGen^g). The Septuagint reads ἐν ἀρχῇ ἐποίησεν ὁ θεὸς τὸν οὐρανὸν καὶ τὴν γῆν. No significant early variants alter the sense.
+Parallels: John 1:1–3 ("In the beginning was the Word..."). Hebrews 11:3 ("By faith..."). Colossians 1:16 ("For by him..."). 2 Corinthians 4:6 ("For God, who said, Let light shine..."). 1 John 1:5 ("God is light..."). 2 Peter 3:5 ("By the word of God...").
+Original narrative / historical sense: The verse states that God created the heavens and the earth. It opens the account by naming God as the one who brings the world into being.
+───
+
+Genesis 1:2
+Accepted original-language text: וְהָאָרֶץ הָיְתָה תֹהוּ וָבֹהוּ וְחֹשֶׁךְ עַל־פְּנֵי תְהוֹם וְרוּחַ אֱלֹהִים מְרַחֶפֶת עַל־פְּנֵי הַמָּֽיִם
+English translation: Now the earth was formless and void, and darkness was over the surface of the deep. And the Spirit of God was hovering over the surface of the waters.
+Notable textual variants: The Masoretic Text, Samaritan Pentateuch, and 4QGen^b agree on the wording. No early variant changes the picture of the unformed earth.
+Parallels: Jeremiah 4:23 ("I looked at the earth...").
+Original narrative / historical sense: The verse describes the earth as unordered and dark, with the spirit of God moving over the waters, before the ordered days begin.
+───
+
+Genesis 1:3
+Accepted original-language text: וַיֹּאמֶר אֱלֹהִים יְהִי אוֹר וַֽיְהִי־אֽוֹר
+English translation: And God said, Let there be light, and there was light.
+Notable textual variants: The wording is stable in the Masoretic Text. The Septuagint likewise has God speaking light into being.
+Parallels: 2 Corinthians 4:6 ("Let light shine out of darkness...").
+Original narrative / historical sense: God speaks, and light comes to be. The narrative presents creation as addressed by a word, not as a struggle.
+───
+
+Genesis 1:4
+Accepted original-language text: וַיַּרְא אֱלֹהִים אֶת־הָאוֹר כִּי־טוֹב וַיַּבְדֵּל אֱלֹהִים בֵּין הָאוֹר וּבֵין הַחֹֽשֶׁךְ
+English translation: And God saw that the light was good, and He separated the light from the darkness.
+Notable textual variants: No significant Masoretic or Septuagint variant changes the separation of light and darkness.
+Parallels: John 1:5 ("The light shines in the darkness...").
+Original narrative / historical sense: God judges the light good and separates it from darkness. The story begins to sort the unordered world.
+───
+
+Genesis 1:5
+Accepted original-language text: וַיִּקְרָא אֱלֹהִים לָאוֹר יוֹם וְלַחֹשֶׁךְ קָרָא לָיְלָה וַֽיְהִי־עֶרֶב וַֽיְהִי־בֹקֶר יוֹם אֶחָֽד
+English translation: God called the light day, and the darkness He called night. And there was evening, and there was morning, the first day.
+Notable textual variants: Verse division of the evening and morning is stable. 4QGen^g does not offer a different sense.
+Parallels: Psalm 74:16 ("Yours is the day...").
+Original narrative / historical sense: God names day and night. The first evening and morning close the first day of the account.
+───
+
+Genesis 1:6
+Accepted original-language text: וַיֹּאמֶר אֱלֹהִים יְהִי רָקִיעַ בְּתוֹךְ הַמָּיִם וִיהִי מַבְדִּיל בֵּין מַיִם לָמָֽיִם
+English translation: And God said, Let there be an expanse between the waters, to separate the waters from the waters.
+Notable textual variants: Masoretic Text and Septuagint both have God calling for a firmament. No sense-changing variant.
+Parallels: Psalm 19:1 ("The heavens declare...").
+Original narrative / historical sense: God calls for an expanse in the midst of the waters, a boundary the following verse will say he made.
+───
+
+Genesis 1:7
+Accepted original-language text: וַיַּעַשׂ אֱלֹהִים אֶת־הָרָקִיעַ וַיַּבְדֵּל בֵּין הַמַּיִם אֲשֶׁר מִתַּחַת לָרָקִיעַ וּבֵין הַמַּיִם אֲשֶׁר מֵעַל לָרָקִיעַ וַֽיְהִי־כֵֽן
+English translation: So God made the expanse and separated the waters beneath it from the waters above. And it was so.
+Notable textual variants: The Masoretic Text is stable. The action of separating the waters is the same in the Septuagint.
+Parallels: Psalm 148:4 ("waters above the heavens...").
+Original narrative / historical sense: God makes the expanse and sets the waters below apart from the waters above. The narrator marks that it was so.
+───
+
+Genesis 1:8
+Accepted original-language text: וַיִּקְרָא אֱלֹהִים לָֽרָקִיעַ שָׁמָיִם וַֽיְהִי־עֶרֶב וַֽיְהִי־בֹקֶר יוֹם שֵׁנִֽי
+English translation: God called the expanse sky. And there was evening, and there was morning, the second day.
+Notable textual variants: Naming the firmament heaven is stable across the Masoretic Text and the Septuagint.
+Parallels: Psalm 19:1 ("The heavens declare the glory of God...").
+Original narrative / historical sense: God names the expanse sky, and the second day closes with evening and morning.
+───
+
+Genesis 1:9
+Accepted original-language text: וַיֹּאמֶר אֱלֹהִים יִקָּווּ הַמַּיִם מִתַּחַת הַשָּׁמַיִם אֶל־מָקוֹם אֶחָד וְתֵרָאֶה הַיַּבָּשָׁה וַֽיְהִי־כֵֽן
+English translation: And God said, Let the waters under the sky be gathered into one place, so that the dry land may appear. And it was so.
+Notable textual variants: The gathering of the waters is stable in the Masoretic Text. No Qumran reading changes the sense.
+Parallels: Psalm 33:7 ("He gathers the waters...").
+Original narrative / historical sense: God gathers the waters so dry land can appear. The command and its fulfillment are both stated.
+───
+
+Genesis 1:10
+Accepted original-language text: וַיִּקְרָא אֱלֹהִים לַיַּבָּשָׁה אֶרֶץ וּלְמִקְוֵה הַמַּיִם קָרָא יַמִּים וַיַּרְא אֱלֹהִים כִּי־טֽוֹב
+English translation: God called the dry land earth, and the gathering of waters He called seas. And God saw that it was good.
+Notable textual variants: The naming of earth and seas is stable in the Masoretic Text and the major scrolls.
+Parallels: Psalm 95:5 ("The sea is his...").
+Original narrative / historical sense: God names the dry land earth and the gathered waters seas, and sees that this ordering is good.

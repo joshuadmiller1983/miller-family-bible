@@ -1,0 +1,693 @@
+{
+  "planId": "guided-nations",
+  "title": "God and the Nations",
+  "subtitle": "A 10-session advanced optional study",
+  "category": "guided-studies",
+  "order": 3,
+  "advanced": true,
+  "optional": true,
+  "description": "An optional advanced study tracing how Scripture moves from nations apportioned under God's sovereignty to all nations gathered and healed under the reign of Christ. Note on interpretation: Christians hold different views on passages like Deuteronomy 32:8, Psalm 82, and Daniel 10 (whether they describe a heavenly assembly of spiritual powers or human rulers and judges). This study explores the spiritual-powers reading while keeping alternative views visible and avoiding speculative territory-by-territory claims or treating any human people group as demonic.",
+  "howToUse": "Recommended after completing one of the core guided studies. Read the passages directly in the Miller Family Bible, weigh the connections carefully against the text itself, and note where Christians legitimately interpret unseen-realm passages differently. Expect about 15–25 minutes per session.",
+  "scriptureMode": "dynamic-reference",
+  "sessions": [
+    {
+      "session": 1,
+      "title": "A Heavenly Assembly, and Nations Apportioned",
+      "focus": "Scripture pictures a heavenly assembly under the Most High, and nations whose borders and inheritance are in God's hands.",
+      "passages": [
+        {
+          "reference": "1 Kings 22:19-23",
+          "book": "1 Kings",
+          "bookId": 11,
+          "chapter": 22,
+          "verseStart": 19,
+          "verseEnd": 23
+        },
+        {
+          "reference": "Job 1:6-12",
+          "book": "Job",
+          "bookId": 18,
+          "chapter": 1,
+          "verseStart": 6,
+          "verseEnd": 12
+        },
+        {
+          "reference": "Psalms 89:5-7",
+          "book": "Psalms",
+          "bookId": 19,
+          "chapter": 89,
+          "verseStart": 5,
+          "verseEnd": 7
+        },
+        {
+          "reference": "Genesis 10:5",
+          "book": "Genesis",
+          "bookId": 1,
+          "chapter": 10,
+          "verseStart": 5,
+          "verseEnd": 5
+        },
+        {
+          "reference": "Genesis 10:32",
+          "book": "Genesis",
+          "bookId": 1,
+          "chapter": 10,
+          "verseStart": 32,
+          "verseEnd": 32
+        },
+        {
+          "reference": "Deuteronomy 32:8-9",
+          "book": "Deuteronomy",
+          "bookId": 5,
+          "chapter": 32,
+          "verseStart": 8,
+          "verseEnd": 9
+        },
+        {
+          "reference": "Deuteronomy 4:19-20",
+          "book": "Deuteronomy",
+          "bookId": 5,
+          "chapter": 4,
+          "verseStart": 19,
+          "verseEnd": 20
+        }
+      ],
+      "connection": "This session begins with the assembly itself: in 1 Kings, Job, and Psalms 89 the heavenly beings stand before YHWH, and none of them compares with him. He then sets Deuteronomy 32:8-9 beside Genesis 10, where the nations spread out in their lands and languages, and notes that Deuteronomy speaks of the Most High fixing the peoples' borders while Israel is YHWH's own portion. Be careful about the text of Deuteronomy 32:8: the Miller Family Bible's main text reads \"sons of Israel,\" while its variant note records the earlier manuscript tradition reading \"sons of God,\" which This study highlights a strong textual argument for a heavenly reference. He also stresses that Genesis never narrates a council meeting at Babel or lists heavenly rulers assigned to particular nations, so that link is an inference from reading the passages together, not an explicit story.",
+      "questions": [
+        "What changes in how you picture the nations when you read that their borders and inheritance are spoken of as something God apportioned?",
+        "How does it help, rather than hurt, to know that Deuteronomy 32:8 has a manuscript variant — \"sons of Israel\" in the main text, \"sons of God\" in an earlier tradition?",
+        "Where do you notice the line in these passages between honoring God's sovereignty over the nations and worshipping anything other than God?"
+      ],
+      "testItHardest": {
+        "reference": "Deuteronomy 32:16-17",
+        "book": "Deuteronomy",
+        "bookId": 5,
+        "chapter": 32,
+        "verseStart": 16,
+        "verseEnd": 17,
+        "note": "Whatever the heavenly arrangement means, it is not permission for the nations to worship other gods indefinitely: Israel is condemned here for sacrificing to strange gods and demons, and Deuteronomy 32:12 stresses that YHWH alone led Israel. Notice also the external witnesses Sirach 17:17 and Jubilees 15:31-32 show this reading existed before Christianity, but they are outside the 66-book Scripture of this plan."
+      },
+      "closing": "Lord Most High, teach us to see every nation as held in your hands, and to worship you alone."
+    },
+    {
+      "session": 2,
+      "title": "The Council Put on Trial",
+      "focus": "Psalms 82 puts unjust authorities on trial and ends by asking God to inherit all the nations.",
+      "passages": [
+        {
+          "reference": "Psalms 82:1-4",
+          "book": "Psalms",
+          "bookId": 19,
+          "chapter": 82,
+          "verseStart": 1,
+          "verseEnd": 4
+        },
+        {
+          "reference": "Psalms 82:6-8",
+          "book": "Psalms",
+          "bookId": 19,
+          "chapter": 82,
+          "verseStart": 6,
+          "verseEnd": 8
+        },
+        {
+          "reference": "Psalms 2:7-8",
+          "book": "Psalms",
+          "bookId": 19,
+          "chapter": 2,
+          "verseStart": 7,
+          "verseEnd": 8
+        },
+        {
+          "reference": "Psalms 72:12-14",
+          "book": "Psalms",
+          "bookId": 19,
+          "chapter": 72,
+          "verseStart": 12,
+          "verseEnd": 14
+        },
+        {
+          "reference": "Jeremiah 22:13-17",
+          "book": "Jeremiah",
+          "bookId": 24,
+          "chapter": 22,
+          "verseStart": 13,
+          "verseEnd": 17
+        },
+        {
+          "reference": "John 10:34-36",
+          "book": "John",
+          "bookId": 43,
+          "chapter": 10,
+          "verseStart": 34,
+          "verseEnd": 36
+        }
+      ],
+      "connection": "This study highlights Psalms 82 the heart of the whole pattern: God judges in the divine council, charges the \"gods\" and \"sons of the Most High\" with failing the weak and needy, sentences them to die like human beings, and is asked to rise and inherit all nations. Read beside Deuteronomy 32:8-9 and Psalms 2:7-8, where the nations are promised as an inheritance to God's anointed Son, these passages trace a sequence — nations apportioned, unjust authorities confronted, God inherits the nations, the Son receives them. His most striking point is the charge itself: if these are heavenly administrators, they are judged not only for rebellion but for unjust rule and failure to protect vulnerable people, the same standard Psalms 72 and Jeremiah 22 apply to Israel's human kings. That, is the cosmic counterpart to Jesus using authority to serve rather than exploit.",
+      "questions": [
+        "Why do you think the charge in Psalms 82 centers on the weak, the fatherless, and the needy rather than on power or territory?",
+        "How does Psalms 2:8 — the nations given to the Son as an inheritance — change the way you hear Psalms 82:8?",
+        "What would it mean for people with any kind of authority today, large or small, to be measured by Psalms 82:3-4?"
+      ],
+      "testItHardest": {
+        "reference": "Psalms 82:6-7",
+        "book": "Psalms",
+        "bookId": 19,
+        "chapter": 82,
+        "verseStart": 6,
+        "verseEnd": 7,
+        "note": "Note clearly that interpreters differ here: some read Psalms 82 as addressing human judges, others heavenly beings, and others heavenly governance with earthly implications. He finds the heavenly reading very plausible given the council setting and the sentence of dying like men, but it is not the only interpretation. Jesus quotes Psalms 82:6 in John 10:34-36 to defend his claim to be the Son of God, without spelling out a territorial reclamation programme."
+      },
+      "closing": "Arise, O God, judge the earth with justice, and teach us to defend the weak as you do."
+    },
+    {
+      "session": 3,
+      "title": "Princes Named — Persia, Greece, and Michael",
+      "focus": "Daniel names a prince of Persia, a prince of Greece, and Michael, the prince of Daniel's people — and no one else.",
+      "passages": [
+        {
+          "reference": "Daniel 10:13",
+          "book": "Daniel",
+          "bookId": 27,
+          "chapter": 10,
+          "verseStart": 13,
+          "verseEnd": 13
+        },
+        {
+          "reference": "Daniel 10:20-21",
+          "book": "Daniel",
+          "bookId": 27,
+          "chapter": 10,
+          "verseStart": 20,
+          "verseEnd": 21
+        },
+        {
+          "reference": "Daniel 12:1",
+          "book": "Daniel",
+          "bookId": 27,
+          "chapter": 12,
+          "verseStart": 1,
+          "verseEnd": 1
+        },
+        {
+          "reference": "Daniel 7:13-14",
+          "book": "Daniel",
+          "bookId": 27,
+          "chapter": 7,
+          "verseStart": 13,
+          "verseEnd": 14
+        },
+        {
+          "reference": "Daniel 7:26-27",
+          "book": "Daniel",
+          "bookId": 27,
+          "chapter": 7,
+          "verseStart": 26,
+          "verseEnd": 27
+        }
+      ],
+      "connection": "this study notes Daniel makes the geographic side of the pattern more concrete than anything else in the 66 books, because Daniel 10 explicitly distinguishes the prince of Persia, the prince of Greece, and Michael, called Daniel's people's prince. Daniel 12:1 reinforces Michael's charge over the people, while Daniel 7 looks beyond the conflict to a heavenly judgment and everlasting dominion given to the Son of Man figure and the saints. For many readers, this is real evidence for cosmic governance and conflict associated with earthly peoples. It is also, he insists, where the naming stops.",
+      "questions": [
+        "What does it do to your reading of history to think of earthly empires and heavenly conflict side by side, as Daniel 10 does?",
+        "How does Daniel 7's promise of dominion given, rather than seized, shape the way you think about God's kingdom?",
+        "Why might it matter that Michael is pictured as a defender of God's people rather than as an enemy to be overthrown?"
+      ],
+      "testItHardest": {
+        "reference": "Daniel 10:13",
+        "book": "Daniel",
+        "bookId": 27,
+        "chapter": 10,
+        "verseStart": 13,
+        "verseEnd": 13,
+        "note": "This is a helpful test case: searching all the full text of Scripture for explicit language about spiritual rulers over nations returned only Daniel 10:13, 10:20-21, and 12:1, naming just Persia, Greece, and Michael's people. Notice plainly that we do not have seventy individually named rulers or an authoritative list of their boundaries, and the princes' exact nature is debated."
+      },
+      "closing": "Ancient of Days, we trust that dominion belongs to you and to the one you have given it to, however long the conflict lasts.",
+      "interpretationNote": "Interpreters differ on how literally to read the spiritual 'princes' of nations in Daniel 10."
+    },
+    {
+      "session": 4,
+      "title": "Jesus across the borders: Gerasenes, Tyre, and Caesarea Philippi",
+      "focus": "Jesus exercises authority beyond Israel's borders — freeing a man in the Gerasene region, healing a Syrophoenician woman's daughter, and receiving Peter's confession at Caesarea Philippi.",
+      "passages": [
+        {
+          "reference": "Mark 5:1-20",
+          "book": "Mark",
+          "bookId": 41,
+          "chapter": 5,
+          "verseStart": 1,
+          "verseEnd": 20
+        },
+        {
+          "reference": "Mark 7:24-31",
+          "book": "Mark",
+          "bookId": 41,
+          "chapter": 7,
+          "verseStart": 24,
+          "verseEnd": 31
+        },
+        {
+          "reference": "Matthew 15:21-28",
+          "book": "Matthew",
+          "bookId": 40,
+          "chapter": 15,
+          "verseStart": 21,
+          "verseEnd": 28
+        },
+        {
+          "reference": "Matthew 16:13-19",
+          "book": "Matthew",
+          "bookId": 40,
+          "chapter": 16,
+          "verseStart": 13,
+          "verseEnd": 19
+        }
+      ],
+      "connection": "Examining these named places one by one keeps us grounded in what the text actually says. In the Gerasene region, the unclean spirits beg not to be sent out of the country, and the restored man is sent to tell his own people what the Lord has done. In Tyre and Sidon, Jesus frees the woman's daughter from a distance, showing his authority is never limited by location.",
+      "questions": [
+        "Which of these boundary-crossings stays with you most, and why?",
+        "In Mark 5 the restored man is sent home to tell what Jesus did, while the townspeople ask Jesus to leave — what do those two responses show side by side?",
+        "How does Jesus freeing the woman's daughter from a distance in Mark 7 and Matthew 15 challenge the idea that his authority is tied to being physically present in a place?"
+      ],
+      "testItHardest": {
+        "reference": "Matthew 16:13-19",
+        "book": "Matthew",
+        "bookId": 40,
+        "chapter": 16,
+        "verseStart": 13,
+        "verseEnd": 19,
+        "note": "Caesarea Philippi, ancient Paneas, had a sanctuary of Pan, which makes the setting suggestive — but Keep in mind that the precise setting of Jesus' conversation is not stated. We cannot say he stood at the grotto, identified it as hell's gate, or displaced Pan; claims of a direct Jesus-versus-Pan confrontation go beyond what the text establishes. Likewise, Ezekiel 28's oracle against Tyre's ruler should not be asserted as identifying the daughter's demon or a heavenly prince."
+      },
+      "closing": "Jesus, Savior of the world, thank you that no boundary puts anyone beyond your reach or your mercy.",
+      "interpretationNote": "The Gospel text states the region of Caesarea Philippi without claiming Jesus stood at a specific pagan shrine."
+    },
+    {
+      "session": 5,
+      "title": "Jesus and the apostles in Samaria",
+      "focus": "Jesus meets a Samaritan woman at Jacob's well and is confessed as Savior of the world; later, the apostles see Samaria receive the gospel with joy.",
+      "passages": [
+        {
+          "reference": "John 4:1-42",
+          "book": "John",
+          "bookId": 43,
+          "chapter": 4,
+          "verseStart": 1,
+          "verseEnd": 42
+        },
+        {
+          "reference": "Acts 8:4-8",
+          "book": "Acts",
+          "bookId": 44,
+          "chapter": 8,
+          "verseStart": 4,
+          "verseEnd": 8
+        }
+      ],
+      "connection": "In John 4, Jesus crosses deep ethnic and religious barriers in Samaria, declaring that true worship is no longer tied to a single mountain, and the Samaritans confess him as 'the Savior of the world.' Acts 8 shows the harvest of that seed as Philip proclaims Christ in Samaria and unclean spirits flee.",
+      "questions": [
+        "How does Jesus' conversation at the well reshape the question of where God is worshiped?",
+        "What connects the Samaritans' confession in John 4:42 with the joy in Acts 8:4-8?"
+      ],
+      "testItHardest": null,
+      "closing": "Lord Jesus, Savior of the world, teach us to worship in spirit and truth and to carry your peace across every boundary. Amen."
+    },
+    {
+      "session": 6,
+      "title": "The Strong Man, the Greeks, and All Authority",
+      "focus": "Jesus explains his own ministry as binding a strong man, announces the casting out of this world's ruler at the cross, and sends his followers to all nations.",
+      "passages": [
+        {
+          "reference": "Matthew 10:5-8",
+          "book": "Matthew",
+          "bookId": 40,
+          "chapter": 10,
+          "verseStart": 5,
+          "verseEnd": 8
+        },
+        {
+          "reference": "Matthew 12:25-29",
+          "book": "Matthew",
+          "bookId": 40,
+          "chapter": 12,
+          "verseStart": 25,
+          "verseEnd": 29
+        },
+        {
+          "reference": "Luke 11:18-22",
+          "book": "Luke",
+          "bookId": 42,
+          "chapter": 11,
+          "verseStart": 18,
+          "verseEnd": 22
+        },
+        {
+          "reference": "John 12:20-33",
+          "book": "John",
+          "bookId": 43,
+          "chapter": 12,
+          "verseStart": 20,
+          "verseEnd": 33
+        },
+        {
+          "reference": "Matthew 28:18-20",
+          "book": "Matthew",
+          "bookId": 40,
+          "chapter": 28,
+          "verseStart": 18,
+          "verseEnd": 20
+        }
+      ],
+      "connection": "This study highlights Matthew 12 the strongest single explanation of Jesus' ministry: casting out demons by God's Spirit means God's kingdom has arrived, like a stronger authority binding a strong man and rescuing his captives. In John 12, Greek seekers arrive and the scene turns at once to Jesus' death, the casting out of this world's ruler, and the promise that, lifted up, he will draw all to himself — so the cross is the means of the victory. After the resurrection, Matthew 28 joins all authority in heaven and on earth to the command to disciple all nations. Notice that the widening mission rests on the risen Christ's authority, not on a calculation that particular locations have already been conquered.",
+      "questions": [
+        "How does the strong-man picture in Matthew 12 change the way you think about rescue — who does the rescuing, and who gets rescued?",
+        "In John 12, why do you think the arrival of Greek seekers leads Jesus to speak about his death rather than about a campaign?",
+        "What difference does it make that the mission to all nations in Matthew 28 begins with \"all authority\" already given to Jesus?"
+      ],
+      "testItHardest": {
+        "reference": "Matthew 10:5-8",
+        "book": "Matthew",
+        "bookId": 40,
+        "chapter": 10,
+        "verseStart": 5,
+        "verseEnd": 8,
+        "note": "The widening was not immediate: during his ministry Jesus directs the Twelve to Israel before Gentiles and Samaritans, and he reiterates that priority even while healing the Canaanite woman's daughter. This session treats this order as part of the story, which sits awkwardly with any claim that Jesus was working through a checklist of Gentile territories during his ministry."
+      },
+      "closing": "Lifted-up Lord, draw us and all peoples to yourself, and make us witnesses to your rescue rather than conquerors in our own strength."
+    },
+    {
+      "session": 7,
+      "title": "Seventy(-Two) Sent Out",
+      "focus": "Luke's sending of the seventy(-two) may echo the nations of Genesis 10 — a suggestive symbol that is plausible, though not proven.",
+      "passages": [
+        {
+          "reference": "Genesis 10:32",
+          "book": "Genesis",
+          "bookId": 1,
+          "chapter": 10,
+          "verseStart": 32,
+          "verseEnd": 32
+        },
+        {
+          "reference": "Numbers 11:16-29",
+          "book": "Numbers",
+          "bookId": 4,
+          "chapter": 11,
+          "verseStart": 16,
+          "verseEnd": 29
+        },
+        {
+          "reference": "Luke 10:1-20",
+          "book": "Luke",
+          "bookId": 42,
+          "chapter": 10,
+          "verseStart": 1,
+          "verseEnd": 20
+        }
+      ],
+      "connection": "Notice that the Table of Nations in Genesis 10 has traditionally been counted as seventy in the Hebrew tradition and seventy-two in some Greek traditions, and that Luke 10:1 and 17 carry the same seventy/seventy-two manuscript variant. It is reasonable, he says, to see the seventy(-two) as a symbolic anticipation of the universal mission, in contrast with the Twelve and Israel, especially as the returning disciples report demons submitting and Jesus speaks of Satan falling. But Luke says they went in pairs to places Jesus was about to visit and names no disciple for each nation. Notice where Jesus puts the emphasis: not rejoicing merely in authority over spirits, but in belonging to heaven.",
+      "questions": [
+        "What is the difference between enjoying a suggestive symbol, like seventy(-two) echoing the nations, and treating it as proof?",
+        "Why do you think Jesus redirects the disciples' joy from spirits submitting to their names being written in heaven?",
+        "How does being sent in pairs, to places Jesus himself was about to visit, shape what mission looks like?"
+      ],
+      "testItHardest": {
+        "reference": "Numbers 11:16-29",
+        "book": "Numbers",
+        "bookId": 4,
+        "chapter": 11,
+        "verseStart": 16,
+        "verseEnd": 29,
+        "note": "There is a rival or complementary background: the seventy elders of Numbers 11, plus Eldad and Medad prophesying in the camp. Notice ancient interpreters proposed several associations and that the textual case for reading \"seventy-two\" in Luke is not proof of any particular symbolic interpretation. No one-to-one map of disciple to nation can be reconstructed."
+      },
+      "closing": "Lord, let our deepest joy be that our names are written in heaven, and send us out in pairs as witnesses of your peace."
+    },
+    {
+      "session": 8,
+      "title": "Acts: From Darkness to Light",
+      "focus": "Acts presents the Gentile mission as a transfer of allegiance from Satan's authority to God, through witness, repentance, and faith.",
+      "passages": [
+        {
+          "reference": "Acts 1:8",
+          "book": "Acts",
+          "bookId": 44,
+          "chapter": 1,
+          "verseStart": 8,
+          "verseEnd": 8
+        },
+        {
+          "reference": "Acts 2:5-12",
+          "book": "Acts",
+          "bookId": 44,
+          "chapter": 2,
+          "verseStart": 5,
+          "verseEnd": 12
+        },
+        {
+          "reference": "Acts 10:44-48",
+          "book": "Acts",
+          "bookId": 44,
+          "chapter": 10,
+          "verseStart": 44,
+          "verseEnd": 48
+        },
+        {
+          "reference": "Acts 11:17",
+          "book": "Acts",
+          "bookId": 44,
+          "chapter": 11,
+          "verseStart": 17,
+          "verseEnd": 17
+        },
+        {
+          "reference": "Acts 16:16-19",
+          "book": "Acts",
+          "bookId": 44,
+          "chapter": 16,
+          "verseStart": 16,
+          "verseEnd": 19
+        },
+        {
+          "reference": "Acts 17:22-31",
+          "book": "Acts",
+          "bookId": 44,
+          "chapter": 17,
+          "verseStart": 22,
+          "verseEnd": 31
+        },
+        {
+          "reference": "Acts 19:18-20",
+          "book": "Acts",
+          "bookId": 44,
+          "chapter": 19,
+          "verseStart": 18,
+          "verseEnd": 20
+        },
+        {
+          "reference": "Acts 19:23-29",
+          "book": "Acts",
+          "bookId": 44,
+          "chapter": 19,
+          "verseStart": 23,
+          "verseEnd": 29
+        },
+        {
+          "reference": "Acts 26:17-18",
+          "book": "Acts",
+          "bookId": 44,
+          "chapter": 26,
+          "verseStart": 17,
+          "verseEnd": 18
+        }
+      ],
+      "connection": "This study highlights Acts the strongest evidence for the pattern: Pentecost gathers hearers in many languages — Babel scattered, Pentecost permits understanding without erasing difference — and at Athens Paul announces that the God who determined the nations' times and boundaries now commands all people everywhere to repent. At Philippi a spirit of divination (Greek: pneuma pythōna, associated with the Python oracle) is expelled and an enslaved girl freed from exploitation, at Ephesus people voluntarily renounce magic while a silversmith fears for his trade and Artemis' prestige, and at Caesarea Gentiles receive the Spirit on God's initiative, prompting Peter's question of who he was to hinder God. The most decisive passage, is Acts 26:17-18, where the risen Jesus sends Paul to turn the Gentiles from darkness to light and from the authority of Satan to God. The mission is explicitly a transfer from one spiritual authority to another, through witness, repentance, faith, forgiveness, and new belonging.",
+      "questions": [
+        "How does Acts 26:18 describe what changes for a person who turns to God — and what means does God use to bring that change about?",
+        "At Athens, Paul speaks of God setting the nations' boundaries so that people might seek him; how does that purpose shape the announcement that follows?",
+        "In Philippi and Ephesus, freedom from spiritual oppression immediately affects money and livelihood — where do you see that same connection today?"
+      ],
+      "testItHardest": {
+        "reference": "Acts 20:2",
+        "book": "Acts",
+        "bookId": 44,
+        "chapter": 20,
+        "verseStart": 2,
+        "verseEnd": 2,
+        "note": "Test case: Paul's arrival in Greece is explicitly recorded, and the Macedonian and Greek missions are a real correspondence to Daniel's prince of Greece — yet Acts never names that prince as their opponent, and Philippi's spirit is not identified as Daniel's prince. No direct visit of Jesus or the apostles to Persia is narrated; Parthian, Median, and Elamite hearers at Pentecost (Acts 2:9) are not evidence of a later journey there. Ephesus likewise records people turning from idols, not Artemis confronting Paul or a territorial ruler being announced defeated."
+      },
+      "closing": "God who sets the nations' boundaries so we might seek you, open our eyes and turn us from darkness to light."
+    },
+    {
+      "session": 9,
+      "title": "The Letters Explain the Mechanism",
+      "focus": "The letters locate the victory in the cross and resurrection, and the church's part in truth, peace, faith, and prayer.",
+      "passages": [
+        {
+          "reference": "1 Corinthians 10:19-22",
+          "book": "1 Corinthians",
+          "bookId": 46,
+          "chapter": 10,
+          "verseStart": 19,
+          "verseEnd": 22
+        },
+        {
+          "reference": "Colossians 1:12-16",
+          "book": "Colossians",
+          "bookId": 51,
+          "chapter": 1,
+          "verseStart": 12,
+          "verseEnd": 16
+        },
+        {
+          "reference": "Colossians 2:13-15",
+          "book": "Colossians",
+          "bookId": 51,
+          "chapter": 2,
+          "verseStart": 13,
+          "verseEnd": 15
+        },
+        {
+          "reference": "Ephesians 1:20-23",
+          "book": "Ephesians",
+          "bookId": 49,
+          "chapter": 1,
+          "verseStart": 20,
+          "verseEnd": 23
+        },
+        {
+          "reference": "Ephesians 3:8-12",
+          "book": "Ephesians",
+          "bookId": 49,
+          "chapter": 3,
+          "verseStart": 8,
+          "verseEnd": 12
+        },
+        {
+          "reference": "Ephesians 6:12-18",
+          "book": "Ephesians",
+          "bookId": 49,
+          "chapter": 6,
+          "verseStart": 12,
+          "verseEnd": 18
+        },
+        {
+          "reference": "Hebrews 2:5-9",
+          "book": "Hebrews",
+          "bookId": 58,
+          "chapter": 2,
+          "verseStart": 5,
+          "verseEnd": 9
+        },
+        {
+          "reference": "1 Corinthians 15:24-28",
+          "book": "1 Corinthians",
+          "bookId": 46,
+          "chapter": 15,
+          "verseStart": 24,
+          "verseEnd": 28
+        }
+      ],
+      "connection": "this study notes the rest of the New Testament strongly confirms the spiritual pattern while shifting the emphasis from locations to the cross, the resurrection, and a community united in Christ. Colossians speaks of rescue from the authority of darkness and transfer into the Son's kingdom, with every throne and authority created through and for Christ, and the cross as the triumph over the rulers and authorities; Ephesians places the risen Christ above every rule and says God's wisdom is made known to heavenly authorities through the church, in the context of Jew and Gentile reconciled. The prescribed armour in Ephesians 6 is truth, righteousness, peace, faith, salvation, God's word, and prayer, and Hebrews insists the coming world is not subjected to angels but to Jesus, crowned through suffering death. Paul in 1 Corinthians 10 echoes Deuteronomy 32:17 about demons while denying the manufactured idol itself is anything, and he warns against participation rather than mapping each idol to a separate being.",
+      "questions": [
+        "How do Colossians 1:13 and Acts 26:18 say the same thing in different words, and why might that matter?",
+        "What does it say about the nature of the struggle that the armour of Ephesians 6 is made of truth, peace, faith, and prayer?",
+        "How does Ephesians 3:8-12, read with the reconciliation of Jew and Gentile around it, guard against turning this theme into a new ethnic hierarchy?"
+      ],
+      "testItHardest": {
+        "reference": "1 Corinthians 15:24-28",
+        "book": "1 Corinthians",
+        "bookId": 46,
+        "chapter": 15,
+        "verseStart": 24,
+        "verseEnd": 28,
+        "note": "The timing matters, this study notes: Christ's victory is already proclaimed, hostile powers still resist, and the final abolishing of hostile rule, with death as the last enemy, remains future. The apostles are not adding sovereignty to Christ one city at a time; they witness to a victory already secured and a kingdom still being consummated."
+      },
+      "closing": "Father, thank you for rescuing us from the authority of darkness; clothe us in truth, peace, and faith as we stand in Christ's victory."
+    },
+    {
+      "session": 10,
+      "title": "The Nations Healed, Not Erased",
+      "focus": "Revelation ends with the nations bringing their glory into God's city and the tree of life healing them.",
+      "passages": [
+        {
+          "reference": "Revelation 2:26-27",
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 2,
+          "verseStart": 26,
+          "verseEnd": 27
+        },
+        {
+          "reference": "Revelation 5:9-10",
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 5,
+          "verseStart": 9,
+          "verseEnd": 10
+        },
+        {
+          "reference": "Revelation 11:15",
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 11,
+          "verseStart": 15,
+          "verseEnd": 15
+        },
+        {
+          "reference": "Revelation 12:7-11",
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 12,
+          "verseStart": 7,
+          "verseEnd": 11
+        },
+        {
+          "reference": "Revelation 20:1-3",
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 20,
+          "verseStart": 1,
+          "verseEnd": 3
+        },
+        {
+          "reference": "Revelation 21:24-27",
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 21,
+          "verseStart": 24,
+          "verseEnd": 27
+        },
+        {
+          "reference": "Revelation 22:1-5",
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 22,
+          "verseStart": 1,
+          "verseEnd": 5
+        },
+        {
+          "reference": "1 Corinthians 6:2-3",
+          "book": "1 Corinthians",
+          "bookId": 46,
+          "chapter": 6,
+          "verseStart": 2,
+          "verseEnd": 3
+        }
+      ],
+      "connection": "this study notes the last pages answer the first assignment: the conqueror is promised authority over the nations in words echoing Psalms 2, the slain Lamb purchases people from every tribe, language, people, and nation, and the kingdom of the world becomes the kingdom of God and his Christ. Michael contends with the dragon, Satan is bound so he cannot deceive the nations, and the faithful overcome through the Lamb's blood and their testimony, not through domination. In the final vision the nations still exist, bring their glory to God's city, and are healed by the tree of life while God's servants reign with him. In one sentence, what was divided among the nations under God's sovereignty is ultimately gathered under the reign of his Son, and the mission of Jesus and the church is the announcement and unfolding of that restoration.",
+      "questions": [
+        "What does it mean to you that the nations are healed and bring their glory into the city, rather than disappearing?",
+        "Revelation 12 says the faithful overcome by the Lamb's blood and their testimony — how does that define what \"conquering\" looks like?",
+        "Looking back over the whole plan, where do you now see the difference between the strong theological pattern and the speculative territorial map?"
+      ],
+      "testItHardest": {
+        "reference": "1 Corinthians 6:2-3",
+        "book": "1 Corinthians",
+        "bookId": 46,
+        "chapter": 6,
+        "verseStart": 2,
+        "verseEnd": 3,
+        "note": "Paul asks whether the saints know they will judge the world and angels, which This study highlights an intriguing echo of Psalms 82 and Daniel 7 — but Paul does not say \"you will replace the seventy heavenly governors.\" Keep in mind also that the conclusion is not that national identities must disappear or that Christians should seize earthly governments: Christ's authority does not legitimise human coercion or identifying real peoples with demons."
+      },
+      "closing": "Lamb who was slain, gather every tribe and tongue and people and nation, and heal the nations as you have promised."
+    }
+  ]
+}

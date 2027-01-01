@@ -1,0 +1,3301 @@
+{
+  "format": "miller-family-bible-spiritual-beings",
+  "version": "1.0.0",
+  "title": "Spiritual Beings in the Bible",
+  "source": {
+    "corpus": "Miller Family Bible text and notes (31,102 verses)",
+    "quoteField": "Miller English",
+    "originalLanguages": "Hebrew, Aramaic, and Greek text in the same corpus; Hebrew lemmas from the Open Scriptures Hebrew Bible morphology"
+  },
+  "divineNameNote": "The Miller English renders God's personal name (יהוה) as YHWH, Adonai YHWH as Lord YHWH, and the short form (יָהּ) as Yah. New Testament passages render Greek Kyrios as Lord.",
+  "countingNote": "Each verse count is the number of verses in which that type is mentioned, counted by the method given. Categories overlap, so the counts should not be added together. Key references are a selection, quoted exactly from the Miller English.",
+  "god": {
+    "title": "God, the Spirit of God, and the Word",
+    "note": "God is not listed as a type of spiritual being alongside created beings. The Bible presents God as the Creator of all things, seen and unseen, and speaks of his Spirit and of the Word in ways Christians have confessed as the one God: Father, Son, and Holy Spirit. This section records how the text speaks, without treating God as one creature among others.",
+    "points": [
+      {
+        "text": "God is one.",
+        "refs": [
+          {
+            "book": "Deuteronomy",
+            "bookId": 5,
+            "chapter": 6,
+            "verse": 4,
+            "reference": "Deuteronomy 6:4",
+            "quote": "YHWH our God, YHWH is one."
+          },
+          {
+            "book": "Isaiah",
+            "bookId": 23,
+            "chapter": 45,
+            "verse": 5,
+            "reference": "Isaiah 45:5",
+            "quote": "I am YHWH, and there is no other, besides me there is no God"
+          }
+        ]
+      },
+      {
+        "text": "The Spirit of God is present at creation and is God's own presence.",
+        "refs": [
+          {
+            "book": "Genesis",
+            "bookId": 1,
+            "chapter": 1,
+            "verse": 2,
+            "reference": "Genesis 1:2",
+            "quote": "the Spirit of God was hovering over the face of the waters."
+          },
+          {
+            "book": "Psalms",
+            "bookId": 19,
+            "chapter": 139,
+            "verse": 7,
+            "reference": "Psalms 139:7",
+            "quote": "Where shall I go from your Spirit? Or where shall I flee from your presence?"
+          }
+        ]
+      },
+      {
+        "text": "The Spirit is spoken of personally: sent, teaching, and able to be lied to, which Peter equates with lying to God.",
+        "refs": [
+          {
+            "book": "John",
+            "bookId": 43,
+            "chapter": 14,
+            "verse": 26,
+            "reference": "John 14:26",
+            "quote": "the advocate, the Holy Spirit which the Father will send in my name, that one will teach you all things"
+          },
+          {
+            "book": "Acts",
+            "bookId": 44,
+            "chapter": 5,
+            "verse": 3,
+            "reference": "Acts 5:3",
+            "quote": "why has Satan filled your heart to lie to the Holy Spirit"
+          },
+          {
+            "book": "Acts",
+            "bookId": 44,
+            "chapter": 5,
+            "verse": 4,
+            "reference": "Acts 5:4",
+            "quote": "You have not lied to men but to God."
+          }
+        ]
+      },
+      {
+        "text": "The Word is with God and is God, and became flesh.",
+        "refs": [
+          {
+            "book": "John",
+            "bookId": 43,
+            "chapter": 1,
+            "verse": 1,
+            "reference": "John 1:1",
+            "quote": "In the beginning was the Word, and the Word was with God, and the Word was God."
+          },
+          {
+            "book": "John",
+            "bookId": 43,
+            "chapter": 1,
+            "verse": 14,
+            "reference": "John 1:14",
+            "quote": "And the Word became flesh and dwelt among us"
+          }
+        ]
+      },
+      {
+        "text": "The Father, the Son, and the Holy Spirit are named together.",
+        "refs": [
+          {
+            "book": "Matthew",
+            "bookId": 40,
+            "chapter": 28,
+            "verse": 19,
+            "reference": "Matthew 28:19",
+            "quote": "baptizing them into the name of the Father and of the Son and of the Holy Spirit"
+          },
+          {
+            "book": "2 Corinthians",
+            "bookId": 47,
+            "chapter": 13,
+            "verse": 14,
+            "reference": "2 Corinthians 13:14",
+            "quote": "The grace of the Lord Jesus Christ and the love of God and the fellowship of the Holy Spirit be with all of you."
+          }
+        ]
+      },
+      {
+        "text": "At Jesus' baptism the Son, the Spirit, and the Father's voice appear together.",
+        "refs": [
+          {
+            "book": "Matthew",
+            "bookId": 40,
+            "chapter": 3,
+            "verse": 16,
+            "reference": "Matthew 3:16",
+            "quote": "he saw the Spirit of God descending like a dove and coming upon him."
+          },
+          {
+            "book": "Matthew",
+            "bookId": 40,
+            "chapter": 3,
+            "verse": 17,
+            "reference": "Matthew 3:17",
+            "quote": "a voice from the heavens saying, This is my beloved Son, in whom I am well pleased."
+          }
+        ]
+      }
+    ]
+  },
+  "types": [
+    {
+      "id": "angels",
+      "name": "Angels",
+      "group": "Heavenly servants",
+      "description": "Angels are God's messengers and servants. They bring messages, protect and deliver God's people, carry out judgment, and worship God. The same Hebrew and Greek words can also mean a human messenger.",
+      "terms": [
+        {
+          "lang": "Hebrew",
+          "term": "מַלְאָךְ",
+          "translit": "mal'ak",
+          "strong": "H4397",
+          "note": "Means 'messenger'; rendered 'angel' or, in some books, 'messenger'."
+        },
+        {
+          "lang": "Aramaic",
+          "term": "מַלְאַךְ",
+          "translit": "mal'ak",
+          "strong": "H4398"
+        },
+        {
+          "lang": "Greek",
+          "term": "ἄγγελος",
+          "translit": "angelos",
+          "note": "Also used of human messengers."
+        },
+        {
+          "lang": "Greek",
+          "term": "ἰσάγγελος",
+          "translit": "isangelos",
+          "note": "'Equal to angels' (Luke 20:36)."
+        }
+      ],
+      "verseCount": 272,
+      "countMethod": "Verses whose Miller English says 'angel' or 'angels' (258), plus 14 verses that render the heavenly mal'ak as 'messenger of YHWH/YHWH/God' (Judges 2:1, 4; Judges 13:3-21; 2 Kings 1:3, 15). Excluded Haggai 1:13 and Malachi 2:7, where 'messenger of YHWH/YHWH' is a human prophet or priest. 106 Old Testament, 166 New Testament.",
+      "refs": [
+        {
+          "book": "Genesis",
+          "bookId": 1,
+          "chapter": 28,
+          "verse": 12,
+          "reference": "Genesis 28:12",
+          "quote": "the angels of God were ascending and descending on it."
+        },
+        {
+          "book": "Psalms",
+          "bookId": 19,
+          "chapter": 103,
+          "verse": 20,
+          "reference": "Psalms 103:20",
+          "quote": "Bless YHWH, O you his angels, mighty ones who do his word"
+        },
+        {
+          "book": "Hebrews",
+          "bookId": 58,
+          "chapter": 1,
+          "verse": 14,
+          "reference": "Hebrews 1:14",
+          "quote": "Are they not all ministering spirits sent out for service"
+        },
+        {
+          "book": "Luke",
+          "bookId": 42,
+          "chapter": 2,
+          "verse": 13,
+          "reference": "Luke 2:13",
+          "quote": "And suddenly there appeared with the angel a multitude of the heavenly army praising God"
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 22,
+          "verse": 9,
+          "reference": "Revelation 22:9",
+          "quote": "I am a fellow servant of yours and of your brothers the prophets and of those who keep the words of this book; worship God."
+        }
+      ],
+      "debated": false,
+      "notes": "In Judges 2 and 13 and 2 Kings 1 the Miller text says 'messenger' where other verses say 'angel' for the same Hebrew word. Revelation 1:20 calls the seven stars 'angels of the seven churches'; whether those are heavenly angels or human messengers of the churches is debated. Angels refuse worship (Revelation 22:8-9)."
+    },
+    {
+      "id": "angel-of-yhwh",
+      "name": "The angel of YHWH (the angel of YHWH / of God)",
+      "group": "Heavenly servants",
+      "description": "A figure who appears to Hagar, Abraham, Moses, Balaam, Gideon, and others, and who often speaks in the first person as God. At other times the text distinguishes him from YHWH.",
+      "terms": [
+        {
+          "lang": "Hebrew",
+          "term": "מַלְאַךְ יְהוָה",
+          "translit": "mal'ak YHWH"
+        },
+        {
+          "lang": "Hebrew",
+          "term": "מַלְאַךְ הָאֱלֹהִים",
+          "translit": "mal'ak ha-Elohim"
+        },
+        {
+          "lang": "Greek",
+          "term": "ἄγγελος κυρίου",
+          "translit": "angelos kyriou"
+        }
+      ],
+      "verseCount": 72,
+      "countMethod": "Verses with the phrase 'angel/messenger of YHWH/YHWH/YHWH/Lord/God' (78), minus plural 'angels of God' (Genesis 28:12; 32:1), comparisons ('like an angel of God': 1 Samuel 29:9; 2 Samuel 14:17, 20; 19:27; Galatians 4:14), and human messengers (Haggai 1:13; Malachi 2:7); plus 'the angel of his presence' (Isaiah 63:9). 59 Old Testament, 13 New Testament.",
+      "refs": [
+        {
+          "book": "Genesis",
+          "bookId": 1,
+          "chapter": 16,
+          "verse": 10,
+          "reference": "Genesis 16:10",
+          "quote": "The angel of YHWH also said to her, \"I will surely multiply your offspring so that they cannot be numbered for multitude.\""
+        },
+        {
+          "book": "Genesis",
+          "bookId": 1,
+          "chapter": 16,
+          "verse": 13,
+          "reference": "Genesis 16:13",
+          "quote": "So she called the name of YHWH who spoke to her, \"You are a God of seeing,\""
+        },
+        {
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 3,
+          "verse": 2,
+          "reference": "Exodus 3:2",
+          "quote": "The angel of YHWH appeared to him in a flame of fire from the midst of a bush."
+        },
+        {
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 23,
+          "verse": 21,
+          "reference": "Exodus 23:21",
+          "quote": "do not rebel against him, for he will not pardon your transgression, for my name is in him."
+        },
+        {
+          "book": "Judges",
+          "bookId": 7,
+          "chapter": 13,
+          "verse": 18,
+          "reference": "Judges 13:18",
+          "quote": "Why do you ask this about my name, seeing it is wonderful?"
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Many Christians, including many church fathers and Reformers, see the angel of YHWH in the Old Testament as the Son of God appearing before his birth.",
+        "Others see a created angel who speaks and acts with God's authority, since God says 'my name is in him' (Exodus 23:21).",
+        "In the New Testament, 'an angel of the Lord' usually appears as a messenger distinct from God (for example Matthew 1:20; Acts 12:7)."
+      ]
+    },
+    {
+      "id": "archangel",
+      "name": "Archangel",
+      "group": "Heavenly servants",
+      "description": "A chief angel. The word appears only twice: the Lord descends 'with the voice of an archangel,' and Michael is called 'the archangel.'",
+      "terms": [
+        {
+          "lang": "Greek",
+          "term": "ἀρχάγγελος",
+          "translit": "archangelos"
+        }
+      ],
+      "verseCount": 2,
+      "countMethod": "Verses with the Greek ἀρχάγγελος, both rendered 'archangel'.",
+      "refs": [
+        {
+          "book": "1 Thessalonians",
+          "bookId": 52,
+          "chapter": 4,
+          "verse": 16,
+          "reference": "1 Thessalonians 4:16",
+          "quote": "with a command, with the voice of an archangel and with the trumpet of God"
+        },
+        {
+          "book": "Jude",
+          "bookId": 65,
+          "chapter": 1,
+          "verse": 9,
+          "reference": "Jude 1:9",
+          "quote": "But Michael the archangel, when he disputed with the devil"
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "cherubim",
+      "name": "Cherubim",
+      "group": "Throne beings",
+      "description": "Winged heavenly beings who guard the way to the tree of life and are pictured above the ark, where God meets with his people. God is described as enthroned on the cherubim and riding on a cherub. Ezekiel identifies the living creatures he saw as cherubim.",
+      "terms": [
+        {
+          "lang": "Hebrew",
+          "term": "כְּרוּב",
+          "translit": "keruv",
+          "strong": "H3742"
+        },
+        {
+          "lang": "Greek",
+          "term": "χερουβίν",
+          "translit": "cheroubin"
+        }
+      ],
+      "verseCount": 67,
+      "countMethod": "66 Old Testament verses with the Hebrew lemma H3742, plus Hebrews 9:5. The English word 'Cherub' in Ezra 2:59 and Nehemiah 7:61 is a place name and is excluded. Most occurrences are the golden or carved cherubim of the tabernacle and temple.",
+      "refs": [
+        {
+          "book": "Genesis",
+          "bookId": 1,
+          "chapter": 3,
+          "verse": 24,
+          "reference": "Genesis 3:24",
+          "quote": "at the east of the garden of Eden he placed the cherubim and a flaming sword that turned every way to guard the way to the tree of life."
+        },
+        {
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 25,
+          "verse": 22,
+          "reference": "Exodus 25:22",
+          "quote": "from above the mercy seat, from between the two cherubim that are on the ark of the testimony, I will speak with you"
+        },
+        {
+          "book": "2 Samuel",
+          "bookId": 10,
+          "chapter": 22,
+          "verse": 11,
+          "reference": "2 Samuel 22:11",
+          "quote": "And he rode on a cherub and flew, and he was seen on the wings of the wind."
+        },
+        {
+          "book": "Ezekiel",
+          "bookId": 26,
+          "chapter": 10,
+          "verse": 20,
+          "reference": "Ezekiel 10:20",
+          "quote": "These were the living creatures that I saw underneath the God of Israel by the canal Kebar; and I knew that they were cherubim."
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "seraphim",
+      "name": "Seraphim",
+      "group": "Throne beings",
+      "description": "Six-winged beings standing above the Lord in Isaiah's vision of the temple, calling 'Holy, holy, holy.' One touches Isaiah's lips with a burning coal.",
+      "terms": [
+        {
+          "lang": "Hebrew",
+          "term": "שָׂרָף",
+          "translit": "saraph",
+          "strong": "H8314",
+          "note": "The same word is used for the 'fiery' serpents (Numbers 21:6)."
+        }
+      ],
+      "verseCount": 2,
+      "countMethod": "Verses where the English says 'seraphim' (Isaiah 6:2, 6). The lemma H8314 occurs in 7 verses, but in Numbers 21:6, 8, Deuteronomy 8:15, Isaiah 14:29, and 30:6 it refers to serpents.",
+      "refs": [
+        {
+          "book": "Isaiah",
+          "bookId": 23,
+          "chapter": 6,
+          "verse": 2,
+          "reference": "Isaiah 6:2",
+          "quote": "Seraphim were standing above him; each had six wings: with two he covered his face, and with two he covered his feet, and with two he flew."
+        },
+        {
+          "book": "Isaiah",
+          "bookId": 23,
+          "chapter": 6,
+          "verse": 3,
+          "reference": "Isaiah 6:3",
+          "quote": "Holy, holy, holy is YHWH of hosts; the whole earth is full of his glory."
+        },
+        {
+          "book": "Isaiah",
+          "bookId": 23,
+          "chapter": 6,
+          "verse": 6,
+          "reference": "Isaiah 6:6",
+          "quote": "And one of the seraphim flew to me, and in his hand was a burning coal"
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "living-creatures",
+      "name": "Living creatures",
+      "group": "Throne beings",
+      "description": "Four living creatures in Ezekiel's vision, each with four faces and four wings, later identified as cherubim; and four living creatures around God's throne in Revelation, full of eyes, who praise God day and night.",
+      "terms": [
+        {
+          "lang": "Hebrew",
+          "term": "חַיּוֹת",
+          "translit": "chayyot"
+        },
+        {
+          "lang": "Greek",
+          "term": "ζῷα",
+          "translit": "zōa"
+        }
+      ],
+      "verseCount": 29,
+      "countMethod": "Verses saying 'living creature(s)' in Ezekiel's throne visions (12 verses: Ezekiel 1:5-22; 3:13; 10:15-20) and in Revelation (17 verses). Excluded Ezekiel 47:9 and Genesis-Leviticus uses, which refer to ordinary animals.",
+      "refs": [
+        {
+          "book": "Ezekiel",
+          "bookId": 26,
+          "chapter": 1,
+          "verse": 5,
+          "reference": "Ezekiel 1:5",
+          "quote": "And from the midst of it came the likeness of four living creatures."
+        },
+        {
+          "book": "Ezekiel",
+          "bookId": 26,
+          "chapter": 1,
+          "verse": 10,
+          "reference": "Ezekiel 1:10",
+          "quote": "each had a human face, and the four had the face of a lion on the right side, and the four had the face of an ox on the left side, and the four had the face of an eagle."
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 4,
+          "verse": 8,
+          "reference": "Revelation 4:8",
+          "quote": "And the four living creatures, each one of them having six wings, are full of eyes around and within"
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 5,
+          "verse": 6,
+          "reference": "Revelation 5:6",
+          "quote": "in the midst of the throne and of the four living creatures and in the midst of the elders a Lamb standing as slain"
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "heavenly-host",
+      "name": "The heavenly host (army of YHWH)",
+      "group": "Heavenly assembly",
+      "description": "The host of heaven is sometimes the stars, sometimes the heavenly beings who stand around God's throne, and sometimes both. God is called 'YHWH of hosts.' At Jericho a man identifies himself as 'the commander of the army of YHWH.'",
+      "terms": [
+        {
+          "lang": "Hebrew",
+          "term": "צָבָא",
+          "translit": "tsava'",
+          "strong": "H6635"
+        },
+        {
+          "lang": "Hebrew",
+          "term": "צְבָא הַשָּׁמַיִם",
+          "translit": "tseva' ha-shamayim"
+        },
+        {
+          "lang": "Greek",
+          "term": "στρατιᾶς οὐρανίου",
+          "translit": "stratias ouraniou",
+          "note": "'heavenly army' (Luke 2:13)"
+        }
+      ],
+      "verseCount": 29,
+      "countMethod": "Verses saying 'host of heaven' or 'host of the heavens' (21), 'heavenly army' (Luke 2:13), 'his hosts' for God's heavenly servants (Psalm 103:21; 148:2), 'all their host' of the heavens (Genesis 2:1; Psalm 33:6; Isaiah 45:12), and 'army of YHWH' (Joshua 5:14-15). The title 'YHWH of hosts' (and its YHWH/YHWH forms) is not counted, since it names God rather than the host.",
+      "refs": [
+        {
+          "book": "1 Kings",
+          "bookId": 11,
+          "chapter": 22,
+          "verse": 19,
+          "reference": "1 Kings 22:19",
+          "quote": "I saw YHWH sitting on his throne and all the host of the heavens standing upon him from his right and from his left."
+        },
+        {
+          "book": "Psalms",
+          "bookId": 19,
+          "chapter": 103,
+          "verse": 21,
+          "reference": "Psalms 103:21",
+          "quote": "Bless YHWH, all his hosts, his ministers who do his will!"
+        },
+        {
+          "book": "Nehemiah",
+          "bookId": 16,
+          "chapter": 9,
+          "verse": 6,
+          "reference": "Nehemiah 9:6",
+          "quote": "the host of heaven bows down to you."
+        },
+        {
+          "book": "Joshua",
+          "bookId": 6,
+          "chapter": 5,
+          "verse": 14,
+          "reference": "Joshua 5:14",
+          "quote": "No, for I am the commander of the army of YHWH; now I have come."
+        },
+        {
+          "book": "Deuteronomy",
+          "bookId": 5,
+          "chapter": 4,
+          "verse": 19,
+          "reference": "Deuteronomy 4:19",
+          "quote": "see the sun and the moon and the stars, all the host of heaven, and be drawn away and bow down to them and serve them"
+        }
+      ],
+      "debated": false,
+      "notes": "In many verses 'the host of heaven' means the sun, moon, and stars, which the nations worshiped. In 1 Kings 22:19 and 2 Chronicles 18:18 the host stands beside God's throne like a royal court."
+    },
+    {
+      "id": "sons-of-god",
+      "name": "Sons of God (heavenly beings)",
+      "group": "Heavenly assembly",
+      "description": "In several Old Testament passages 'sons of God' or 'sons of the Most High' refers to heavenly beings: they shout for joy at creation, present themselves before YHWH, and are addressed in the heavens.",
+      "terms": [
+        {
+          "lang": "Hebrew",
+          "term": "בְּנֵי הָאֱלֹהִים",
+          "translit": "bene ha-Elohim"
+        },
+        {
+          "lang": "Hebrew",
+          "term": "בְּנֵי אֵלִים",
+          "translit": "bene elim"
+        }
+      ],
+      "verseCount": 8,
+      "countMethod": "Old Testament verses where the Miller English reads 'sons of God' in a heavenly sense (Genesis 6:2, 4; Job 1:6; 2:1; 38:7; Psalm 29:1), plus 'sons of the Most High' (Psalm 82:6) and 'heavenly beings' (Psalm 89:6, Hebrew bene elim). New Testament 'sons of God' refers to believers and is not counted.",
+      "refs": [
+        {
+          "book": "Job",
+          "bookId": 18,
+          "chapter": 38,
+          "verse": 7,
+          "reference": "Job 38:7",
+          "quote": "When the morning stars sang together and all the sons of God shouted for joy."
+        },
+        {
+          "book": "Job",
+          "bookId": 18,
+          "chapter": 1,
+          "verse": 6,
+          "reference": "Job 1:6",
+          "quote": "the sons of God came to present themselves before YHWH, and the Adversary also came among them."
+        },
+        {
+          "book": "Psalms",
+          "bookId": 19,
+          "chapter": 29,
+          "verse": 1,
+          "reference": "Psalms 29:1",
+          "quote": "Ascribe to YHWH, O sons of God, ascribe to YHWH glory and strength."
+        },
+        {
+          "book": "Genesis",
+          "bookId": 1,
+          "chapter": 6,
+          "verse": 2,
+          "reference": "Genesis 6:2",
+          "quote": "the sons of God saw that the daughters of man were attractive."
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Genesis 6:1-4: many readers, ancient and modern, take 'the sons of God' as heavenly beings; others take them as the godly line of Seth marrying the line of Cain; others as powerful human rulers.",
+        "Psalm 82: some read 'gods' and 'sons of the Most High' as heavenly beings judged by God; others, noting Jesus' use of Psalm 82:6 in John 10:34-35, read them as human judges or rulers."
+      ]
+    },
+    {
+      "id": "holy-ones",
+      "name": "Holy ones",
+      "group": "Heavenly assembly",
+      "description": "'Holy ones' can mean God's people or heavenly beings. In passages about God's heavenly court and his coming, the holy ones are the heavenly beings with him.",
+      "terms": [
+        {
+          "lang": "Hebrew",
+          "term": "קְדֹשִׁים",
+          "translit": "qedoshim",
+          "strong": "H6918"
+        },
+        {
+          "lang": "Aramaic",
+          "term": "קַדִּישׁ",
+          "translit": "qaddish"
+        },
+        {
+          "lang": "Greek",
+          "term": "ἅγιοι",
+          "translit": "hagioi"
+        }
+      ],
+      "verseCount": 13,
+      "countMethod": "Verses where 'holy one(s)' most naturally refers to heavenly beings: Deuteronomy 33:2; Job 5:1; 15:15; Psalm 89:5, 7; Daniel 4:13, 17, 23; 8:13; Zechariah 14:5; 1 Thessalonians 3:13; Jude 1:14; and 2 Thessalonians 1:10 (debated). 'Holy One' as a title of God is not counted.",
+      "refs": [
+        {
+          "book": "Deuteronomy",
+          "bookId": 5,
+          "chapter": 33,
+          "verse": 2,
+          "reference": "Deuteronomy 33:2",
+          "quote": "he came from the ten thousands of holy ones, with flaming fire at his right hand."
+        },
+        {
+          "book": "Psalms",
+          "bookId": 19,
+          "chapter": 89,
+          "verse": 7,
+          "reference": "Psalms 89:7",
+          "quote": "a God greatly to be feared in the council of the holy ones"
+        },
+        {
+          "book": "Daniel",
+          "bookId": 27,
+          "chapter": 8,
+          "verse": 13,
+          "reference": "Daniel 8:13",
+          "quote": "Then I heard a holy one speaking, and another holy one said to the one who spoke"
+        },
+        {
+          "book": "Jude",
+          "bookId": 65,
+          "chapter": 1,
+          "verse": 14,
+          "reference": "Jude 1:14",
+          "quote": "Behold, the Lord came with myriads of his holy ones"
+        }
+      ],
+      "debated": true,
+      "views": [
+        "In 1 Thessalonians 3:13, 2 Thessalonians 1:10, and Zechariah 14:5, some readers understand 'holy ones' as angels, others as glorified believers, and some as both."
+      ]
+    },
+    {
+      "id": "watchers",
+      "name": "Watchers",
+      "group": "Heavenly assembly",
+      "description": "In Daniel 4 a 'watcher, a holy one' comes down from heaven with God's decree for Nebuchadnezzar.",
+      "terms": [
+        {
+          "lang": "Aramaic",
+          "term": "עִיר",
+          "translit": "ʿir",
+          "strong": "H5894"
+        }
+      ],
+      "verseCount": 3,
+      "countMethod": "Verses with the Aramaic lemma H5894: Daniel 4:13, 17, 23. English 'watchers' elsewhere (Judges 1:24; Jeremiah 4:16) and 'watcher of mankind' (Job 7:20, addressed to God) are not this term.",
+      "refs": [
+        {
+          "book": "Daniel",
+          "bookId": 27,
+          "chapter": 4,
+          "verse": 13,
+          "reference": "Daniel 4:13",
+          "quote": "behold, a watcher, a holy one, came down from heaven."
+        },
+        {
+          "book": "Daniel",
+          "bookId": 27,
+          "chapter": 4,
+          "verse": 17,
+          "reference": "Daniel 4:17",
+          "quote": "The sentence is by the decree of the watchers, the decision by the word of the holy ones"
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "divine-council",
+      "name": "The divine council (council of God)",
+      "group": "Heavenly assembly",
+      "description": "Scripture pictures God holding court among heavenly beings, as an earthly king sits among his counselors. Jeremiah asks which prophets have stood in 'the council of YHWH.'",
+      "terms": [
+        {
+          "lang": "Hebrew",
+          "term": "סוֹד",
+          "translit": "sod",
+          "strong": "H5475",
+          "note": "'council'"
+        },
+        {
+          "lang": "Hebrew",
+          "term": "עֲדַת־אֵל",
+          "translit": "adat-El",
+          "note": "'divine council' in Psalm 82:1"
+        }
+      ],
+      "verseCount": 5,
+      "countMethod": "Verses whose English speaks of God's council in heaven: Job 15:8 ('council of God'); Psalm 82:1 ('divine council'); Psalm 89:7 ('council of the holy ones'); Jeremiah 23:18 and 23:22 ('council of YHWH' / 'my council'). Other 'council' verses refer to human councils.",
+      "refs": [
+        {
+          "book": "Psalms",
+          "bookId": 19,
+          "chapter": 82,
+          "verse": 1,
+          "reference": "Psalms 82:1",
+          "quote": "God has taken his place in the divine council; in the midst of the gods he holds judgment:"
+        },
+        {
+          "book": "Job",
+          "bookId": 18,
+          "chapter": 15,
+          "verse": 8,
+          "reference": "Job 15:8",
+          "quote": "Do you listen in the council of God?"
+        },
+        {
+          "book": "Jeremiah",
+          "bookId": 24,
+          "chapter": 23,
+          "verse": 18,
+          "reference": "Jeremiah 23:18",
+          "quote": "For who among them has stood in the council of YHWH to see and to hear his word"
+        },
+        {
+          "book": "1 Kings",
+          "bookId": 11,
+          "chapter": 22,
+          "verse": 19,
+          "reference": "1 Kings 22:19",
+          "quote": "all the host of the heavens standing upon him from his right and from his left."
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Readers agree God alone is supreme. They differ on who the 'gods' in the council are: heavenly beings, or human rulers (see Psalm 82)."
+      ]
+    },
+    {
+      "id": "elders-around-throne",
+      "name": "The twenty-four elders around the throne",
+      "group": "Heavenly assembly",
+      "description": "In Revelation, twenty-four elders sit on thrones around God's throne, clothed in white with golden crowns. They worship God and the Lamb and hold 'golden bowls full of incense, which are the prayers of the saints.'",
+      "terms": [
+        {
+          "lang": "Greek",
+          "term": "πρεσβύτεροι",
+          "translit": "presbyteroi"
+        }
+      ],
+      "verseCount": 12,
+      "countMethod": "Verses in Revelation that mention the elders: 4:4, 10; 5:5, 6, 8, 11, 14; 7:11, 13; 11:16; 14:3; 19:4.",
+      "refs": [
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 4,
+          "verse": 4,
+          "reference": "Revelation 4:4",
+          "quote": "And around the throne were twenty-four thrones, and on the thrones twenty-four elders sitting, clothed in white garments, and on their heads golden crowns."
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 5,
+          "verse": 8,
+          "reference": "Revelation 5:8",
+          "quote": "the four living creatures and the twenty-four elders fell down before the Lamb, each having a harp and golden bowls full of incense, which are the prayers of the saints"
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Some see the elders as angelic beings of the heavenly court.",
+        "Others see them as representing God's redeemed people, perhaps the twelve tribes and the twelve apostles together.",
+        "The text itself does not say which."
+      ]
+    },
+    {
+      "id": "seven-spirits",
+      "name": "The seven spirits of God",
+      "group": "Heavenly assembly",
+      "description": "Revelation speaks of 'the seven spirits that are before his throne' and 'the seven spirits of God.'",
+      "terms": [
+        {
+          "lang": "Greek",
+          "term": "ἑπτὰ πνεύματα",
+          "translit": "hepta pneumata"
+        }
+      ],
+      "verseCount": 4,
+      "countMethod": "Verses saying 'seven spirits': Revelation 1:4; 3:1; 4:5; 5:6.",
+      "refs": [
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 1,
+          "verse": 4,
+          "reference": "Revelation 1:4",
+          "quote": "from the seven spirits that are before his throne,"
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 4,
+          "verse": 5,
+          "reference": "Revelation 4:5",
+          "quote": "seven lamps of fire burning before the throne, which are the seven spirits of God,"
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 5,
+          "verse": 6,
+          "reference": "Revelation 5:6",
+          "quote": "seven horns and seven eyes, which are the seven spirits of God sent out into all the earth."
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Many Christians read the seven spirits as a symbolic picture of the Holy Spirit in his fullness (compare Isaiah 11:2). Others read them as seven chief angels before God's throne. Revelation 1:4 places them in a greeting alongside God and Jesus Christ."
+      ]
+    },
+    {
+      "id": "satan",
+      "name": "Satan, the devil, and his titles",
+      "group": "Evil spiritual beings",
+      "description": "Satan ('the Adversary') accuses God's people and opposes God's work. The New Testament calls him the devil, the tempter, the evil one, the ruler of this world, and identifies him with the dragon and 'the ancient serpent.' He is a creature under God's authority and is finally thrown into the lake of fire.",
+      "terms": [
+        {
+          "lang": "Hebrew",
+          "term": "שָׂטָן",
+          "translit": "satan",
+          "strong": "H7854",
+          "note": "Rendered 'Satan' or, in Job, 'the Adversary'."
+        },
+        {
+          "lang": "Greek",
+          "term": "Σατανᾶς",
+          "translit": "Satanas"
+        },
+        {
+          "lang": "Greek",
+          "term": "διάβολος",
+          "translit": "diabolos",
+          "note": "'devil', literally 'slanderer'; also used of human slanderers."
+        }
+      ],
+      "verseCount": 77,
+      "countMethod": "Union of verses whose English says 'Satan' (36), Job verses that say 'the Adversary' for ha-satan (11), and verses whose English says 'devil' (32). Other titles such as 'the evil one' and 'the ruler of this world' are not counted.",
+      "refs": [
+        {
+          "book": "Job",
+          "bookId": 18,
+          "chapter": 1,
+          "verse": 6,
+          "reference": "Job 1:6",
+          "quote": "the sons of God came to present themselves before YHWH, and the Adversary also came among them."
+        },
+        {
+          "book": "Zechariah",
+          "bookId": 38,
+          "chapter": 3,
+          "verse": 1,
+          "reference": "Zechariah 3:1",
+          "quote": "Satan standing at his right hand to accuse him."
+        },
+        {
+          "book": "Matthew",
+          "bookId": 40,
+          "chapter": 4,
+          "verse": 10,
+          "reference": "Matthew 4:10",
+          "quote": "Then Jesus says to him, Go away, Satan;"
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 12,
+          "verse": 9,
+          "reference": "Revelation 12:9",
+          "quote": "the great dragon was thrown down, the ancient serpent, the one called Devil and Satan"
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 20,
+          "verse": 10,
+          "reference": "Revelation 20:10",
+          "quote": "And the devil who deceives them was thrown into the lake of fire and sulfur"
+        }
+      ],
+      "debated": false,
+      "notes": "In Job the Miller text says 'the Adversary' rather than 'Satan' for the same Hebrew word. Elsewhere the Hebrew satan is used of human adversaries (for example 1 Kings 11:14) and of the angel of YHWH opposing Balaam (Numbers 22:22)."
+    },
+    {
+      "id": "fallen-angels",
+      "name": "Fallen angels (the devil's angels)",
+      "group": "Evil spiritual beings",
+      "description": "Jesus speaks of 'the eternal fire prepared for the devil and his angels,' and Revelation describes the dragon's angels fighting and being thrown down. Peter and Jude speak of angels who sinned and are kept for judgment.",
+      "terms": [
+        {
+          "lang": "Greek",
+          "term": "ἄγγελοι",
+          "translit": "angeloi"
+        }
+      ],
+      "verseCount": 6,
+      "countMethod": "Verses: Matthew 25:41; 2 Peter 2:4; Jude 1:6; Revelation 12:4, 7, 9.",
+      "refs": [
+        {
+          "book": "Matthew",
+          "bookId": 40,
+          "chapter": 25,
+          "verse": 41,
+          "reference": "Matthew 25:41",
+          "quote": "the eternal fire prepared for the devil and his angels."
+        },
+        {
+          "book": "2 Peter",
+          "bookId": 61,
+          "chapter": 2,
+          "verse": 4,
+          "reference": "2 Peter 2:4",
+          "quote": "God did not spare the angels who sinned, but cast them into Tartarus in chains of gloom"
+        },
+        {
+          "book": "Jude",
+          "bookId": 65,
+          "chapter": 1,
+          "verse": 6,
+          "reference": "Jude 1:6",
+          "quote": "angels who did not keep their own domain, but abandoned their proper dwelling"
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 12,
+          "verse": 9,
+          "reference": "Revelation 12:9",
+          "quote": "his angels were thrown down with him."
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Many connect the angels who sinned in 2 Peter and Jude with the 'sons of God' of Genesis 6. Others connect them with a rebellion before or apart from Genesis 6. The passages do not name the sin."
+      ]
+    },
+    {
+      "id": "demons",
+      "name": "Demons and unclean or evil spirits",
+      "group": "Evil spiritual beings",
+      "description": "Demons are evil spirits that can afflict and possess people. Jesus and his disciples cast them out, and the demons recognize who Jesus is. The Old Testament says Israel sacrificed to demons, and Paul says pagan sacrifices are offered to demons.",
+      "terms": [
+        {
+          "lang": "Hebrew",
+          "term": "שֵׁדִים",
+          "translit": "shedim",
+          "strong": "H7700"
+        },
+        {
+          "lang": "Greek",
+          "term": "δαιμόνιον / δαίμων",
+          "translit": "daimonion / daimōn"
+        },
+        {
+          "lang": "Greek",
+          "term": "πνεῦμα ἀκάθαρτον",
+          "translit": "pneuma akatharton",
+          "note": "'unclean spirit'"
+        },
+        {
+          "lang": "Greek",
+          "term": "πνεῦμα πονηρόν",
+          "translit": "pneuma ponēron",
+          "note": "'evil spirit'"
+        }
+      ],
+      "verseCount": 104,
+      "countMethod": "Union of: verses whose English contains 'demon', 'demons', 'demoniac', 'demonized', 'demon-possessed', or 'demonic', excluding 'demonstration' (72), plus Acts 17:18, where Greek daimonion is rendered 'divinities' (73 demon verses); verses saying 'unclean spirit(s)' (22); and verses saying 'evil spirit(s)' (13). Union total 104.",
+      "refs": [
+        {
+          "book": "Deuteronomy",
+          "bookId": 5,
+          "chapter": 32,
+          "verse": 17,
+          "reference": "Deuteronomy 32:17",
+          "quote": "They sacrificed to demons that were no gods, to gods they had never known"
+        },
+        {
+          "book": "Mark",
+          "bookId": 41,
+          "chapter": 1,
+          "verse": 24,
+          "reference": "Mark 1:24",
+          "quote": "Have you come to destroy us? I know you, who you are, the holy one of God."
+        },
+        {
+          "book": "Luke",
+          "bookId": 42,
+          "chapter": 10,
+          "verse": 17,
+          "reference": "Luke 10:17",
+          "quote": "Lord, even the demons are subject to us in your name."
+        },
+        {
+          "book": "1 Corinthians",
+          "bookId": 46,
+          "chapter": 10,
+          "verse": 20,
+          "reference": "1 Corinthians 10:20",
+          "quote": "what they sacrifice, they sacrifice to demons and not to God."
+        },
+        {
+          "book": "James",
+          "bookId": 59,
+          "chapter": 2,
+          "verse": 19,
+          "reference": "James 2:19",
+          "quote": "Even the demons believe and shudder."
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "goat-demons",
+      "name": "Goat-demons (se'irim)",
+      "group": "Evil spiritual beings",
+      "description": "Israel was forbidden to sacrifice to the 'goat-demons,' and Jeroboam appointed priests for them. The same Hebrew word is used for wild goats and male goats.",
+      "terms": [
+        {
+          "lang": "Hebrew",
+          "term": "שְׂעִירִם",
+          "translit": "se'irim",
+          "strong": "H8163"
+        }
+      ],
+      "verseCount": 2,
+      "countMethod": "Verses where the English says 'goat-demons': Leviticus 17:7; 2 Chronicles 11:15. Isaiah 13:21 and 34:14 use the same Hebrew word but render it 'wild goats'.",
+      "refs": [
+        {
+          "book": "Leviticus",
+          "bookId": 3,
+          "chapter": 17,
+          "verse": 7,
+          "reference": "Leviticus 17:7",
+          "quote": "they shall no longer sacrifice their sacrifices to the goat-demons after which they play the harlot."
+        },
+        {
+          "book": "2 Chronicles",
+          "bookId": 14,
+          "chapter": 11,
+          "verse": 15,
+          "reference": "2 Chronicles 11:15",
+          "quote": "priests for the high places and for the goat-demons and for the calves that he had made."
+        },
+        {
+          "book": "Isaiah",
+          "bookId": 23,
+          "chapter": 34,
+          "verse": 14,
+          "reference": "Isaiah 34:14",
+          "quote": "the wild goat shall cry to his fellow"
+        }
+      ],
+      "debated": false,
+      "notes": "Whether the 'wild goats' of Isaiah 13:21 and 34:14 are ordinary animals or goat-demons haunting ruins is debated; the Miller text reads them as animals."
+    },
+    {
+      "id": "spirits-sent-by-god",
+      "name": "Spirits sent from God (lying spirit, evil spirit)",
+      "group": "Evil spiritual beings",
+      "description": "In a few passages God sends or permits a spirit to bring about judgment: a spirit becomes 'a spirit of falsehood' in the mouth of Ahab's prophets, God sends 'an evil spirit' between Abimelech and Shechem, and 'an evil spirit from YHWH' torments Saul.",
+      "terms": [
+        {
+          "lang": "Hebrew",
+          "term": "רוּחַ",
+          "translit": "ruach"
+        },
+        {
+          "lang": "Hebrew",
+          "term": "רוּחַ שֶׁקֶר",
+          "translit": "ruach sheqer",
+          "note": "'spirit of falsehood'"
+        }
+      ],
+      "verseCount": 12,
+      "countMethod": "Verses: 1 Kings 22:21-23; 2 Chronicles 18:20-22; Judges 9:23; 1 Samuel 16:14-16, 23; 18:10; 19:9.",
+      "refs": [
+        {
+          "book": "1 Kings",
+          "bookId": 11,
+          "chapter": 22,
+          "verse": 22,
+          "reference": "1 Kings 22:22",
+          "quote": "I will go out and I will be a spirit of falsehood in the mouth of all his prophets"
+        },
+        {
+          "book": "Judges",
+          "bookId": 7,
+          "chapter": 9,
+          "verse": 23,
+          "reference": "Judges 9:23",
+          "quote": "And God sent an evil spirit between Abimelech and the lords of Shechem"
+        },
+        {
+          "book": "1 Samuel",
+          "bookId": 9,
+          "chapter": 16,
+          "verse": 14,
+          "reference": "1 Samuel 16:14",
+          "quote": "the Spirit of YHWH departed from Saul, and an evil spirit from YHWH tormented him."
+        }
+      ],
+      "debated": false,
+      "notes": "The text presents these spirits as acting under God's rule, not as independent powers."
+    },
+    {
+      "id": "powers",
+      "name": "Rulers, authorities, powers, thrones, dominions, and world-rulers",
+      "group": "Evil spiritual beings",
+      "description": "Paul uses titles of rank for spiritual powers. He says they were created in Christ, that Christ is far above them, and that believers struggle against them. Daniel speaks of the 'prince of the kingdom of Persia' and the 'prince of Greece' opposing God's messenger.",
+      "terms": [
+        {
+          "lang": "Greek",
+          "term": "ἀρχαί",
+          "translit": "archai",
+          "note": "'rulers' / 'rule'"
+        },
+        {
+          "lang": "Greek",
+          "term": "ἐξουσίαι",
+          "translit": "exousiai",
+          "note": "'authorities'"
+        },
+        {
+          "lang": "Greek",
+          "term": "δυνάμεις",
+          "translit": "dynameis",
+          "note": "'powers'"
+        },
+        {
+          "lang": "Greek",
+          "term": "κυριότητες",
+          "translit": "kyriotētes",
+          "note": "'dominion' / 'lordships'"
+        },
+        {
+          "lang": "Greek",
+          "term": "θρόνοι",
+          "translit": "thronoi",
+          "note": "'thrones'"
+        },
+        {
+          "lang": "Greek",
+          "term": "κοσμοκράτορες",
+          "translit": "kosmokratores",
+          "note": "'world-rulers'"
+        },
+        {
+          "lang": "Greek",
+          "term": "στοιχεῖα",
+          "translit": "stoicheia",
+          "note": "'elemental principles' / 'elements'"
+        },
+        {
+          "lang": "Hebrew",
+          "term": "שַׂר",
+          "translit": "sar",
+          "note": "'prince' (Daniel 10)"
+        }
+      ],
+      "verseCount": 17,
+      "countMethod": "Verses where these rank-words refer to spiritual powers: Romans 8:38; 1 Corinthians 2:6, 8; 15:24; Ephesians 1:21; 3:10; 6:12; Colossians 1:16; 2:10, 15; 1 Peter 3:22; Galatians 4:3, 9; Colossians 2:8, 20; Daniel 10:13, 20. Human rulers and authorities are not counted.",
+      "refs": [
+        {
+          "book": "Ephesians",
+          "bookId": 49,
+          "chapter": 6,
+          "verse": 12,
+          "reference": "Ephesians 6:12",
+          "quote": "our struggle is not against blood and flesh, but against the rulers, against the authorities, against the world-rulers of this darkness, against the spiritual forces of evil in the heavenly places."
+        },
+        {
+          "book": "Colossians",
+          "bookId": 51,
+          "chapter": 1,
+          "verse": 16,
+          "reference": "Colossians 1:16",
+          "quote": "the visible and the invisible, whether thrones or lordships or rulers or authorities; all things through him and for him have been created"
+        },
+        {
+          "book": "Colossians",
+          "bookId": 51,
+          "chapter": 2,
+          "verse": 15,
+          "reference": "Colossians 2:15",
+          "quote": "having stripped the rulers and the authorities, he made a public display of them, triumphing over them in him."
+        },
+        {
+          "book": "Daniel",
+          "bookId": 27,
+          "chapter": 10,
+          "verse": 13,
+          "reference": "Daniel 10:13",
+          "quote": "The prince of the kingdom of Persia withstood me twenty-one days, but Michael, one of the chief princes, came to help me"
+        }
+      ],
+      "debated": true,
+      "views": [
+        "'The rulers of this age' (1 Corinthians 2:6, 8) may mean human rulers, spiritual powers, or both. The 'elemental principles/elements of the world' (Galatians 4:3, 9; Colossians 2:8, 20) may mean basic religious principles or spiritual powers; readers differ."
+      ]
+    },
+    {
+      "id": "foreign-gods",
+      "name": "Foreign gods and idols",
+      "group": "Other gods and idols",
+      "description": "The nations worshiped gods such as Baal, Molech, Chemosh, Dagon, and Asherah. Scripture calls them 'other gods' and forbids worshiping them. It often mocks idols as lifeless objects made by human hands, yet it also says that sacrifices to them are offered to demons.",
+      "terms": [
+        {
+          "lang": "Hebrew",
+          "term": "אֱלֹהִים אֲחֵרִים",
+          "translit": "elohim acherim",
+          "note": "'other gods'"
+        },
+        {
+          "lang": "Hebrew",
+          "term": "אֱלִילִים",
+          "translit": "elilim",
+          "strong": "H457",
+          "note": "'worthless idols'"
+        },
+        {
+          "lang": "Hebrew",
+          "term": "גִּלּוּלִים",
+          "translit": "gillulim",
+          "strong": "H1544"
+        },
+        {
+          "lang": "Greek",
+          "term": "εἴδωλον",
+          "translit": "eidōlon"
+        }
+      ],
+      "verseCount": 72,
+      "countMethod": "Verses whose English says 'other gods' (63) or 'foreign gods' (9), combined. Named gods are listed separately under Named beings.",
+      "refs": [
+        {
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 20,
+          "verse": 3,
+          "reference": "Exodus 20:3",
+          "quote": "You shall have no other gods before me."
+        },
+        {
+          "book": "Psalms",
+          "bookId": 19,
+          "chapter": 96,
+          "verse": 5,
+          "reference": "Psalms 96:5",
+          "quote": "For all the gods of the peoples are worthless idols, but YHWH made the heavens."
+        },
+        {
+          "book": "Psalms",
+          "bookId": 19,
+          "chapter": 115,
+          "verse": 5,
+          "reference": "Psalms 115:5",
+          "quote": "They have mouths, but do not speak; eyes, but do not see."
+        },
+        {
+          "book": "Deuteronomy",
+          "bookId": 5,
+          "chapter": 32,
+          "verse": 17,
+          "reference": "Deuteronomy 32:17",
+          "quote": "They sacrificed to demons that were no gods"
+        },
+        {
+          "book": "1 Corinthians",
+          "bookId": 46,
+          "chapter": 8,
+          "verse": 4,
+          "reference": "1 Corinthians 8:4",
+          "quote": "we know that an idol is nothing in the world and that there is no God but one."
+        },
+        {
+          "book": "1 Corinthians",
+          "bookId": 46,
+          "chapter": 10,
+          "verse": 20,
+          "reference": "1 Corinthians 10:20",
+          "quote": "what they sacrifice, they sacrifice to demons and not to God."
+        }
+      ],
+      "debated": false,
+      "notes": "The catalog reports what the text says: idols are described as powerless and 'nothing,' and yet sacrifices to idols are linked with demons."
+    },
+    {
+      "id": "teraphim",
+      "name": "Teraphim (household gods)",
+      "group": "Other gods and idols",
+      "description": "Household images that Rachel stole from Laban and that were used in divination. The Miller text calls them 'teraphim' or 'household gods.'",
+      "terms": [
+        {
+          "lang": "Hebrew",
+          "term": "תְּרָפִים",
+          "translit": "teraphim",
+          "strong": "H8655"
+        }
+      ],
+      "verseCount": 15,
+      "countMethod": "Verses with the Hebrew lemma H8655. In 1 Samuel 15:23 the English renders it 'idolatry'.",
+      "refs": [
+        {
+          "book": "Genesis",
+          "bookId": 1,
+          "chapter": 31,
+          "verse": 19,
+          "reference": "Genesis 31:19",
+          "quote": "Rachel stole the household gods that belonged to her father."
+        },
+        {
+          "book": "Ezekiel",
+          "bookId": 26,
+          "chapter": 21,
+          "verse": 21,
+          "reference": "Ezekiel 21:21",
+          "quote": "He shakes the arrows; he consults the teraphim; he looks at the liver."
+        },
+        {
+          "book": "Zechariah",
+          "bookId": 38,
+          "chapter": 10,
+          "verse": 2,
+          "reference": "Zechariah 10:2",
+          "quote": "For the household gods utter nonsense, and the diviners see lies"
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "nephilim-giants",
+      "name": "Nephilim and the giant clans (Rephaim, Anakim, Emim, Zamzummim)",
+      "group": "Debated and mysterious figures",
+      "description": "The Nephilim are mentioned in Genesis 6:4 and Numbers 13:33. The spies say the sons of Anak 'come from the Nephilim.' Other tall peoples, the Rephaim, Emim, and Zamzummim, are described as 'great and numerous and tall.'",
+      "terms": [
+        {
+          "lang": "Hebrew",
+          "term": "נְפִלִים",
+          "translit": "nephilim",
+          "strong": "H5303"
+        },
+        {
+          "lang": "Hebrew",
+          "term": "רְפָאִים",
+          "translit": "repha'im",
+          "strong": "H7497"
+        },
+        {
+          "lang": "Hebrew",
+          "term": "עֲנָקִים",
+          "translit": "anaqim"
+        }
+      ],
+      "verseCount": 2,
+      "countMethod": "Verses naming the Nephilim: Genesis 6:4; Numbers 13:33. Related giant clans are listed in the notes.",
+      "refs": [
+        {
+          "book": "Genesis",
+          "bookId": 1,
+          "chapter": 6,
+          "verse": 4,
+          "reference": "Genesis 6:4",
+          "quote": "The Nephilim were on the earth in those days, and also afterward, when the sons of God came in to the daughters of man and they bore children to them."
+        },
+        {
+          "book": "Numbers",
+          "bookId": 4,
+          "chapter": 13,
+          "verse": 33,
+          "reference": "Numbers 13:33",
+          "quote": "And there we saw the Nephilim (the sons of Anak, who come from the Nephilim), and we seemed to ourselves like grasshoppers"
+        },
+        {
+          "book": "Deuteronomy",
+          "bookId": 5,
+          "chapter": 2,
+          "verse": 11,
+          "reference": "Deuteronomy 2:11",
+          "quote": "They are also counted as Rephaim, like the Anakim, but the Moabites call them Emim."
+        },
+        {
+          "book": "Deuteronomy",
+          "bookId": 5,
+          "chapter": 3,
+          "verse": 11,
+          "reference": "Deuteronomy 3:11",
+          "quote": "For only Og king of Bashan remained of the remnant of the Rephaim."
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Some read the Nephilim as the offspring of heavenly beings ('sons of God') and human women.",
+        "Others read them as mighty or violent people, and the 'sons of God' as humans.",
+        "The text calls them 'the mighty men who were of old, the men of renown' but does not explain the word Nephilim."
+      ],
+      "notes": "Rephaim as a people: Genesis 14:5; 15:20; Deuteronomy 2:11, 20; 3:11, 13; and others. The same Hebrew word is used for the shades of the dead (see 'Spirits of the dead')."
+    },
+    {
+      "id": "spirits-of-dead",
+      "name": "Spirits of the dead, mediums, and Samuel at En-dor",
+      "group": "Debated and mysterious figures",
+      "description": "The law forbids turning to mediums and spiritists or seeking the dead. At En-dor Saul asks a medium to bring up Samuel, and the narrative says Samuel spoke to him. The dead in Sheol are sometimes called 'the shades' (Hebrew rephaim).",
+      "terms": [
+        {
+          "lang": "Hebrew",
+          "term": "אוֹב",
+          "translit": "ʾov",
+          "strong": "H178",
+          "note": "'medium', 'ghost'"
+        },
+        {
+          "lang": "Hebrew",
+          "term": "יִדְּעֹנִי",
+          "translit": "yiddeʿoni",
+          "strong": "H3049",
+          "note": "'spiritist'"
+        },
+        {
+          "lang": "Hebrew",
+          "term": "רְפָאִים",
+          "translit": "repha'im",
+          "strong": "H7496",
+          "note": "'shades', 'the dead'"
+        }
+      ],
+      "verseCount": 15,
+      "countMethod": "Verses with the Hebrew lemma for medium/ghost (H178), excluding Job 32:19 where it means wineskins, combined with the lemma for spiritist (H3049): 15 verses.",
+      "refs": [
+        {
+          "book": "Leviticus",
+          "bookId": 3,
+          "chapter": 19,
+          "verse": 31,
+          "reference": "Leviticus 19:31",
+          "quote": "Do not turn to mediums or to spiritists."
+        },
+        {
+          "book": "1 Samuel",
+          "bookId": 9,
+          "chapter": 28,
+          "verse": 13,
+          "reference": "1 Samuel 28:13",
+          "quote": "I saw a divine being coming up from the earth."
+        },
+        {
+          "book": "1 Samuel",
+          "bookId": 9,
+          "chapter": 28,
+          "verse": 15,
+          "reference": "1 Samuel 28:15",
+          "quote": "And Samuel said to Saul, Why have you disturbed me by bringing me up?"
+        },
+        {
+          "book": "Isaiah",
+          "bookId": 23,
+          "chapter": 8,
+          "verse": 19,
+          "reference": "Isaiah 8:19",
+          "quote": "should not a people inquire of their God? Should they inquire of the dead on behalf of the living?"
+        },
+        {
+          "book": "Isaiah",
+          "bookId": 23,
+          "chapter": 14,
+          "verse": 9,
+          "reference": "Isaiah 14:9",
+          "quote": "Sheol beneath is stirred up to meet you when you come; it rouses the shades to greet you"
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Some readers take the figure at En-dor to be Samuel himself, allowed by God to appear.",
+        "Others think it was a deceptive spirit or a demonic impersonation, since consulting the dead is forbidden.",
+        "The narrative calls him Samuel and records his words, but it does not settle how the appearance happened."
+      ]
+    },
+    {
+      "id": "lilith",
+      "name": "Lilith (the 'night bird' of Isaiah 34:14)",
+      "group": "Debated and mysterious figures",
+      "description": "Isaiah 34:14 lists creatures that will inhabit ruined Edom. The Hebrew includes lilith, which the Miller text renders 'night bird.'",
+      "terms": [
+        {
+          "lang": "Hebrew",
+          "term": "לִּילִית",
+          "translit": "lilith",
+          "strong": "H3917"
+        }
+      ],
+      "verseCount": 1,
+      "countMethod": "Verses with the Hebrew lemma H3917: Isaiah 34:14 only. The English word 'Lilith' does not appear.",
+      "refs": [
+        {
+          "book": "Isaiah",
+          "bookId": 23,
+          "chapter": 34,
+          "verse": 14,
+          "reference": "Isaiah 34:14",
+          "quote": "indeed, there the night bird settles and finds for herself a resting place."
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Some translations render lilith as a night bird or owl; others as a night creature or night demon, reflecting later Jewish folklore about a female demon. The verse itself describes the desolation of Edom and does not explain the word."
+      ]
+    },
+    {
+      "id": "sea-monsters",
+      "name": "Leviathan, Rahab, and Behemoth",
+      "group": "Debated and mysterious figures",
+      "description": "Leviathan is described as a mighty sea creature that God formed and, in poetry, as a fleeing serpent God crushed or will punish. Rahab is a sea monster or dragon that God shattered, and a poetic name for Egypt. Behemoth is a powerful grass-eating creature God made.",
+      "terms": [
+        {
+          "lang": "Hebrew",
+          "term": "לִוְיָתָן",
+          "translit": "livyatan",
+          "strong": "H3882"
+        },
+        {
+          "lang": "Hebrew",
+          "term": "רַהַב",
+          "translit": "rahav",
+          "strong": "H7293"
+        },
+        {
+          "lang": "Hebrew",
+          "term": "בְּהֵמוֹת",
+          "translit": "behemot",
+          "strong": "H930"
+        },
+        {
+          "lang": "Hebrew",
+          "term": "תַּנִּין",
+          "translit": "tannin",
+          "strong": "H8577",
+          "note": "'dragon', 'sea monster'"
+        }
+      ],
+      "verseCount": 11,
+      "countMethod": "Leviathan (5 verses: Job 3:8; 41:1; Psalm 74:14; 104:26; Isaiah 27:1), Rahab as the sea monster or poetic name for Egypt (6 verses: Job 9:13; 26:12; Psalm 87:4; 89:10; Isaiah 30:7; 51:9; Rahab of Jericho is a different person and is not counted), and Behemoth (Job 40:15). Total 12.",
+      "refs": [
+        {
+          "book": "Psalms",
+          "bookId": 19,
+          "chapter": 104,
+          "verse": 26,
+          "reference": "Psalms 104:26",
+          "quote": "There go the ships, and Leviathan, which you formed to play in it."
+        },
+        {
+          "book": "Psalms",
+          "bookId": 19,
+          "chapter": 74,
+          "verse": 14,
+          "reference": "Psalms 74:14",
+          "quote": "You crushed the heads of Leviathan; you gave him as food for the creatures of the wilderness."
+        },
+        {
+          "book": "Isaiah",
+          "bookId": 23,
+          "chapter": 27,
+          "verse": 1,
+          "reference": "Isaiah 27:1",
+          "quote": "YHWH with his hard and great and strong sword will punish Leviathan the fleeing serpent"
+        },
+        {
+          "book": "Isaiah",
+          "bookId": 23,
+          "chapter": 51,
+          "verse": 9,
+          "reference": "Isaiah 51:9",
+          "quote": "Was it not you who cut Rahab in pieces, who pierced the dragon?"
+        },
+        {
+          "book": "Job",
+          "bookId": 18,
+          "chapter": 40,
+          "verse": 15,
+          "reference": "Job 40:15",
+          "quote": "Behold now Behemoth, which I made as I made you; it eats grass like an ox."
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Some read these as real animals, such as the crocodile, whale, or hippopotamus (especially in Job 40-41).",
+        "Others read Leviathan and Rahab in the poetic passages as images of the sea's chaos or of proud nations such as Egypt, defeated by God.",
+        "In every case the text presents them as under God's power."
+      ]
+    },
+    {
+      "id": "abaddon",
+      "name": "Abaddon (Apollyon)",
+      "group": "Debated and mysterious figures",
+      "description": "In the Old Testament Abaddon is a place of destruction, often paired with Sheol. In Revelation 9:11 it is the name of 'the angel of the abyss,' king over the locusts.",
+      "terms": [
+        {
+          "lang": "Hebrew",
+          "term": "אֲבַדּוֹן",
+          "translit": "avaddon",
+          "strong": "H11"
+        },
+        {
+          "lang": "Greek",
+          "term": "Ἀβαδδών / Ἀπολλύων",
+          "translit": "Abaddōn / Apollyōn"
+        }
+      ],
+      "verseCount": 7,
+      "countMethod": "Verses whose English says 'Abaddon': Job 26:6; 28:22; 31:12; Psalm 88:11; Proverbs 15:11; 27:20; Revelation 9:11.",
+      "refs": [
+        {
+          "book": "Job",
+          "bookId": 18,
+          "chapter": 28,
+          "verse": 22,
+          "reference": "Job 28:22",
+          "quote": "Abaddon and Death say, \"With our ears we have heard a report of it.\""
+        },
+        {
+          "book": "Proverbs",
+          "bookId": 20,
+          "chapter": 15,
+          "verse": 11,
+          "reference": "Proverbs 15:11",
+          "quote": "Sheol and Abaddon are before YHWH; how much more the hearts of the children of man."
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 9,
+          "verse": 11,
+          "reference": "Revelation 9:11",
+          "quote": "They have over them a king, the angel of the abyss; his name in Hebrew is Abaddon, and in Greek he has the name Apollyon."
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Readers differ on whether the angel of the abyss is a fallen angel or an angel carrying out God's judgment."
+      ]
+    },
+    {
+      "id": "dragon-beast-false-prophet",
+      "name": "The dragon, the beast, and the false prophet",
+      "group": "Evil spiritual beings",
+      "description": "In Revelation the dragon is identified as 'the ancient serpent, who is the Devil and Satan.' He gives his authority to a beast from the sea. A second beast from the earth, later called 'the false prophet,' makes the earth worship the first beast.",
+      "terms": [
+        {
+          "lang": "Greek",
+          "term": "δράκων",
+          "translit": "drakōn"
+        },
+        {
+          "lang": "Greek",
+          "term": "θηρίον",
+          "translit": "thērion"
+        },
+        {
+          "lang": "Greek",
+          "term": "ψευδοπροφήτης",
+          "translit": "pseudoprophētēs"
+        }
+      ],
+      "verseCount": 37,
+      "countMethod": "Union of Revelation verses with Greek δράκων (12) and Revelation verses with Greek θηρίον referring to the beast (29; excluding Revelation 6:8 and 18:2, where it means ordinary wild beasts). The three verses calling the second beast 'the false prophet' (Revelation 16:13; 19:20; 20:10) are already included. Total 37.",
+      "refs": [
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 12,
+          "verse": 3,
+          "reference": "Revelation 12:3",
+          "quote": "behold, a great fiery red dragon having seven heads and ten horns"
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 13,
+          "verse": 2,
+          "reference": "Revelation 13:2",
+          "quote": "And the dragon gave to it his power and his throne and great authority."
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 13,
+          "verse": 11,
+          "reference": "Revelation 13:11",
+          "quote": "And I saw another beast coming up out of the earth, and it had two horns like a lamb and it spoke like a dragon."
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 19,
+          "verse": 20,
+          "reference": "Revelation 19:20",
+          "quote": "And the beast was seized, and with it the false prophet who performed the signs before it"
+        }
+      ],
+      "debated": true,
+      "views": [
+        "The beasts are widely understood as symbols of oppressive powers or empires opposed to God, empowered by Satan. Christians differ on how and when these visions are fulfilled."
+      ]
+    },
+    {
+      "id": "destroyer",
+      "name": "The destroyer",
+      "group": "Heavenly servants",
+      "description": "At the Passover, YHWH 'will not allow the destroyer to enter your houses.' Paul refers to those who 'were destroyed by the destroyer.' The destroying angel of 2 Samuel 24 and 1 Chronicles 21 is the angel of YHWH.",
+      "terms": [
+        {
+          "lang": "Hebrew",
+          "term": "מַשְׁחִית",
+          "translit": "mashchit"
+        },
+        {
+          "lang": "Greek",
+          "term": "ὀλοθρεύων",
+          "translit": "olothreuōn"
+        }
+      ],
+      "verseCount": 4,
+      "countMethod": "Verses: Exodus 12:23; 1 Corinthians 10:10; 2 Samuel 24:16; 1 Chronicles 21:15 ('the destroying angel').",
+      "refs": [
+        {
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 12,
+          "verse": 23,
+          "reference": "Exodus 12:23",
+          "quote": "YHWH will pass over the door and will not allow the destroyer to enter your houses to strike you."
+        },
+        {
+          "book": "1 Corinthians",
+          "bookId": 46,
+          "chapter": 10,
+          "verse": 10,
+          "reference": "1 Corinthians 10:10",
+          "quote": "Nor grumble, as some of them grumbled and were destroyed by the destroyer."
+        },
+        {
+          "book": "1 Chronicles",
+          "bookId": 13,
+          "chapter": 21,
+          "verse": 15,
+          "reference": "1 Chronicles 21:15",
+          "quote": "he said to the destroying angel, Enough! Now relax your hand."
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Some see the destroyer as an angel sent by God; others note that Exodus 12:23 also says 'YHWH will pass through to strike the Egyptians.'"
+      ]
+    },
+    {
+      "id": "commander-army-yhwh",
+      "name": "The commander of the army of YHWH",
+      "group": "Heavenly servants",
+      "description": "Near Jericho Joshua meets a man with a drawn sword who says he is 'the commander of the army of YHWH.' Joshua bows down, and he is told to remove his sandal because the place is holy.",
+      "terms": [
+        {
+          "lang": "Hebrew",
+          "term": "שַׂר־צְבָא־יְהוָה",
+          "translit": "sar-tseva-YHWH"
+        }
+      ],
+      "verseCount": 2,
+      "countMethod": "Joshua 5:14 and 5:15.",
+      "refs": [
+        {
+          "book": "Joshua",
+          "bookId": 6,
+          "chapter": 5,
+          "verse": 14,
+          "reference": "Joshua 5:14",
+          "quote": "No, for I am the commander of the army of YHWH; now I have come. And Joshua fell on his face to the ground and bowed down"
+        },
+        {
+          "book": "Joshua",
+          "bookId": 6,
+          "chapter": 5,
+          "verse": 15,
+          "reference": "Joshua 5:15",
+          "quote": "Remove your sandal from upon your foot, for the place on which you are standing is holy."
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Some see this figure as an angel, perhaps the angel of YHWH; others see a divine appearance, noting that Joshua bows and the ground is called holy, as at the burning bush (Exodus 3:5)."
+      ]
+    },
+    {
+      "id": "four-horsemen",
+      "name": "The four horsemen",
+      "group": "Debated and mysterious figures",
+      "description": "When the Lamb opens the first four seals, four horses and their riders go out. The fourth rider 'his name was Death, and Hades was following with him.'",
+      "terms": [
+        {
+          "lang": "Greek",
+          "term": "ἵππος",
+          "translit": "hippos"
+        }
+      ],
+      "verseCount": 4,
+      "countMethod": "Revelation 6:2, 4, 5, 8.",
+      "refs": [
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 6,
+          "verse": 2,
+          "reference": "Revelation 6:2",
+          "quote": "behold, a white horse, and the one sitting on it having a bow, and a crown was given to him"
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 6,
+          "verse": 8,
+          "reference": "Revelation 6:8",
+          "quote": "a pale green horse, and the one sitting upon it, his name was Death, and Hades was following with him"
+        }
+      ],
+      "debated": true,
+      "views": [
+        "The riders are visionary figures rather than a named class of beings. The rider on the white horse is read by some as Christ or the gospel and by others as conquest or a false messiah."
+      ]
+    },
+    {
+      "id": "azazel",
+      "name": "Azazel",
+      "group": "Debated and mysterious figures",
+      "description": "On the Day of Atonement one goat is chosen 'for YHWH' and the other 'for Azazel,' and it is sent away 'to Azazel into the wilderness.'",
+      "terms": [
+        {
+          "lang": "Hebrew",
+          "term": "עֲזָאזֵל",
+          "translit": "ʿazaʾzel"
+        }
+      ],
+      "verseCount": 3,
+      "countMethod": "Leviticus 16:8, 10, 26.",
+      "refs": [
+        {
+          "book": "Leviticus",
+          "bookId": 3,
+          "chapter": 16,
+          "verse": 8,
+          "reference": "Leviticus 16:8",
+          "quote": "one lot for YHWH and the other lot for Azazel."
+        },
+        {
+          "book": "Leviticus",
+          "bookId": 3,
+          "chapter": 16,
+          "verse": 10,
+          "reference": "Leviticus 16:10",
+          "quote": "to send it away to Azazel into the wilderness."
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Azazel has been understood as a name for a wilderness demon, as a place, or as a term meaning 'complete removal' (the source of the English 'scapegoat'). The text does not explain the word."
+      ]
+    }
+  ],
+  "namedBeings": [
+    {
+      "id": "michael",
+      "name": "Michael",
+      "aliases": [
+        "Michael the archangel",
+        "one of the chief princes",
+        "the great prince",
+        "your prince"
+      ],
+      "type": "Archangel; angelic prince",
+      "typeIds": [
+        "archangel",
+        "angels"
+      ],
+      "description": "Michael is the only angel called 'the archangel.' Daniel calls him 'one of the chief princes' and 'your prince,' who has charge of God's people. He fights the dragon with his angels.",
+      "refs": [
+        {
+          "book": "Daniel",
+          "bookId": 27,
+          "chapter": 10,
+          "verse": 13,
+          "reference": "Daniel 10:13",
+          "quote": "Michael, one of the chief princes, came to help me"
+        },
+        {
+          "book": "Daniel",
+          "bookId": 27,
+          "chapter": 10,
+          "verse": 21,
+          "reference": "Daniel 10:21",
+          "quote": "there is none who contends by my side against these except Michael, your prince."
+        },
+        {
+          "book": "Daniel",
+          "bookId": 27,
+          "chapter": 12,
+          "verse": 1,
+          "reference": "Daniel 12:1",
+          "quote": "At that time shall arise Michael, the great prince who has charge of your people."
+        },
+        {
+          "book": "Jude",
+          "bookId": 65,
+          "chapter": 1,
+          "verse": 9,
+          "reference": "Jude 1:9",
+          "quote": "But Michael the archangel, when he disputed with the devil and argued about the body of Moses"
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 12,
+          "verse": 7,
+          "reference": "Revelation 12:7",
+          "quote": "Michael and his angels fighting with the dragon."
+        }
+      ],
+      "debated": false,
+      "notes": "Other men named Michael appear in the Old Testament (for example Numbers 13:13); those are not the angel."
+    },
+    {
+      "id": "gabriel",
+      "name": "Gabriel",
+      "aliases": [
+        "the man Gabriel",
+        "the angel Gabriel"
+      ],
+      "type": "Angel",
+      "typeIds": [
+        "angels"
+      ],
+      "description": "Gabriel explains visions to Daniel and announces the births of John and Jesus. He says, 'I am Gabriel, who stands in the presence of God.'",
+      "refs": [
+        {
+          "book": "Daniel",
+          "bookId": 27,
+          "chapter": 8,
+          "verse": 16,
+          "reference": "Daniel 8:16",
+          "quote": "Gabriel, make this man understand the vision."
+        },
+        {
+          "book": "Daniel",
+          "bookId": 27,
+          "chapter": 9,
+          "verse": 21,
+          "reference": "Daniel 9:21",
+          "quote": "the man Gabriel, whom I had seen in the vision at the first, came to me in swift flight"
+        },
+        {
+          "book": "Luke",
+          "bookId": 42,
+          "chapter": 1,
+          "verse": 19,
+          "reference": "Luke 1:19",
+          "quote": "I am Gabriel, who stands in the presence of God"
+        },
+        {
+          "book": "Luke",
+          "bookId": 42,
+          "chapter": 1,
+          "verse": 26,
+          "reference": "Luke 1:26",
+          "quote": "in the sixth month the angel Gabriel was sent from God"
+        }
+      ],
+      "debated": false,
+      "notes": "Daniel 9:21 calls him 'the man Gabriel,' describing his appearance."
+    },
+    {
+      "id": "satan",
+      "name": "Satan",
+      "aliases": [
+        "the Adversary (Job)",
+        "the devil",
+        "the tempter",
+        "the evil one",
+        "the accuser",
+        "the ruler of this world",
+        "the god of this age",
+        "the dragon",
+        "the ancient serpent",
+        "Beelzebul (as 'the ruler of the demons')"
+      ],
+      "type": "The adversary; identified with the devil and the dragon",
+      "typeIds": [
+        "satan"
+      ],
+      "description": "Satan accuses and tempts. Revelation 12:9 names the dragon 'the ancient serpent, the one called Devil and Satan.'",
+      "refs": [
+        {
+          "book": "1 Chronicles",
+          "bookId": 13,
+          "chapter": 21,
+          "verse": 1,
+          "reference": "1 Chronicles 21:1",
+          "quote": "Satan stood against Israel and incited David to number Israel."
+        },
+        {
+          "book": "Job",
+          "bookId": 18,
+          "chapter": 1,
+          "verse": 7,
+          "reference": "Job 1:7",
+          "quote": "And YHWH said to the Adversary, \"From where do you come?\""
+        },
+        {
+          "book": "Zechariah",
+          "bookId": 38,
+          "chapter": 3,
+          "verse": 2,
+          "reference": "Zechariah 3:2",
+          "quote": "YHWH rebuke you, O Satan!"
+        },
+        {
+          "book": "Matthew",
+          "bookId": 40,
+          "chapter": 4,
+          "verse": 10,
+          "reference": "Matthew 4:10",
+          "quote": "Go away, Satan;"
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 20,
+          "verse": 2,
+          "reference": "Revelation 20:2",
+          "quote": "And he seized the dragon, the ancient serpent, who is the Devil and Satan"
+        }
+      ],
+      "debated": false,
+      "notes": "Job uses 'the Adversary' for the Hebrew ha-satan. 'Beelzebul' is listed separately because the Gospels report it as a name used by Jesus' opponents."
+    },
+    {
+      "id": "beelzebul",
+      "name": "Beelzebul",
+      "aliases": [
+        "the ruler of the demons",
+        "Baal-zebub (Old Testament)"
+      ],
+      "type": "Ruler of the demons",
+      "typeIds": [
+        "satan",
+        "demons"
+      ],
+      "description": "Jesus' opponents said he cast out demons 'by Beelzebul, the ruler of the demons.' In the Old Testament, Ahaziah sends to inquire of 'Baal-zebub the god of Ekron.'",
+      "refs": [
+        {
+          "book": "Matthew",
+          "bookId": 40,
+          "chapter": 12,
+          "verse": 24,
+          "reference": "Matthew 12:24",
+          "quote": "This man does not cast out the demons except by Beelzebul, the ruler of the demons."
+        },
+        {
+          "book": "Mark",
+          "bookId": 41,
+          "chapter": 3,
+          "verse": 22,
+          "reference": "Mark 3:22",
+          "quote": "he has Beelzebul and that by the ruler of the demons he casts out the demons."
+        },
+        {
+          "book": "2 Kings",
+          "bookId": 12,
+          "chapter": 1,
+          "verse": 2,
+          "reference": "2 Kings 1:2",
+          "quote": "Go, inquire of Baal-zebub the god of Ekron whether I shall live from this sickness."
+        }
+      ],
+      "debated": false,
+      "notes": "The Gospels present Beelzebul as the ruler of the demons, which Jesus answers by speaking of Satan's kingdom (Matthew 12:26)."
+    },
+    {
+      "id": "legion",
+      "name": "Legion",
+      "aliases": [],
+      "type": "Unclean spirits / demons",
+      "typeIds": [
+        "demons"
+      ],
+      "description": "The name given by the unclean spirits in the man from the tombs: 'Legion is my name, for we are many.'",
+      "refs": [
+        {
+          "book": "Mark",
+          "bookId": 41,
+          "chapter": 5,
+          "verse": 9,
+          "reference": "Mark 5:9",
+          "quote": "Legion is my name, for we are many."
+        },
+        {
+          "book": "Luke",
+          "bookId": 42,
+          "chapter": 8,
+          "verse": 30,
+          "reference": "Luke 8:30",
+          "quote": "Legion, because many demons had entered into him."
+        }
+      ],
+      "debated": false,
+      "notes": "'Legion' is a name the spirits give for themselves, not a personal name of one being. Matthew 26:53 uses 'legions' for angels."
+    },
+    {
+      "id": "prince-of-persia",
+      "name": "The prince of the kingdom of Persia",
+      "aliases": [
+        "the prince of Persia"
+      ],
+      "type": "Spiritual prince (ruler)",
+      "typeIds": [
+        "powers"
+      ],
+      "description": "A heavenly messenger tells Daniel that 'the prince of the kingdom of Persia' withstood him twenty-one days until Michael came to help.",
+      "refs": [
+        {
+          "book": "Daniel",
+          "bookId": 27,
+          "chapter": 10,
+          "verse": 13,
+          "reference": "Daniel 10:13",
+          "quote": "The prince of the kingdom of Persia withstood me twenty-one days"
+        },
+        {
+          "book": "Daniel",
+          "bookId": 27,
+          "chapter": 10,
+          "verse": 20,
+          "reference": "Daniel 10:20",
+          "quote": "But now I will return to fight against the prince of Persia"
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Most readers see a spiritual being opposing God's messenger. Some see a reference to the earthly ruler or empire."
+      ],
+      "notes": "Commonly understood as a spiritual power associated with Persia, not the human king, since the conflict is in the heavenly realm."
+    },
+    {
+      "id": "prince-of-greece",
+      "name": "The prince of Greece",
+      "aliases": [],
+      "type": "Spiritual prince (ruler)",
+      "typeIds": [
+        "powers"
+      ],
+      "description": "The messenger says that after fighting the prince of Persia, 'the prince of Greece will come.'",
+      "refs": [
+        {
+          "book": "Daniel",
+          "bookId": 27,
+          "chapter": 10,
+          "verse": 20,
+          "reference": "Daniel 10:20",
+          "quote": "and when I go out, behold, the prince of Greece will come."
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Most readers see a spiritual power associated with Greece."
+      ],
+      "notes": "Understood in the same way as the prince of Persia."
+    },
+    {
+      "id": "abaddon",
+      "name": "Abaddon",
+      "aliases": [
+        "Apollyon",
+        "the angel of the abyss"
+      ],
+      "type": "King over the locusts, the angel of the abyss",
+      "typeIds": [
+        "abaddon"
+      ],
+      "description": "In Revelation 9:11 the king over the locusts is 'the angel of the abyss,' named Abaddon in Hebrew and Apollyon in Greek.",
+      "refs": [
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 9,
+          "verse": 11,
+          "reference": "Revelation 9:11",
+          "quote": "his name in Hebrew is Abaddon, and in Greek he has the name Apollyon."
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Readers differ on whether this angel is a fallen angel or an agent of God's judgment."
+      ],
+      "notes": "In the Old Testament Abaddon is a place of destruction paired with Sheol."
+    },
+    {
+      "id": "dragon",
+      "name": "The dragon",
+      "aliases": [
+        "the great dragon",
+        "the ancient serpent"
+      ],
+      "type": "Identified as the Devil and Satan",
+      "typeIds": [
+        "dragon-beast-false-prophet",
+        "satan"
+      ],
+      "description": "The great dragon of Revelation is identified as the ancient serpent, the Devil and Satan.",
+      "refs": [
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 12,
+          "verse": 9,
+          "reference": "Revelation 12:9",
+          "quote": "And the great dragon was thrown down, the ancient serpent, the one called Devil and Satan"
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 20,
+          "verse": 2,
+          "reference": "Revelation 20:2",
+          "quote": "And he seized the dragon, the ancient serpent, who is the Devil and Satan"
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "beast",
+      "name": "The beast",
+      "aliases": [
+        "the beast coming up out of the sea",
+        "the beast that comes up out of the abyss"
+      ],
+      "type": "Visionary beast empowered by the dragon",
+      "typeIds": [
+        "dragon-beast-false-prophet"
+      ],
+      "description": "A beast from the sea receives the dragon's power, throne, and authority, and is worshiped by the earth.",
+      "refs": [
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 13,
+          "verse": 1,
+          "reference": "Revelation 13:1",
+          "quote": "And I saw a beast coming up out of the sea, having ten horns and seven heads"
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 13,
+          "verse": 2,
+          "reference": "Revelation 13:2",
+          "quote": "And the dragon gave to it his power and his throne and great authority."
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Often read as a symbol of oppressive empires or rulers opposed to God. Christians differ on fulfillment."
+      ],
+      "notes": "Daniel 7 also describes four beasts, which the text explains as kingdoms (Daniel 7:17, 23)."
+    },
+    {
+      "id": "false-prophet",
+      "name": "The false prophet",
+      "aliases": [
+        "another beast coming up out of the earth"
+      ],
+      "type": "Visionary beast (second beast)",
+      "typeIds": [
+        "dragon-beast-false-prophet"
+      ],
+      "description": "The beast from the earth exercises the authority of the first beast and is later called 'the false prophet.'",
+      "refs": [
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 13,
+          "verse": 11,
+          "reference": "Revelation 13:11",
+          "quote": "And I saw another beast coming up out of the earth, and it had two horns like a lamb and it spoke like a dragon."
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 19,
+          "verse": 20,
+          "reference": "Revelation 19:20",
+          "quote": "with it the false prophet who performed the signs before it"
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Most readers identify the second beast with the false prophet; the text does not state it in one sentence."
+      ],
+      "notes": "The identification of the second beast with the false prophet is widely held because both are linked with the signs that deceive (Revelation 13:14; 19:20)."
+    },
+    {
+      "id": "serpent-eden",
+      "name": "The serpent of Eden",
+      "aliases": [
+        "the ancient serpent"
+      ],
+      "type": "Serpent; linked with the devil in Revelation",
+      "typeIds": [
+        "satan"
+      ],
+      "description": "The serpent deceives the woman in the garden. Revelation calls the dragon 'the ancient serpent.'",
+      "refs": [
+        {
+          "book": "Genesis",
+          "bookId": 1,
+          "chapter": 3,
+          "verse": 1,
+          "reference": "Genesis 3:1",
+          "quote": "Now the serpent was more crafty than any other beast of the field that YHWH God had made."
+        },
+        {
+          "book": "Genesis",
+          "bookId": 1,
+          "chapter": 3,
+          "verse": 14,
+          "reference": "Genesis 3:14",
+          "quote": "cursed are you above all livestock and above all beasts of the field"
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 20,
+          "verse": 2,
+          "reference": "Revelation 20:2",
+          "quote": "the dragon, the ancient serpent, who is the Devil and Satan"
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Most Christians, following Revelation 12:9 and 20:2, identify the serpent with Satan. Some read Genesis 3 on its own terms as a serpent among the animals."
+      ],
+      "notes": "Genesis itself does not call the serpent Satan."
+    },
+    {
+      "id": "day-star",
+      "name": "Day Star, son of Dawn (Isaiah 14)",
+      "aliases": [
+        "morning star"
+      ],
+      "type": "Figure in a taunt against the king of Babylon",
+      "typeIds": [
+        "satan"
+      ],
+      "description": "Isaiah 14 is a taunt against the king of Babylon (Isaiah 14:4) that says, 'How you are fallen from heaven, O Day Star, son of Dawn!'",
+      "refs": [
+        {
+          "book": "Isaiah",
+          "bookId": 23,
+          "chapter": 14,
+          "verse": 12,
+          "reference": "Isaiah 14:12",
+          "quote": "How you are fallen from heaven, O Day Star, son of Dawn!"
+        },
+        {
+          "book": "Isaiah",
+          "bookId": 23,
+          "chapter": 14,
+          "verse": 4,
+          "reference": "Isaiah 14:4",
+          "quote": "you will take up this taunt against the king of Babylon"
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Many Christians have read this passage as describing Satan's fall, often alongside Luke 10:18. Others read it as a poetic description of the king of Babylon's pride and downfall, as the chapter's setting states."
+      ],
+      "notes": "The Miller text does not use the Latin name 'Lucifer.'"
+    },
+    {
+      "id": "king-of-tyre",
+      "name": "The king of Tyre (Ezekiel 28)",
+      "aliases": [
+        "guardian cherub"
+      ],
+      "type": "Figure in a lament over the king of Tyre",
+      "typeIds": [
+        "cherubim",
+        "satan"
+      ],
+      "description": "Ezekiel's lament says the king of Tyre was 'in Eden, the garden of God' and calls him 'an anointed guardian cherub.'",
+      "refs": [
+        {
+          "book": "Ezekiel",
+          "bookId": 26,
+          "chapter": 28,
+          "verse": 12,
+          "reference": "Ezekiel 28:12",
+          "quote": "Son of man, raise a lamentation over the king of Tyre"
+        },
+        {
+          "book": "Ezekiel",
+          "bookId": 26,
+          "chapter": 28,
+          "verse": 14,
+          "reference": "Ezekiel 28:14",
+          "quote": "You were an anointed guardian cherub."
+        },
+        {
+          "book": "Ezekiel",
+          "bookId": 26,
+          "chapter": 28,
+          "verse": 16,
+          "reference": "Ezekiel 28:16",
+          "quote": "I destroyed you, O guardian cherub, from the midst of the stones of fire."
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Many Christians see a reference to Satan's fall behind the king of Tyre. Others read it as a lament about the proud human king, whom the passage also calls 'a man, and no god' (Ezekiel 28:2, said to the prince of Tyre)."
+      ]
+    },
+    {
+      "id": "baal",
+      "name": "Baal",
+      "aliases": [
+        "the Baals",
+        "Baal of Peor",
+        "Baal-peor"
+      ],
+      "type": "Foreign god",
+      "typeIds": [
+        "foreign-gods"
+      ],
+      "description": "A god worshiped by the Canaanites and, at times, by Israel. At Carmel the prophets of Baal called on him, 'and there was no voice and there was none answering.'",
+      "refs": [
+        {
+          "book": "Numbers",
+          "bookId": 4,
+          "chapter": 25,
+          "verse": 3,
+          "reference": "Numbers 25:3",
+          "quote": "So Israel yoked himself to Baal of Peor."
+        },
+        {
+          "book": "1 Kings",
+          "bookId": 11,
+          "chapter": 18,
+          "verse": 26,
+          "reference": "1 Kings 18:26",
+          "quote": "there was no voice and there was none answering"
+        },
+        {
+          "book": "Romans",
+          "bookId": 45,
+          "chapter": 11,
+          "verse": 4,
+          "reference": "Romans 11:4",
+          "quote": "seven thousand men who have not bowed the knee to Baal."
+        }
+      ],
+      "debated": false,
+      "notes": "'Baal' also appears in place names such as Baal-gad."
+    },
+    {
+      "id": "baal-zebub",
+      "name": "Baal-zebub",
+      "aliases": [
+        "the god of Ekron"
+      ],
+      "type": "Foreign god",
+      "typeIds": [
+        "foreign-gods"
+      ],
+      "description": "The god of Ekron whom King Ahaziah sent to inquire of when he was sick.",
+      "refs": [
+        {
+          "book": "2 Kings",
+          "bookId": 12,
+          "chapter": 1,
+          "verse": 2,
+          "reference": "2 Kings 1:2",
+          "quote": "Go, inquire of Baal-zebub the god of Ekron"
+        }
+      ],
+      "debated": false,
+      "notes": "See Beelzebul."
+    },
+    {
+      "id": "molech",
+      "name": "Molech",
+      "aliases": [
+        "Moloch (Acts 7:43)",
+        "Milcom"
+      ],
+      "type": "Foreign god",
+      "typeIds": [
+        "foreign-gods"
+      ],
+      "description": "Israel was forbidden to offer children to Molech. Solomon built a high place for 'Molech the abomination of the sons of Ammon.'",
+      "refs": [
+        {
+          "book": "Leviticus",
+          "bookId": 3,
+          "chapter": 18,
+          "verse": 21,
+          "reference": "Leviticus 18:21",
+          "quote": "And you shall not give any of your offspring to offer them to Molech"
+        },
+        {
+          "book": "2 Kings",
+          "bookId": 12,
+          "chapter": 23,
+          "verse": 10,
+          "reference": "2 Kings 23:10",
+          "quote": "so that no one might make his son or his daughter pass in the fire to Molech."
+        },
+        {
+          "book": "Acts",
+          "bookId": 44,
+          "chapter": 7,
+          "verse": 43,
+          "reference": "Acts 7:43",
+          "quote": "You took up the tent of Moloch and the star of your god Rephan"
+        }
+      ],
+      "debated": false,
+      "notes": "Milcom is named as the god of the Ammonites (1 Kings 11:5, 33); some readers identify Milcom with Molech."
+    },
+    {
+      "id": "milcom",
+      "name": "Milcom",
+      "aliases": [],
+      "type": "Foreign god of the Ammonites",
+      "typeIds": [
+        "foreign-gods"
+      ],
+      "description": "Called 'the abomination of the Ammonites.' Jeremiah says Milcom 'shall go into exile, with his priests.'",
+      "refs": [
+        {
+          "book": "1 Kings",
+          "bookId": 11,
+          "chapter": 11,
+          "verse": 5,
+          "reference": "1 Kings 11:5",
+          "quote": "Milcom the abomination of the Ammonites."
+        },
+        {
+          "book": "Jeremiah",
+          "bookId": 24,
+          "chapter": 49,
+          "verse": 3,
+          "reference": "Jeremiah 49:3",
+          "quote": "For Milcom shall go into exile, with his priests and his officials."
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "chemosh",
+      "name": "Chemosh",
+      "aliases": [],
+      "type": "Foreign god of Moab",
+      "typeIds": [
+        "foreign-gods"
+      ],
+      "description": "The god of Moab. Jephthah speaks of 'what Chemosh your god dispossesses for you,' and Jeremiah says Chemosh 'shall go into exile.'",
+      "refs": [
+        {
+          "book": "Numbers",
+          "bookId": 4,
+          "chapter": 21,
+          "verse": 29,
+          "reference": "Numbers 21:29",
+          "quote": "Woe to you, O Moab! You are undone, O people of Chemosh!"
+        },
+        {
+          "book": "Judges",
+          "bookId": 7,
+          "chapter": 11,
+          "verse": 24,
+          "reference": "Judges 11:24",
+          "quote": "Will you not possess what Chemosh your god dispossesses for you?"
+        },
+        {
+          "book": "Jeremiah",
+          "bookId": 24,
+          "chapter": 48,
+          "verse": 7,
+          "reference": "Jeremiah 48:7",
+          "quote": "Chemosh shall go into exile with his priests and his officials."
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "asherah",
+      "name": "Asherah",
+      "aliases": [
+        "Asherim",
+        "Asheroth",
+        "Asherah poles"
+      ],
+      "type": "Foreign goddess / cult object",
+      "typeIds": [
+        "foreign-gods"
+      ],
+      "description": "Asherah is named alongside Baal. The text often speaks of cutting down the Asherah or Asherim, which were poles or images.",
+      "refs": [
+        {
+          "book": "Judges",
+          "bookId": 7,
+          "chapter": 3,
+          "verse": 7,
+          "reference": "Judges 3:7",
+          "quote": "they served the Baals and the Asheroth."
+        },
+        {
+          "book": "1 Kings",
+          "bookId": 11,
+          "chapter": 18,
+          "verse": 19,
+          "reference": "1 Kings 18:19",
+          "quote": "the prophets of the Asherah four hundred"
+        },
+        {
+          "book": "2 Kings",
+          "bookId": 12,
+          "chapter": 21,
+          "verse": 7,
+          "reference": "2 Kings 21:7",
+          "quote": "And he put the image of the Asherah which he made in the house"
+        }
+      ],
+      "debated": false,
+      "notes": "Many verses refer to the cult object rather than clearly to a goddess."
+    },
+    {
+      "id": "ashtoreth",
+      "name": "Ashtoreth",
+      "aliases": [
+        "the Ashtaroth"
+      ],
+      "type": "Foreign goddess of the Sidonians",
+      "typeIds": [
+        "foreign-gods"
+      ],
+      "description": "Solomon went after 'Ashtoreth the god of the Sidonians.'",
+      "refs": [
+        {
+          "book": "1 Kings",
+          "bookId": 11,
+          "chapter": 11,
+          "verse": 5,
+          "reference": "1 Kings 11:5",
+          "quote": "And Solomon went after Ashtoreth the god of the Sidonians"
+        },
+        {
+          "book": "Judges",
+          "bookId": 7,
+          "chapter": 2,
+          "verse": 13,
+          "reference": "Judges 2:13",
+          "quote": "And they abandoned YHWH and served Baal and the Ashtaroth."
+        }
+      ],
+      "debated": false,
+      "notes": "Ashtaroth is also a place name (for example Deuteronomy 1:4)."
+    },
+    {
+      "id": "dagon",
+      "name": "Dagon",
+      "aliases": [],
+      "type": "Foreign god of the Philistines",
+      "typeIds": [
+        "foreign-gods"
+      ],
+      "description": "When the ark was placed beside Dagon, Dagon was found fallen on his face before it.",
+      "refs": [
+        {
+          "book": "Judges",
+          "bookId": 7,
+          "chapter": 16,
+          "verse": 23,
+          "reference": "Judges 16:23",
+          "quote": "to sacrifice a great sacrifice to Dagon their god"
+        },
+        {
+          "book": "1 Samuel",
+          "bookId": 9,
+          "chapter": 5,
+          "verse": 3,
+          "reference": "1 Samuel 5:3",
+          "quote": "Dagon was fallen on his face to the ground before the ark of YHWH."
+        },
+        {
+          "book": "1 Samuel",
+          "bookId": 9,
+          "chapter": 5,
+          "verse": 4,
+          "reference": "1 Samuel 5:4",
+          "quote": "the head of Dagon and both the palms of his hands were cut off upon the threshold"
+        }
+      ],
+      "debated": false,
+      "notes": "Beth-dagon is a place name."
+    },
+    {
+      "id": "queen-of-heaven",
+      "name": "The queen of heaven",
+      "aliases": [],
+      "type": "Foreign goddess",
+      "typeIds": [
+        "foreign-gods"
+      ],
+      "description": "In Jeremiah, the people of Judah make cakes and pour out drink offerings to 'the queen of heaven.'",
+      "refs": [
+        {
+          "book": "Jeremiah",
+          "bookId": 24,
+          "chapter": 7,
+          "verse": 18,
+          "reference": "Jeremiah 7:18",
+          "quote": "the women knead dough, to make cakes for the queen of heaven."
+        },
+        {
+          "book": "Jeremiah",
+          "bookId": 24,
+          "chapter": 44,
+          "verse": 17,
+          "reference": "Jeremiah 44:17",
+          "quote": "make offerings to the queen of heaven and pour out drink offerings to her"
+        }
+      ],
+      "debated": false,
+      "notes": "The text does not give her another name."
+    },
+    {
+      "id": "fortune-destiny",
+      "name": "Fortune and Destiny",
+      "aliases": [
+        "Gad",
+        "Meni"
+      ],
+      "type": "Foreign gods of fortune",
+      "typeIds": [
+        "foreign-gods"
+      ],
+      "description": "Isaiah rebukes those 'who set a table for Fortune and fill cups of mixed wine for Destiny.' The Hebrew names are Gad and Meni.",
+      "refs": [
+        {
+          "book": "Isaiah",
+          "bookId": 23,
+          "chapter": 65,
+          "verse": 11,
+          "reference": "Isaiah 65:11",
+          "quote": "who set a table for Fortune and fill cups of mixed wine for Destiny,"
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "bel",
+      "name": "Bel",
+      "aliases": [
+        "Merodach"
+      ],
+      "type": "Babylonian god",
+      "typeIds": [
+        "foreign-gods"
+      ],
+      "description": "Isaiah says 'Bel bows down; Nebo stoops,' and Jeremiah says 'Bel is put to shame, Merodach is dismayed.'",
+      "refs": [
+        {
+          "book": "Isaiah",
+          "bookId": 23,
+          "chapter": 46,
+          "verse": 1,
+          "reference": "Isaiah 46:1",
+          "quote": "Bel bows down; Nebo stoops; their idols are on beasts and livestock"
+        },
+        {
+          "book": "Jeremiah",
+          "bookId": 24,
+          "chapter": 50,
+          "verse": 2,
+          "reference": "Jeremiah 50:2",
+          "quote": "Babylon is taken, Bel is put to shame, Merodach is dismayed."
+        },
+        {
+          "book": "Jeremiah",
+          "bookId": 24,
+          "chapter": 51,
+          "verse": 44,
+          "reference": "Jeremiah 51:44",
+          "quote": "And I will punish Bel in Babylon"
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "nebo",
+      "name": "Nebo",
+      "aliases": [],
+      "type": "Babylonian god",
+      "typeIds": [
+        "foreign-gods"
+      ],
+      "description": "Named with Bel in Isaiah 46:1.",
+      "refs": [
+        {
+          "book": "Isaiah",
+          "bookId": 23,
+          "chapter": 46,
+          "verse": 1,
+          "reference": "Isaiah 46:1",
+          "quote": "Bel bows down; Nebo stoops"
+        }
+      ],
+      "debated": false,
+      "notes": "Nebo is also a mountain and a town."
+    },
+    {
+      "id": "rimmon",
+      "name": "Rimmon",
+      "aliases": [],
+      "type": "God of Aram",
+      "typeIds": [
+        "foreign-gods"
+      ],
+      "description": "Naaman asks pardon for bowing in 'the house of Rimmon' with his master.",
+      "refs": [
+        {
+          "book": "2 Kings",
+          "bookId": 12,
+          "chapter": 5,
+          "verse": 18,
+          "reference": "2 Kings 5:18",
+          "quote": "when my master enters the house of Rimmon to bow down there"
+        }
+      ],
+      "debated": false,
+      "notes": "Rimmon is also a place and a personal name."
+    },
+    {
+      "id": "nisroch",
+      "name": "Nisroch",
+      "aliases": [],
+      "type": "Assyrian god",
+      "typeIds": [
+        "foreign-gods"
+      ],
+      "description": "Sennacherib was killed while bowing in the house of Nisroch his god.",
+      "refs": [
+        {
+          "book": "2 Kings",
+          "bookId": 12,
+          "chapter": 19,
+          "verse": 37,
+          "reference": "2 Kings 19:37",
+          "quote": "as he was bowing down in the house of Nisroch his god"
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "gods-of-settlers",
+      "name": "Gods made by settlers in Samaria",
+      "aliases": [
+        "Succoth-benoth",
+        "Nergal",
+        "Ashima",
+        "Nibhaz",
+        "Tartak",
+        "Adrammelech",
+        "Anammelech"
+      ],
+      "type": "Foreign gods",
+      "typeIds": [
+        "foreign-gods"
+      ],
+      "description": "2 Kings 17 lists gods made by the peoples settled in Samaria.",
+      "refs": [
+        {
+          "book": "2 Kings",
+          "bookId": 12,
+          "chapter": 17,
+          "verse": 30,
+          "reference": "2 Kings 17:30",
+          "quote": "And the men of Babylon made Succoth-benoth, and the men of Cuth made Nergal, and the men of Hamath made Ashima."
+        },
+        {
+          "book": "2 Kings",
+          "bookId": 12,
+          "chapter": 17,
+          "verse": 31,
+          "reference": "2 Kings 17:31",
+          "quote": "the Sepharvites were burning their sons in the fire to Adrammelech and Anammelech, the gods of Sepharvaim."
+        }
+      ],
+      "debated": false,
+      "notes": "Adrammelech is also the name of one of Sennacherib's sons (2 Kings 19:37)."
+    },
+    {
+      "id": "tammuz",
+      "name": "Tammuz",
+      "aliases": [],
+      "type": "Foreign deity",
+      "typeIds": [
+        "foreign-gods"
+      ],
+      "description": "Ezekiel sees women 'weeping for Tammuz' at the gate of the temple.",
+      "refs": [
+        {
+          "book": "Ezekiel",
+          "bookId": 26,
+          "chapter": 8,
+          "verse": 14,
+          "reference": "Ezekiel 8:14",
+          "quote": "there sat women weeping for Tammuz."
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "sikkuth-kiyyun",
+      "name": "Sikkuth and Kiyyun",
+      "aliases": [
+        "Rephan (Acts 7:43)"
+      ],
+      "type": "Foreign gods / star gods",
+      "typeIds": [
+        "foreign-gods"
+      ],
+      "description": "Amos speaks of 'Sikkuth your king and Kiyyun your images, the star of your god.' Stephen quotes the passage as 'the star of your god Rephan.'",
+      "refs": [
+        {
+          "book": "Amos",
+          "bookId": 30,
+          "chapter": 5,
+          "verse": 26,
+          "reference": "Amos 5:26",
+          "quote": "And you shall take up Sikkuth your king and Kiyyun your images, the star of your god"
+        },
+        {
+          "book": "Acts",
+          "bookId": 44,
+          "chapter": 7,
+          "verse": 43,
+          "reference": "Acts 7:43",
+          "quote": "the star of your god Rephan"
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "greek-gods",
+      "name": "Zeus, Hermes, and Artemis",
+      "aliases": [
+        "the great goddess Artemis"
+      ],
+      "type": "Greek gods",
+      "typeIds": [
+        "foreign-gods"
+      ],
+      "description": "In Acts, people in Lystra call Barnabas Zeus and Paul Hermes, and the Ephesians cry out for Artemis.",
+      "refs": [
+        {
+          "book": "Acts",
+          "bookId": 44,
+          "chapter": 14,
+          "verse": 12,
+          "reference": "Acts 14:12",
+          "quote": "Barnabas they called Zeus, and Paul, Hermes, because he was the chief speaker."
+        },
+        {
+          "book": "Acts",
+          "bookId": 44,
+          "chapter": 19,
+          "verse": 27,
+          "reference": "Acts 19:27",
+          "quote": "the temple of the great goddess Artemis"
+        }
+      ],
+      "debated": false,
+      "notes": "Hermes is also a personal name in Romans 16:14."
+    },
+    {
+      "id": "lilith",
+      "name": "Lilith",
+      "aliases": [
+        "night bird (Miller rendering)"
+      ],
+      "type": "Creature in Isaiah 34:14; identity debated",
+      "typeIds": [
+        "lilith"
+      ],
+      "description": "The Hebrew lilith appears once, in Isaiah 34:14, where the Miller text says 'night bird.'",
+      "refs": [
+        {
+          "book": "Isaiah",
+          "bookId": 23,
+          "chapter": 34,
+          "verse": 14,
+          "reference": "Isaiah 34:14",
+          "quote": "indeed, there the night bird settles and finds for herself a resting place."
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Rendered as a night bird or owl by some, and as a night demon by others."
+      ]
+    },
+    {
+      "id": "leviathan",
+      "name": "Leviathan",
+      "aliases": [
+        "the fleeing serpent",
+        "the twisting serpent"
+      ],
+      "type": "Sea creature / chaos figure (debated)",
+      "typeIds": [
+        "sea-monsters"
+      ],
+      "description": "Leviathan is formed by God to play in the sea, and in poetry God crushes or will punish it.",
+      "refs": [
+        {
+          "book": "Psalms",
+          "bookId": 19,
+          "chapter": 104,
+          "verse": 26,
+          "reference": "Psalms 104:26",
+          "quote": "Leviathan, which you formed to play in it."
+        },
+        {
+          "book": "Isaiah",
+          "bookId": 23,
+          "chapter": 27,
+          "verse": 1,
+          "reference": "Isaiah 27:1",
+          "quote": "Leviathan the fleeing serpent, Leviathan the twisting serpent"
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Read as a real sea creature or as a poetic image of chaos or hostile powers."
+      ]
+    },
+    {
+      "id": "rahab-monster",
+      "name": "Rahab (the sea monster)",
+      "aliases": [],
+      "type": "Sea monster / poetic name for Egypt",
+      "typeIds": [
+        "sea-monsters"
+      ],
+      "description": "God shattered Rahab and 'cut Rahab in pieces.' Isaiah 30:7 calls Egypt 'Rahab who sits still.'",
+      "refs": [
+        {
+          "book": "Job",
+          "bookId": 18,
+          "chapter": 26,
+          "verse": 12,
+          "reference": "Job 26:12",
+          "quote": "by his understanding he shattered Rahab."
+        },
+        {
+          "book": "Isaiah",
+          "bookId": 23,
+          "chapter": 51,
+          "verse": 9,
+          "reference": "Isaiah 51:9",
+          "quote": "Was it not you who cut Rahab in pieces, who pierced the dragon?"
+        },
+        {
+          "book": "Isaiah",
+          "bookId": 23,
+          "chapter": 30,
+          "verse": 7,
+          "reference": "Isaiah 30:7",
+          "quote": "therefore I have called her \"Rahab who sits still.\""
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Read as a sea monster or chaos figure, and in some verses as a name for Egypt."
+      ],
+      "notes": "Not the same as Rahab of Jericho."
+    },
+    {
+      "id": "behemoth",
+      "name": "Behemoth",
+      "aliases": [],
+      "type": "Mighty creature made by God",
+      "typeIds": [
+        "sea-monsters"
+      ],
+      "description": "God describes Behemoth to Job as a creature he made, which 'eats grass like an ox.'",
+      "refs": [
+        {
+          "book": "Job",
+          "bookId": 18,
+          "chapter": 40,
+          "verse": 15,
+          "reference": "Job 40:15",
+          "quote": "Behold now Behemoth, which I made as I made you; it eats grass like an ox."
+        },
+        {
+          "book": "Job",
+          "bookId": 18,
+          "chapter": 40,
+          "verse": 19,
+          "reference": "Job 40:19",
+          "quote": "It is the first of the ways of God"
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Often identified with the hippopotamus or another large animal; some read it symbolically."
+      ],
+      "notes": "Presented as a creature God made."
+    },
+    {
+      "id": "azazel",
+      "name": "Azazel",
+      "aliases": [],
+      "type": "Debated: wilderness demon, place, or 'complete removal'",
+      "typeIds": [
+        "azazel"
+      ],
+      "description": "The goat for Azazel is sent into the wilderness on the Day of Atonement.",
+      "refs": [
+        {
+          "book": "Leviticus",
+          "bookId": 3,
+          "chapter": 16,
+          "verse": 8,
+          "reference": "Leviticus 16:8",
+          "quote": "one lot for YHWH and the other lot for Azazel."
+        }
+      ],
+      "debated": true,
+      "views": [
+        "A wilderness demon, a place, or a term for complete removal."
+      ]
+    },
+    {
+      "id": "samuel-endor",
+      "name": "Samuel at En-dor",
+      "aliases": [],
+      "type": "Spirit of the dead (identity debated)",
+      "typeIds": [
+        "spirits-of-dead"
+      ],
+      "description": "Saul asks a medium to bring up Samuel, and the narrative says Samuel spoke to him.",
+      "refs": [
+        {
+          "book": "1 Samuel",
+          "bookId": 9,
+          "chapter": 28,
+          "verse": 14,
+          "reference": "1 Samuel 28:14",
+          "quote": "And Saul knew that it was Samuel"
+        },
+        {
+          "book": "1 Samuel",
+          "bookId": 9,
+          "chapter": 28,
+          "verse": 15,
+          "reference": "1 Samuel 28:15",
+          "quote": "And Samuel said to Saul, Why have you disturbed me by bringing me up?"
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Samuel himself, or a deceptive or demonic appearance."
+      ]
+    },
+    {
+      "id": "death-rider",
+      "name": "Death (the fourth horseman)",
+      "aliases": [],
+      "type": "Rider on the pale horse; Hades follows",
+      "typeIds": [
+        "four-horsemen"
+      ],
+      "description": "The fourth rider is named Death, and Hades follows him.",
+      "refs": [
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 6,
+          "verse": 8,
+          "reference": "Revelation 6:8",
+          "quote": "the one sitting upon it, his name was Death, and Hades was following with him"
+        }
+      ],
+      "debated": false,
+      "notes": "Death and Hades are later thrown into the lake of fire (Revelation 20:14)."
+    },
+    {
+      "id": "commander",
+      "name": "The commander of the army of YHWH",
+      "aliases": [],
+      "type": "Heavenly commander (identity debated)",
+      "typeIds": [
+        "commander-army-yhwh"
+      ],
+      "description": "The figure Joshua meets near Jericho.",
+      "refs": [
+        {
+          "book": "Joshua",
+          "bookId": 6,
+          "chapter": 5,
+          "verse": 14,
+          "reference": "Joshua 5:14",
+          "quote": "No, for I am the commander of the army of YHWH; now I have come."
+        }
+      ],
+      "debated": true,
+      "views": [
+        "An angel, perhaps the angel of YHWH, or a divine appearance."
+      ],
+      "notes": "Unnamed."
+    }
+  ],
+  "notInThisBible": {
+    "names": [
+      "Raphael",
+      "Uriel (as an angel)",
+      "Asmodeus"
+    ],
+    "note": "These names are known from books outside the 66-book Bible, such as Tobit and 1 Enoch, and do not appear as spiritual beings in this text. The name Uriel does appear, but only as the name of Israelite men (for example 1 Chronicles 6:24)."
+  },
+  "stats": {
+    "types": 31,
+    "namedBeings": 40,
+    "keyReferences": 210,
+    "distinctVersesCited": 177
+  }
+}
