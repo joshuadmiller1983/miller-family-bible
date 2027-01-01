@@ -1,0 +1,2428 @@
+{
+  "format": "miller-family-bible-spiritual-realms",
+  "version": "1.0.0",
+  "title": "Spiritual Realms in the Bible",
+  "companionTo": "Spiritual Beings in the Bible (miller-family-bible-spiritual-beings 1.0.0)",
+  "source": {
+    "corpus": "Miller Family Bible text and notes (31,102 verses)",
+    "quoteField": "Miller English",
+    "originalLanguages": "Hebrew, Aramaic, and Greek text in the same corpus; Hebrew and Aramaic lemmas from the Open Scriptures Hebrew Bible morphology"
+  },
+  "divineNameNote": "The Miller English renders God's personal name (יהוה) as YHWH, Adonai YHWH as Lord YHWH, and the short form (יָהּ) as Yah. New Testament passages render Greek Kyrios as Lord.",
+  "countingNote": "Each verse count is the number of verses in which that realm is mentioned, counted by the method given. Categories overlap, so the counts should not be added together. Key references are a selection, quoted exactly from the Miller English.",
+  "godAndRealms": {
+    "title": "God and the realms",
+    "note": "No realm contains God. Heaven is called his throne, yet Solomon says that even 'the heaven of heavens' cannot contain him. The realms below are places the Bible speaks of; they are not gods, and none of them is beyond God's reach.",
+    "points": [
+      {
+        "text": "God made the heavens and the earth.",
+        "refs": [
+          {
+            "book": "Genesis",
+            "bookId": 1,
+            "chapter": 1,
+            "verse": 1,
+            "reference": "Genesis 1:1",
+            "quote": "In the beginning God created the heavens and the earth."
+          }
+        ]
+      },
+      {
+        "text": "Heaven cannot contain God.",
+        "refs": [
+          {
+            "book": "1 Kings",
+            "bookId": 11,
+            "chapter": 8,
+            "verse": 27,
+            "reference": "1 Kings 8:27",
+            "quote": "the heavens and the heaven of heavens cannot contain you; how much less this house that I have built."
+          }
+        ]
+      },
+      {
+        "text": "Heaven is his throne, and the earth is his footstool.",
+        "refs": [
+          {
+            "book": "Isaiah",
+            "bookId": 23,
+            "chapter": 66,
+            "verse": 1,
+            "reference": "Isaiah 66:1",
+            "quote": "Heaven is my throne, and the earth is my footstool"
+          }
+        ]
+      },
+      {
+        "text": "God is present in heaven and in Sheol alike.",
+        "refs": [
+          {
+            "book": "Psalms",
+            "bookId": 19,
+            "chapter": 139,
+            "verse": 8,
+            "reference": "Psalms 139:8",
+            "quote": "If I ascend to heaven, you are there! If I make my bed in Sheol, you are there!"
+          }
+        ]
+      },
+      {
+        "text": "The heavens belong to YHWH.",
+        "refs": [
+          {
+            "book": "Psalms",
+            "bookId": 19,
+            "chapter": 115,
+            "verse": 16,
+            "reference": "Psalms 115:16",
+            "quote": "The heavens are YHWH's heavens, but the earth he has given to the children of man."
+          }
+        ]
+      }
+    ]
+  },
+  "distinctTerms": {
+    "title": "Terms kept distinct",
+    "note": "The Miller Family Bible keeps the names of the places of the dead and of judgment separate instead of combining them under one word. Sheol (Old Testament), Hades (mostly New Testament), Gehenna, Tartarus, the abyss, and the lake of fire are each kept as their own term.",
+    "hellNote": "The word 'hell' does not appear anywhere in the Miller English or its study notes. The letters occur only inside 'Hellenists' (Acts 6:1; 9:29; 11:20). Four study notes that previously used 'hell' (Psalm 139:8; Matthew 5:29, 5:30, 10:28) have been updated to Sheol (Psalm 139:8) and Gehenna (Matthew 5:29, 5:30, 10:28) to match the original languages.",
+    "hellInMillerEnglish": false,
+    "hellInStudyNotes": [],
+    "bottomlessPitNote": "The phrase 'bottomless pit' does not appear. The Greek abyssos is always rendered 'abyss', as in 'the shaft of the abyss' (Revelation 9:1)."
+  },
+  "groups": [
+    {
+      "id": "heaven",
+      "title": "Heaven and what is above",
+      "realmIds": [
+        "heaven",
+        "expanse",
+        "highest-heavens",
+        "third-heaven",
+        "paradise",
+        "heavenly-places"
+      ]
+    },
+    {
+      "id": "throne",
+      "title": "God's throne and heavenly sanctuary",
+      "realmIds": [
+        "throne-of-god",
+        "heavenly-temple",
+        "sea-of-glass"
+      ]
+    },
+    {
+      "id": "holy",
+      "title": "Holy places and the renewed creation",
+      "realmIds": [
+        "fathers-house",
+        "eden",
+        "holy-mountain",
+        "zion",
+        "heavenly-jerusalem",
+        "new-creation"
+      ]
+    },
+    {
+      "id": "kingdom",
+      "title": "Kingdom, ages, and domains",
+      "realmIds": [
+        "kingdom-of-god",
+        "ages",
+        "darkness-and-light",
+        "air"
+      ]
+    },
+    {
+      "id": "dead",
+      "title": "The deep and the realm of the dead",
+      "realmIds": [
+        "the-deep",
+        "sheol",
+        "pit",
+        "abaddon",
+        "shades",
+        "depths-of-earth",
+        "hades",
+        "abrahams-bosom"
+      ]
+    },
+    {
+      "id": "judgment",
+      "title": "Places of judgment and confinement",
+      "realmIds": [
+        "gehenna",
+        "tartarus",
+        "abyss",
+        "lake-of-fire",
+        "outer-darkness",
+        "prison"
+      ]
+    }
+  ],
+  "realms": [
+    {
+      "id": "heaven",
+      "name": "Heaven and the heavens",
+      "group": "Heaven and what is above",
+      "groupId": "heaven",
+      "description": "The Hebrew shamayim and the Greek ouranos cover several senses. They can mean the sky where birds fly and rain comes from, the starry heavens, and the place of God's dwelling and throne, from which he looks down, speaks, and sends his Spirit and his angels. The Bible also says that heaven cannot contain God.",
+      "terms": [
+        {
+          "lang": "Hebrew",
+          "term": "שָׁמַיִם",
+          "translit": "shamayim",
+          "strong": "H8064",
+          "note": "Rendered 'heaven', 'heavens', and sometimes 'sky' or 'skies'"
+        },
+        {
+          "lang": "Aramaic",
+          "term": "שְׁמַיִן",
+          "translit": "shemayin",
+          "strong": "H8065"
+        },
+        {
+          "lang": "Greek",
+          "term": "οὐρανός",
+          "translit": "ouranos",
+          "note": "Also ouranios ('heavenly'), ouranothen ('from heaven'), and mesouranēma ('mid-heaven')."
+        },
+        {
+          "lang": "Hebrew",
+          "term": "מָרוֹם",
+          "translit": "marom",
+          "strong": "H4791",
+          "note": "'Height' or 'on high'; rendered 'heaven' in several verses, such as Isaiah 24:21."
+        }
+      ],
+      "verseCount": 724,
+      "countMethod": "Union of Old Testament verses with the Hebrew lemma H8064 or the Aramaic lemma H8065 (430), New Testament verses with a Greek word of the ouranos family (266), and verses whose Miller English says 'heaven', 'heavens', or 'heavenly'. This includes verses where the word is rendered 'sky', 'skies', or 'birds of the air'. 439 Old Testament, 285 New Testament.",
+      "refs": [
+        {
+          "book": "Genesis",
+          "bookId": 1,
+          "chapter": 1,
+          "verse": 1,
+          "reference": "Genesis 1:1",
+          "quote": "In the beginning God created the heavens and the earth."
+        },
+        {
+          "book": "Psalms",
+          "bookId": 19,
+          "chapter": 8,
+          "verse": 3,
+          "reference": "Psalms 8:3",
+          "quote": "When I look at your heavens, the work of your fingers, the moon and the stars that you have established,"
+        },
+        {
+          "book": "Matthew",
+          "bookId": 40,
+          "chapter": 6,
+          "verse": 9,
+          "reference": "Matthew 6:9",
+          "quote": "Our Father who is in the heavens, hallowed be your name,"
+        },
+        {
+          "book": "Acts",
+          "bookId": 44,
+          "chapter": 7,
+          "verse": 55,
+          "reference": "Acts 7:55",
+          "quote": "gazed into heaven and saw the glory of God, and Jesus standing at the right hand of God."
+        },
+        {
+          "book": "Hebrews",
+          "bookId": 58,
+          "chapter": 4,
+          "verse": 14,
+          "reference": "Hebrews 4:14",
+          "quote": "having a great high priest who has passed through the heavens, Jesus the Son of God"
+        }
+      ],
+      "relatedBeings": [
+        {
+          "id": "heavenly-host",
+          "name": "The heavenly host (army of YHWH)",
+          "kind": "type"
+        },
+        {
+          "id": "angels",
+          "name": "Angels",
+          "kind": "type"
+        }
+      ],
+      "debated": false,
+      "notes": "Matthew usually says 'kingdom of the heavens' where the other Gospels say 'kingdom of God' (see 'The kingdom of God and the kingdom of the heavens'). 'Heaven' can also stand for God himself, as in the prodigal son's words, 'I sinned against the heaven and before you' (Luke 15:18)."
+    },
+    {
+      "id": "expanse",
+      "name": "The expanse (the sky)",
+      "group": "Heaven and what is above",
+      "groupId": "heaven",
+      "description": "On the second day God made an expanse in the midst of the waters and called it Heaven. The lights are set in 'the expanse of the heavens'. In Ezekiel's vision an expanse like crystal stretches over the living creatures, with God's throne above it.",
+      "terms": [
+        {
+          "lang": "Hebrew",
+          "term": "רָקִיעַ",
+          "translit": "raqia",
+          "strong": "H7549",
+          "note": "Rendered 'expanse'; in Psalm 150:1 'his mighty heavens', and in Daniel 12:3 'the sky above'."
+        }
+      ],
+      "verseCount": 15,
+      "countMethod": "Verses with the Hebrew lemma H7549.",
+      "refs": [
+        {
+          "book": "Genesis",
+          "bookId": 1,
+          "chapter": 1,
+          "verse": 6,
+          "reference": "Genesis 1:6",
+          "quote": "Let there be an expanse in the midst of the waters, and let it separate the waters from the waters."
+        },
+        {
+          "book": "Genesis",
+          "bookId": 1,
+          "chapter": 1,
+          "verse": 8,
+          "reference": "Genesis 1:8",
+          "quote": "And God called the expanse Heaven."
+        },
+        {
+          "book": "Psalms",
+          "bookId": 19,
+          "chapter": 19,
+          "verse": 1,
+          "reference": "Psalms 19:1",
+          "quote": "The heavens recount the glory of God, and the expanse declares the work of his hands."
+        },
+        {
+          "book": "Ezekiel",
+          "bookId": 26,
+          "chapter": 1,
+          "verse": 26,
+          "reference": "Ezekiel 1:26",
+          "quote": "And above the expanse that was over their heads was the likeness of a throne, in appearance like sapphire stone"
+        }
+      ],
+      "relatedBeings": [
+        {
+          "id": "living-creatures",
+          "name": "Living creatures",
+          "kind": "type"
+        },
+        {
+          "id": "cherubim",
+          "name": "Cherubim",
+          "kind": "type"
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "highest-heavens",
+      "name": "The highest heavens (heaven of heavens)",
+      "group": "Heaven and what is above",
+      "groupId": "heaven",
+      "description": "The Old Testament speaks of 'the heaven of heavens' or 'the highest heavens' as belonging to God. Solomon says even these cannot contain him.",
+      "terms": [
+        {
+          "lang": "Hebrew",
+          "term": "שְׁמֵי הַשָּׁמַיִם",
+          "translit": "sheme hashamayim",
+          "note": "Literally 'the heavens of the heavens'."
+        }
+      ],
+      "verseCount": 4,
+      "countMethod": "Verses whose Miller English says 'heaven of heavens' or 'highest heavens': Deuteronomy 10:14; 1 Kings 8:27; Nehemiah 9:6; Psalm 148:4.",
+      "refs": [
+        {
+          "book": "Deuteronomy",
+          "bookId": 5,
+          "chapter": 10,
+          "verse": 14,
+          "reference": "Deuteronomy 10:14",
+          "quote": "to YHWH your God belong the heavens, even the highest heavens, the earth and all that is in it."
+        },
+        {
+          "book": "1 Kings",
+          "bookId": 11,
+          "chapter": 8,
+          "verse": 27,
+          "reference": "1 Kings 8:27",
+          "quote": "the heavens and the heaven of heavens cannot contain you"
+        },
+        {
+          "book": "Nehemiah",
+          "bookId": 16,
+          "chapter": 9,
+          "verse": 6,
+          "reference": "Nehemiah 9:6",
+          "quote": "You made the heavens, the heaven of heavens and all their host"
+        },
+        {
+          "book": "Psalms",
+          "bookId": 19,
+          "chapter": 148,
+          "verse": 4,
+          "reference": "Psalms 148:4",
+          "quote": "Praise him, you highest heavens, and you waters above the heavens!"
+        }
+      ],
+      "relatedBeings": [
+        {
+          "id": "heavenly-host",
+          "name": "The heavenly host (army of YHWH)",
+          "kind": "type"
+        }
+      ],
+      "debated": false,
+      "notes": "Psalm 148:4 also mentions 'waters above the heavens', recalling the waters above the expanse in Genesis 1:7."
+    },
+    {
+      "id": "third-heaven",
+      "name": "The third heaven",
+      "group": "Heaven and what is above",
+      "groupId": "heaven",
+      "description": "Paul tells of a man in Christ who 'was caught up to the third heaven.' Two verses later he says the same man 'was caught up into paradise.'",
+      "terms": [
+        {
+          "lang": "Greek",
+          "term": "τρίτος οὐρανός",
+          "translit": "tritos ouranos"
+        }
+      ],
+      "verseCount": 1,
+      "countMethod": "Verses saying 'third heaven': 2 Corinthians 12:2.",
+      "refs": [
+        {
+          "book": "2 Corinthians",
+          "bookId": 47,
+          "chapter": 12,
+          "verse": 2,
+          "reference": "2 Corinthians 12:2",
+          "quote": "such a one was caught up to the third heaven."
+        },
+        {
+          "book": "2 Corinthians",
+          "bookId": 47,
+          "chapter": 12,
+          "verse": 4,
+          "reference": "2 Corinthians 12:4",
+          "quote": "that he was caught up into paradise and heard inexpressible words which it is not permitted for a man to speak."
+        }
+      ],
+      "relatedBeings": [],
+      "debated": true,
+      "views": [
+        "Many readers take the third heaven and paradise in this passage to be the same place, since Paul seems to describe one experience twice.",
+        "Some distinguish them, reading paradise as part of heaven or as a separate place.",
+        "Some older Jewish writings speak of several heavens, but Paul does not explain the number, and the text does not say whether he is counting levels."
+      ]
+    },
+    {
+      "id": "paradise",
+      "name": "Paradise",
+      "group": "Heaven and what is above",
+      "groupId": "heaven",
+      "description": "Jesus tells the criminal beside him, 'today with me you will be in the paradise.' Paul was caught up into paradise, and Revelation promises the one who overcomes that he will eat from the tree of life 'in the paradise of God.' The Greek word was also used for a garden or park.",
+      "terms": [
+        {
+          "lang": "Greek",
+          "term": "παράδεισος",
+          "translit": "paradeisos",
+          "note": "Related to the Hebrew pardes, used for parks or orchards (Nehemiah 2:8; Ecclesiastes 2:5; Song of Solomon 4:13)."
+        }
+      ],
+      "verseCount": 3,
+      "countMethod": "Verses with the Greek παράδεισος: Luke 23:43; 2 Corinthians 12:4; Revelation 2:7.",
+      "refs": [
+        {
+          "book": "Luke",
+          "bookId": 42,
+          "chapter": 23,
+          "verse": 43,
+          "reference": "Luke 23:43",
+          "quote": "Truly to you I say, today with me you will be in the paradise."
+        },
+        {
+          "book": "2 Corinthians",
+          "bookId": 47,
+          "chapter": 12,
+          "verse": 4,
+          "reference": "2 Corinthians 12:4",
+          "quote": "that he was caught up into paradise"
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 2,
+          "verse": 7,
+          "reference": "Revelation 2:7",
+          "quote": "I will give to him to eat from the tree of life, which is in the paradise of God."
+        }
+      ],
+      "relatedBeings": [
+        {
+          "id": "cherubim",
+          "name": "Cherubim",
+          "kind": "type"
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Many Christians understand paradise as the place where believers are with Christ after death, before the resurrection (compare Philippians 1:23, 'to depart and to be with Christ').",
+        "Some connect paradise with Abraham's bosom in Luke 16:22.",
+        "Revelation 2:7 places the tree of life in 'the paradise of God', which links paradise with Eden and with the new Jerusalem, where the tree of life appears again (Revelation 22:2)."
+      ],
+      "notes": "The tree of life first appears in the garden of Eden (Genesis 2:9)."
+    },
+    {
+      "id": "heavenly-places",
+      "name": "The heavenly places",
+      "group": "Heaven and what is above",
+      "groupId": "heaven",
+      "description": "Ephesians uses 'the heavenly places' five times. Believers are blessed there in Christ, Christ is seated there at God's right hand, and believers are seated there with him. God's wisdom is made known to the rulers and authorities there, and the church's struggle is against spiritual forces of evil there.",
+      "terms": [
+        {
+          "lang": "Greek",
+          "term": "τὰ ἐπουράνια",
+          "translit": "ta epourania",
+          "note": "'The heavenly things' or 'heavenly places'. The adjective epouranios occurs in 17 verses."
+        }
+      ],
+      "verseCount": 5,
+      "countMethod": "Verses whose Miller English says 'heavenly places', all in Ephesians: 1:3; 1:20; 2:6; 3:10; 6:12. The related adjective epouranios occurs in 17 verses in all.",
+      "refs": [
+        {
+          "book": "Ephesians",
+          "bookId": 49,
+          "chapter": 1,
+          "verse": 3,
+          "reference": "Ephesians 1:3",
+          "quote": "who has blessed us with every spiritual blessing in the heavenly places in Christ,"
+        },
+        {
+          "book": "Ephesians",
+          "bookId": 49,
+          "chapter": 1,
+          "verse": 20,
+          "reference": "Ephesians 1:20",
+          "quote": "seated him at his right hand in the heavenly places"
+        },
+        {
+          "book": "Ephesians",
+          "bookId": 49,
+          "chapter": 2,
+          "verse": 6,
+          "reference": "Ephesians 2:6",
+          "quote": "and he raised us up together and seated us together in the heavenly places in Christ Jesus,"
+        },
+        {
+          "book": "Ephesians",
+          "bookId": 49,
+          "chapter": 6,
+          "verse": 12,
+          "reference": "Ephesians 6:12",
+          "quote": "against the spiritual forces of evil in the heavenly places."
+        }
+      ],
+      "relatedBeings": [
+        {
+          "id": "powers",
+          "name": "Rulers, authorities, powers, thrones, dominions, and world-rulers",
+          "kind": "type"
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Many read 'the heavenly places' as heaven itself, the realm of God.",
+        "Others read it more broadly as the unseen spiritual realm, which can include both God's presence and the sphere where evil powers operate, since Ephesians 6:12 places 'spiritual forces of evil' there.",
+        "Others emphasize that believers are already seated there with Christ, so the phrase describes their position in Christ now."
+      ]
+    },
+    {
+      "id": "throne-of-god",
+      "name": "God's throne and throne room",
+      "group": "God's throne and heavenly sanctuary",
+      "groupId": "throne",
+      "description": "God's throne is in heaven. Prophets saw the Lord seated on a throne, high and lifted up, with the host of heaven standing by, and Daniel saw the Ancient of Days on a throne of fiery flames with the court sitting in judgment. Revelation describes a throne set in heaven, surrounded by living creatures, elders, and angels, and later a great white throne for judgment.",
+      "terms": [
+        {
+          "lang": "Hebrew",
+          "term": "כִּסֵּא",
+          "translit": "kisse",
+          "strong": "H3678"
+        },
+        {
+          "lang": "Greek",
+          "term": "θρόνος",
+          "translit": "thronos"
+        }
+      ],
+      "verseCount": 64,
+      "countMethod": "Verses whose Miller English says 'throne' or 'thrones' and refers to God's throne, or to the throne around which the heavenly court gathers. Reviewed one by one. Excluded thrones of human kings, David's throne, the thrones of the twenty-four elders (Revelation 11:16), the thrones in Revelation 20:4, 'the throne of Satan' (Revelation 2:13), and the throne of the beast (Revelation 13:2; 16:10). Included 'throne of glory' for the Son of Man (Matthew 19:28; 25:31) and 'the throne of grace' (Hebrews 4:16). 23 Old Testament, 41 New Testament.",
+      "refs": [
+        {
+          "book": "Psalms",
+          "bookId": 19,
+          "chapter": 11,
+          "verse": 4,
+          "reference": "Psalms 11:4",
+          "quote": "YHWH is in his holy temple; YHWH's throne is in heaven"
+        },
+        {
+          "book": "Psalms",
+          "bookId": 19,
+          "chapter": 103,
+          "verse": 19,
+          "reference": "Psalms 103:19",
+          "quote": "YHWH has established his throne in the heavens, and his kingdom rules over all."
+        },
+        {
+          "book": "Isaiah",
+          "bookId": 23,
+          "chapter": 6,
+          "verse": 1,
+          "reference": "Isaiah 6:1",
+          "quote": "I saw the Lord sitting on a throne, high and lifted up, and his skirts filling the temple."
+        },
+        {
+          "book": "1 Kings",
+          "bookId": 11,
+          "chapter": 22,
+          "verse": 19,
+          "reference": "1 Kings 22:19",
+          "quote": "I saw YHWH sitting on his throne and all the host of the heavens standing upon him from his right and from his left."
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 4,
+          "verse": 2,
+          "reference": "Revelation 4:2",
+          "quote": "behold, a throne was set in heaven, and on the throne one sitting,"
+        }
+      ],
+      "relatedBeings": [
+        {
+          "id": "seraphim",
+          "name": "Seraphim",
+          "kind": "type"
+        },
+        {
+          "id": "cherubim",
+          "name": "Cherubim",
+          "kind": "type"
+        },
+        {
+          "id": "living-creatures",
+          "name": "Living creatures",
+          "kind": "type"
+        },
+        {
+          "id": "elders-around-throne",
+          "name": "The twenty-four elders around the throne",
+          "kind": "type"
+        },
+        {
+          "id": "heavenly-host",
+          "name": "The heavenly host (army of YHWH)",
+          "kind": "type"
+        },
+        {
+          "id": "seven-spirits",
+          "name": "The seven spirits of God",
+          "kind": "type"
+        }
+      ],
+      "debated": false,
+      "notes": "Other throne visions: Ezekiel 1:26 and Daniel 7:9-10. Revelation 20:11: 'I saw a great white throne and the one sitting on it'."
+    },
+    {
+      "id": "heavenly-temple",
+      "name": "The heavenly temple, sanctuary, and true tent",
+      "group": "God's throne and heavenly sanctuary",
+      "groupId": "throne",
+      "description": "The Old Testament speaks of God's holy temple, from which he hears prayer. Isaiah saw the Lord on his throne with his skirts filling the temple. Hebrews calls the earthly sanctuary a copy and shadow of the heavenly things and says Christ entered 'heaven itself', serving in 'the true tent, which the Lord pitched, not a man.' Revelation speaks of 'the temple of God that is in heaven.'",
+      "terms": [
+        {
+          "lang": "Hebrew",
+          "term": "הֵיכָל",
+          "translit": "hekal",
+          "strong": "H1964",
+          "note": "'Temple' or 'palace'."
+        },
+        {
+          "lang": "Greek",
+          "term": "ναός",
+          "translit": "naos"
+        },
+        {
+          "lang": "Greek",
+          "term": "σκηνή",
+          "translit": "skēnē",
+          "note": "'Tent' or 'tabernacle'; Hebrews speaks of 'the true tent'."
+        }
+      ],
+      "verseCount": 21,
+      "countMethod": "Reviewed selection of verses that speak of God's temple in heaven, the heavenly sanctuary, or the true tent: Psalm 11:4; 18:6; Isaiah 6:1; Jonah 2:7; Micah 1:2; Habakkuk 2:20; Hebrews 8:2, 5; 9:11, 24; and 11 verses in Revelation (3:12; 7:15; 11:19; 14:15, 17; 15:5, 6, 8; 16:1, 17; 21:22). Most Old Testament 'temple' and 'sanctuary' verses refer to the earthly temple and are not counted. 6 Old Testament, 15 New Testament.",
+      "refs": [
+        {
+          "book": "Isaiah",
+          "bookId": 23,
+          "chapter": 6,
+          "verse": 1,
+          "reference": "Isaiah 6:1",
+          "quote": "I saw the Lord sitting on a throne, high and lifted up, and his skirts filling the temple."
+        },
+        {
+          "book": "Hebrews",
+          "bookId": 58,
+          "chapter": 8,
+          "verse": 2,
+          "reference": "Hebrews 8:2",
+          "quote": "a minister of the holy places and of the true tent, which the Lord pitched, not a man."
+        },
+        {
+          "book": "Hebrews",
+          "bookId": 58,
+          "chapter": 9,
+          "verse": 24,
+          "reference": "Hebrews 9:24",
+          "quote": "For Christ did not enter holy places made with hands, copies of the true ones, but into heaven itself"
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 11,
+          "verse": 19,
+          "reference": "Revelation 11:19",
+          "quote": "And the temple of God that is in heaven was opened, and the ark of his covenant was seen in his temple"
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 15,
+          "verse": 5,
+          "reference": "Revelation 15:5",
+          "quote": "the temple of the tent of the testimony in heaven was opened,"
+        }
+      ],
+      "relatedBeings": [
+        {
+          "id": "seraphim",
+          "name": "Seraphim",
+          "kind": "type"
+        },
+        {
+          "id": "cherubim",
+          "name": "Cherubim",
+          "kind": "type"
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Some Old Testament verses, such as Psalm 11:4, place God's temple and his throne in heaven together; others may refer to the Jerusalem temple as the place where God hears.",
+        "Hebrews describes the earthly tent as a copy of the heavenly one. Readers differ on whether the heavenly sanctuary is a real heavenly structure or a way of describing God's presence and Christ's ministry.",
+        "Revelation 21:22 says of the new Jerusalem, 'I saw no temple in it, for the Lord God the Almighty is its temple, and the Lamb.'"
+      ]
+    },
+    {
+      "id": "sea-of-glass",
+      "name": "The sea of glass",
+      "group": "God's throne and heavenly sanctuary",
+      "groupId": "throne",
+      "description": "Before God's throne in heaven John saw 'something like a sea of glass like crystal.' Later he saw those who had overcome the beast standing on 'a sea of glass mixed with fire,' holding harps of God.",
+      "terms": [
+        {
+          "lang": "Greek",
+          "term": "θάλασσα ὑαλίνη",
+          "translit": "thalassa hualinē"
+        }
+      ],
+      "verseCount": 2,
+      "countMethod": "Verses saying 'sea of glass': Revelation 4:6; 15:2.",
+      "refs": [
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 4,
+          "verse": 6,
+          "reference": "Revelation 4:6",
+          "quote": "and before the throne something like a sea of glass like crystal."
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 15,
+          "verse": 2,
+          "reference": "Revelation 15:2",
+          "quote": "And I saw something like a sea of glass mixed with fire, and those who overcome from the beast"
+        }
+      ],
+      "relatedBeings": [
+        {
+          "id": "living-creatures",
+          "name": "Living creatures",
+          "kind": "type"
+        },
+        {
+          "id": "elders-around-throne",
+          "name": "The twenty-four elders around the throne",
+          "kind": "type"
+        }
+      ],
+      "debated": false,
+      "notes": "The bronze basin in Solomon's temple was called 'the sea' (1 Kings 7:23). Revelation 21:1 says that in the new heaven and new earth 'the sea is no longer.'"
+    },
+    {
+      "id": "fathers-house",
+      "name": "The dwelling places in the Father's house",
+      "group": "Holy places and the renewed creation",
+      "groupId": "holy",
+      "description": "Jesus tells his disciples that in his Father's house there are many dwellings, and that he is going to prepare a place for them so that they may be where he is. Later he says that he and the Father will make a dwelling with the one who loves him.",
+      "terms": [
+        {
+          "lang": "Greek",
+          "term": "μονή",
+          "translit": "monē",
+          "note": "'Dwelling'; used in John 14:2 and 14:23."
+        }
+      ],
+      "verseCount": 2,
+      "countMethod": "Verses with the Greek μονή meaning 'dwelling': John 14:2 and 14:23.",
+      "refs": [
+        {
+          "book": "John",
+          "bookId": 43,
+          "chapter": 14,
+          "verse": 2,
+          "reference": "John 14:2",
+          "quote": "In the house of my Father are many dwellings; if not, I would have told you that I am going to prepare a place for you."
+        },
+        {
+          "book": "John",
+          "bookId": 43,
+          "chapter": 14,
+          "verse": 3,
+          "reference": "John 14:3",
+          "quote": "I am coming again and will take you to myself, in order that where I am you also may be."
+        },
+        {
+          "book": "John",
+          "bookId": 43,
+          "chapter": 14,
+          "verse": 23,
+          "reference": "John 14:23",
+          "quote": "we will come to him and make a dwelling with him."
+        }
+      ],
+      "relatedBeings": [],
+      "debated": true,
+      "views": [
+        "Many Christians read the Father's house as heaven, where Jesus prepares a place for his people.",
+        "Others note that John 14:23 uses the same word for God making his dwelling with the believer, and read the passage as being about fellowship with God.",
+        "Some connect the Father's house with the temple, since Jesus calls the temple 'the house of my Father' in John 2:16."
+      ]
+    },
+    {
+      "id": "eden",
+      "name": "Eden and the garden of God",
+      "group": "Holy places and the renewed creation",
+      "groupId": "holy",
+      "description": "God planted a garden in Eden and put the man there to work it and keep it. After the man and woman disobeyed, they were driven out, and cherubim guarded the way to the tree of life. Later prophets compare restored land to Eden and speak of 'Eden, the garden of God.'",
+      "terms": [
+        {
+          "lang": "Hebrew",
+          "term": "עֵדֶן",
+          "translit": "eden",
+          "strong": "H5731"
+        },
+        {
+          "lang": "Hebrew",
+          "term": "גַּן",
+          "translit": "gan",
+          "strong": "H1588",
+          "note": "'Garden'."
+        }
+      ],
+      "verseCount": 15,
+      "countMethod": "Verses whose Miller English says 'Eden' for the garden (Genesis 2:8, 10, 15; 3:23, 24; 4:16; Isaiah 51:3; Ezekiel 28:13; 31:9, 16, 18; 36:35; Joel 2:3), plus verses saying 'garden of God', 'garden of YHWH', or 'garden of YHWH' (adding Genesis 13:10 and Ezekiel 31:8). Excluded other uses of Eden: the 'sons of Eden' or 'people of Eden' (2 Kings 19:12; Isaiah 37:12), men named Eden (2 Chronicles 29:12; 31:15), the trading city Eden (Ezekiel 27:23), and Beth-eden (Amos 1:5).",
+      "refs": [
+        {
+          "book": "Genesis",
+          "bookId": 1,
+          "chapter": 2,
+          "verse": 8,
+          "reference": "Genesis 2:8",
+          "quote": "And YHWH God planted a garden in Eden, in the east, and there he put the man whom he had formed."
+        },
+        {
+          "book": "Genesis",
+          "bookId": 1,
+          "chapter": 3,
+          "verse": 24,
+          "reference": "Genesis 3:24",
+          "quote": "at the east of the garden of Eden he placed the cherubim and a flaming sword that turned every way to guard the way to the tree of life."
+        },
+        {
+          "book": "Ezekiel",
+          "bookId": 26,
+          "chapter": 28,
+          "verse": 13,
+          "reference": "Ezekiel 28:13",
+          "quote": "You were in Eden, the garden of God; every precious stone was your covering"
+        },
+        {
+          "book": "Isaiah",
+          "bookId": 23,
+          "chapter": 51,
+          "verse": 3,
+          "reference": "Isaiah 51:3",
+          "quote": "makes her wilderness like Eden, her desert like the garden of YHWH"
+        }
+      ],
+      "relatedBeings": [
+        {
+          "id": "cherubim",
+          "name": "Cherubim",
+          "kind": "type"
+        },
+        {
+          "id": "king-of-tyre",
+          "name": "The king of Tyre (Ezekiel 28)",
+          "kind": "named"
+        },
+        {
+          "id": "serpent-eden",
+          "name": "The serpent of Eden",
+          "kind": "named"
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Genesis describes Eden as a place on earth, with a river and named lands around it (Genesis 2:10-14).",
+        "Ezekiel 28:13-14 places 'Eden, the garden of God' alongside 'the holy mountain of God', and many readers see there a picture of a divine dwelling.",
+        "Revelation brings back the tree of life in the new Jerusalem (Revelation 22:2), which many read as Eden restored."
+      ]
+    },
+    {
+      "id": "holy-mountain",
+      "name": "The holy mountain of God (Ezekiel 28)",
+      "group": "Holy places and the renewed creation",
+      "groupId": "holy",
+      "description": "Ezekiel's lament over the king of Tyre says he was 'in Eden, the garden of God' and 'on the holy mountain of God', walking 'in the midst of the stones of fire', until he was cast out.",
+      "terms": [
+        {
+          "lang": "Hebrew",
+          "term": "הַר קֹדֶשׁ אֱלֹהִים",
+          "translit": "har qodesh elohim"
+        }
+      ],
+      "verseCount": 2,
+      "countMethod": "Verses in Ezekiel 28 that speak of 'the holy mountain of God' or 'the mountain of God': Ezekiel 28:14, 16. Other verses calling Sinai or Horeb 'the mountain of God' (for example Exodus 3:1) refer to the earthly mountain and are not counted.",
+      "refs": [
+        {
+          "book": "Ezekiel",
+          "bookId": 26,
+          "chapter": 28,
+          "verse": 14,
+          "reference": "Ezekiel 28:14",
+          "quote": "You were an anointed guardian cherub. I placed you; you were on the holy mountain of God; in the midst of the stones of fire you walked."
+        },
+        {
+          "book": "Ezekiel",
+          "bookId": 26,
+          "chapter": 28,
+          "verse": 16,
+          "reference": "Ezekiel 28:16",
+          "quote": "I cast you as a profane thing from the mountain of God, and I destroyed you, O guardian cherub, from the midst of the stones of fire."
+        }
+      ],
+      "relatedBeings": [
+        {
+          "id": "king-of-tyre",
+          "name": "The king of Tyre (Ezekiel 28)",
+          "kind": "named"
+        },
+        {
+          "id": "cherubim",
+          "name": "Cherubim",
+          "kind": "type"
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Many Christians see a reference to Satan's fall behind the king of Tyre, and read the holy mountain as God's heavenly dwelling.",
+        "Others read the lament as being about the proud human king of Tyre, with Eden and the holy mountain used as poetic imagery.",
+        "Elsewhere 'holy mountain' usually means Zion (Psalm 2:6), which is covered under 'Zion and Mount Zion'."
+      ]
+    },
+    {
+      "id": "zion",
+      "name": "Zion and Mount Zion",
+      "group": "Holy places and the renewed creation",
+      "groupId": "holy",
+      "description": "Zion is the mountain of Jerusalem where God installed his king and where he chose to dwell. The prophets look forward to the nations coming to worship there. Hebrews says believers 'have come to Mount Zion and to the city of the living God, the heavenly Jerusalem.'",
+      "terms": [
+        {
+          "lang": "Hebrew",
+          "term": "צִיּוֹן",
+          "translit": "tsiyyon",
+          "strong": "H6726"
+        },
+        {
+          "lang": "Greek",
+          "term": "Σιών",
+          "translit": "Siōn"
+        }
+      ],
+      "verseCount": 163,
+      "countMethod": "Verses whose Miller English says 'Zion'. Most refer to the earthly Jerusalem or its people; the count is not limited to heavenly uses. 156 Old Testament, 7 New Testament.",
+      "refs": [
+        {
+          "book": "Psalms",
+          "bookId": 19,
+          "chapter": 2,
+          "verse": 6,
+          "reference": "Psalms 2:6",
+          "quote": "But I, I have installed my king on Zion, my holy mountain."
+        },
+        {
+          "book": "Psalms",
+          "bookId": 19,
+          "chapter": 132,
+          "verse": 13,
+          "reference": "Psalms 132:13",
+          "quote": "For YHWH has chosen Zion; he has desired it for his dwelling place:"
+        },
+        {
+          "book": "Hebrews",
+          "bookId": 58,
+          "chapter": 12,
+          "verse": 22,
+          "reference": "Hebrews 12:22",
+          "quote": "But you have come to Mount Zion and to the city of the living God, the heavenly Jerusalem"
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 14,
+          "verse": 1,
+          "reference": "Revelation 14:1",
+          "quote": "behold, the Lamb standing on Mount Zion, and with him one hundred forty-four thousand"
+        }
+      ],
+      "relatedBeings": [
+        {
+          "id": "angels",
+          "name": "Angels",
+          "kind": "type"
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Hebrews 12:22 joins Mount Zion with 'the heavenly Jerusalem'. Some read this as heaven itself, already reached by believers.",
+        "Others read it as the future city of God, or as the church gathered in worship."
+      ]
+    },
+    {
+      "id": "heavenly-jerusalem",
+      "name": "The heavenly Jerusalem and the new Jerusalem",
+      "group": "Holy places and the renewed creation",
+      "groupId": "holy",
+      "description": "Paul speaks of 'the Jerusalem above', which is free and 'our mother'. Hebrews speaks of 'the heavenly Jerusalem'. Revelation describes the holy city, new Jerusalem, 'coming down out of heaven from God, prepared as a bride adorned for her husband.'",
+      "terms": [
+        {
+          "lang": "Greek",
+          "term": "Ἰερουσαλὴμ ἄνω",
+          "translit": "Ierousalēm anō",
+          "strong": "'Jerusalem above'"
+        },
+        {
+          "lang": "Greek",
+          "term": "Ἰερουσαλὴμ ἐπουράνιος",
+          "translit": "Ierousalēm epouranios",
+          "strong": "'heavenly Jerusalem'"
+        },
+        {
+          "lang": "Greek",
+          "term": "Ἰερουσαλὴμ καινή",
+          "translit": "Ierousalēm kainē",
+          "strong": "'new Jerusalem'"
+        }
+      ],
+      "verseCount": 5,
+      "countMethod": "Verses saying 'Jerusalem above', 'heavenly Jerusalem', or 'new Jerusalem', plus Revelation 21:10, which describes 'the holy city Jerusalem coming down out of heaven from God': Galatians 4:26; Hebrews 12:22; Revelation 3:12; 21:2; 21:10.",
+      "refs": [
+        {
+          "book": "Galatians",
+          "bookId": 48,
+          "chapter": 4,
+          "verse": 26,
+          "reference": "Galatians 4:26",
+          "quote": "But the Jerusalem above is free, which is our mother."
+        },
+        {
+          "book": "Hebrews",
+          "bookId": 58,
+          "chapter": 12,
+          "verse": 22,
+          "reference": "Hebrews 12:22",
+          "quote": "the city of the living God, the heavenly Jerusalem, and to myriads of angels, to a festal gathering"
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 21,
+          "verse": 2,
+          "reference": "Revelation 21:2",
+          "quote": "And the holy city, new Jerusalem, I saw coming down out of heaven from God, prepared as a bride adorned for her husband."
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 3,
+          "verse": 12,
+          "reference": "Revelation 3:12",
+          "quote": "the city of my God, the new Jerusalem that comes down out of heaven from my God"
+        }
+      ],
+      "relatedBeings": [
+        {
+          "id": "angels",
+          "name": "Angels",
+          "kind": "type"
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Many read the new Jerusalem as the future dwelling of God's people in the new creation.",
+        "Some emphasize the city as a picture of God's people, the bride (Revelation 21:9-10).",
+        "Readers also differ on how 'the Jerusalem above' in Galatians 4:26 relates to the new Jerusalem of Revelation."
+      ]
+    },
+    {
+      "id": "new-creation",
+      "name": "The new heaven and new earth",
+      "group": "Holy places and the renewed creation",
+      "groupId": "holy",
+      "description": "Isaiah records God's promise to create 'new heavens and a new earth.' Peter says believers wait for 'new heavens and a new earth, in which righteousness dwells.' Revelation opens its final vision with 'a new heaven and a new earth', where God dwells with people.",
+      "terms": [
+        {
+          "lang": "Hebrew",
+          "term": "שָׁמַיִם חֲדָשִׁים",
+          "translit": "shamayim chadashim"
+        },
+        {
+          "lang": "Greek",
+          "term": "οὐρανὸς καινός",
+          "translit": "ouranos kainos"
+        }
+      ],
+      "verseCount": 4,
+      "countMethod": "Verses saying 'new heavens', 'new heaven', or 'new earth': Isaiah 65:17; 66:22; 2 Peter 3:13; Revelation 21:1.",
+      "refs": [
+        {
+          "book": "Isaiah",
+          "bookId": 23,
+          "chapter": 65,
+          "verse": 17,
+          "reference": "Isaiah 65:17",
+          "quote": "For behold, I create new heavens and a new earth, and the former things shall not be remembered or come into mind."
+        },
+        {
+          "book": "2 Peter",
+          "bookId": 61,
+          "chapter": 3,
+          "verse": 13,
+          "reference": "2 Peter 3:13",
+          "quote": "But according to his promise we wait for new heavens and a new earth, in which righteousness dwells."
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 21,
+          "verse": 1,
+          "reference": "Revelation 21:1",
+          "quote": "And I saw a new heaven and a new earth. For the first heaven and the first earth passed away, and the sea is no longer."
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 21,
+          "verse": 3,
+          "reference": "Revelation 21:3",
+          "quote": "Behold, the tent of God is with people, and he will dwell with them"
+        }
+      ],
+      "relatedBeings": [],
+      "debated": true,
+      "views": [
+        "Many Christians read the new heaven and new earth as a renewed creation, continuous with the present world.",
+        "Others emphasize the passing away of the first heaven and earth and read it as a wholly new creation.",
+        "Peter speaks of the heavens being dissolved by fire (2 Peter 3:10-12) just before speaking of the new heavens and new earth."
+      ]
+    },
+    {
+      "id": "kingdom-of-god",
+      "name": "The kingdom of God and the kingdom of the heavens",
+      "group": "Kingdom, ages, and domains",
+      "groupId": "kingdom",
+      "description": "Jesus began preaching, 'the kingdom of the heavens has drawn near.' Matthew usually says 'kingdom of the heavens', while Mark, Luke, and the rest of the New Testament say 'kingdom of God'. Jesus taught his disciples to pray, 'let your kingdom come, let your will be done, as in heaven also on earth', and said, 'My kingdom is not from this world.'",
+      "terms": [
+        {
+          "lang": "Greek",
+          "term": "βασιλεία τῶν οὐρανῶν",
+          "translit": "basileia tōn ouranōn",
+          "strong": "'kingdom of the heavens'"
+        },
+        {
+          "lang": "Greek",
+          "term": "βασιλεία τοῦ θεοῦ",
+          "translit": "basileia tou theou",
+          "strong": "'kingdom of God'"
+        }
+      ],
+      "verseCount": 96,
+      "countMethod": "Verses whose Miller English says 'kingdom of God' (65) or 'kingdom of the heavens' (31). All 31 'kingdom of the heavens' verses are in Matthew. Other phrases such as 'his heavenly kingdom' (2 Timothy 4:18) are not counted.",
+      "refs": [
+        {
+          "book": "Matthew",
+          "bookId": 40,
+          "chapter": 3,
+          "verse": 2,
+          "reference": "Matthew 3:2",
+          "quote": "Repent, for the kingdom of the heavens has drawn near."
+        },
+        {
+          "book": "Mark",
+          "bookId": 41,
+          "chapter": 1,
+          "verse": 15,
+          "reference": "Mark 1:15",
+          "quote": "The time has been fulfilled and the kingdom of God has drawn near; repent and believe in the gospel."
+        },
+        {
+          "book": "Matthew",
+          "bookId": 40,
+          "chapter": 6,
+          "verse": 10,
+          "reference": "Matthew 6:10",
+          "quote": "let your kingdom come, let your will be done, as in heaven also on earth;"
+        },
+        {
+          "book": "John",
+          "bookId": 43,
+          "chapter": 18,
+          "verse": 36,
+          "reference": "John 18:36",
+          "quote": "My kingdom is not from this world"
+        },
+        {
+          "book": "Romans",
+          "bookId": 45,
+          "chapter": 14,
+          "verse": 17,
+          "reference": "Romans 14:17",
+          "quote": "For the kingdom of God is not eating and drinking but righteousness and peace and joy in the Holy Spirit;"
+        }
+      ],
+      "relatedBeings": [],
+      "debated": true,
+      "views": [
+        "Most readers understand 'kingdom of the heavens' and 'kingdom of God' as the same kingdom, with Matthew using 'heaven' as a reverent way of referring to God.",
+        "Christians differ on timing: some emphasize the kingdom as already present in Jesus' ministry (Luke 17:21), others as still to come in fullness, and many hold both.",
+        "Readers also differ on whether the kingdom is mainly God's reign or also the realm where he reigns."
+      ],
+      "notes": "The Miller text says 'kingdom of the heavens', not 'kingdom of heaven'."
+    },
+    {
+      "id": "ages",
+      "name": "This age and the age to come",
+      "group": "Kingdom, ages, and domains",
+      "groupId": "kingdom",
+      "description": "The New Testament contrasts 'this age' or 'the present age' with 'the age to come' or 'the coming age', in which there is eternal life and resurrection. Paul warns believers not to be conformed to this age.",
+      "terms": [
+        {
+          "lang": "Greek",
+          "term": "αἰών",
+          "translit": "aiōn",
+          "note": "'Age'. Also rendered 'world' in some phrases, as in 'the coming world' (Hebrews 2:5)."
+        }
+      ],
+      "verseCount": 18,
+      "countMethod": "Verses whose Miller English says 'this age', 'present age', 'age to come', 'coming age', 'that age', 'the one to come', 'ages to come', or 'the coming world'.",
+      "refs": [
+        {
+          "book": "Matthew",
+          "bookId": 40,
+          "chapter": 12,
+          "verse": 32,
+          "reference": "Matthew 12:32",
+          "quote": "it will not be forgiven him, neither in this age nor in the one to come."
+        },
+        {
+          "book": "Mark",
+          "bookId": 41,
+          "chapter": 10,
+          "verse": 30,
+          "reference": "Mark 10:30",
+          "quote": "and in the age to come eternal life."
+        },
+        {
+          "book": "Hebrews",
+          "bookId": 58,
+          "chapter": 6,
+          "verse": 5,
+          "reference": "Hebrews 6:5",
+          "quote": "and have tasted the good word of God and the powers of the coming age,"
+        },
+        {
+          "book": "Ephesians",
+          "bookId": 49,
+          "chapter": 1,
+          "verse": 21,
+          "reference": "Ephesians 1:21",
+          "quote": "not only in this age but also in the one to come."
+        }
+      ],
+      "relatedBeings": [
+        {
+          "id": "powers",
+          "name": "Rulers, authorities, powers, thrones, dominions, and world-rulers",
+          "kind": "type"
+        },
+        {
+          "id": "satan",
+          "name": "Satan",
+          "kind": "named"
+        }
+      ],
+      "debated": false,
+      "notes": "'The god of this age' (2 Corinthians 4:4) and 'the rulers of this age' (1 Corinthians 2:6, 8) describe opposition to God in the present age."
+    },
+    {
+      "id": "darkness-and-light",
+      "name": "The authority of darkness and the kingdom of the Son",
+      "group": "Kingdom, ages, and domains",
+      "groupId": "kingdom",
+      "description": "Paul says God 'rescued us from the authority of the darkness and transferred us into the kingdom of the Son of his love.' Elsewhere the New Testament speaks of 'the authority of the darkness', 'the world-rulers of this darkness', and being called 'out of darkness into his marvelous light.'",
+      "terms": [
+        {
+          "lang": "Greek",
+          "term": "ἐξουσία τοῦ σκότους",
+          "translit": "exousia tou skotous",
+          "strong": "'authority of the darkness'"
+        },
+        {
+          "lang": "Greek",
+          "term": "σκότος",
+          "translit": "skotos",
+          "strong": "'darkness'"
+        }
+      ],
+      "verseCount": 5,
+      "countMethod": "Verses that speak of darkness as a realm or authority set against God's light or kingdom: Luke 22:53; Acts 26:18; Ephesians 6:12; Colossians 1:13; 1 Peter 2:9.",
+      "refs": [
+        {
+          "book": "Colossians",
+          "bookId": 51,
+          "chapter": 1,
+          "verse": 13,
+          "reference": "Colossians 1:13",
+          "quote": "who rescued us from the authority of the darkness and transferred us into the kingdom of the Son of his love,"
+        },
+        {
+          "book": "Acts",
+          "bookId": 44,
+          "chapter": 26,
+          "verse": 18,
+          "reference": "Acts 26:18",
+          "quote": "so that they may turn from darkness to light and from the power of Satan to God"
+        },
+        {
+          "book": "1 Peter",
+          "bookId": 60,
+          "chapter": 2,
+          "verse": 9,
+          "reference": "1 Peter 2:9",
+          "quote": "him who called you out of darkness into his marvelous light."
+        },
+        {
+          "book": "Ephesians",
+          "bookId": 49,
+          "chapter": 6,
+          "verse": 12,
+          "reference": "Ephesians 6:12",
+          "quote": "against the world-rulers of this darkness, against the spiritual forces of evil in the heavenly places."
+        }
+      ],
+      "relatedBeings": [
+        {
+          "id": "powers",
+          "name": "Rulers, authorities, powers, thrones, dominions, and world-rulers",
+          "kind": "type"
+        },
+        {
+          "id": "satan",
+          "name": "Satan, the devil, and his titles",
+          "kind": "type"
+        }
+      ],
+      "debated": false,
+      "notes": "The Miller text says 'the authority of the darkness', not 'the domain of darkness'."
+    },
+    {
+      "id": "air",
+      "name": "The air",
+      "group": "Kingdom, ages, and domains",
+      "groupId": "kingdom",
+      "description": "Ephesians speaks of 'the ruler of the authority of the air, the spirit that is now working in the sons of disobedience.' Paul also says believers will meet the Lord 'in the air'.",
+      "terms": [
+        {
+          "lang": "Greek",
+          "term": "ἀήρ",
+          "translit": "aēr"
+        }
+      ],
+      "verseCount": 7,
+      "countMethod": "Verses with the Greek ἀήρ: Acts 22:23; 1 Corinthians 9:26; 14:9; Ephesians 2:2; 1 Thessalonians 4:17; Revelation 9:2; 16:17. Only Ephesians 2:2 speaks of the air as a realm of spiritual rule.",
+      "refs": [
+        {
+          "book": "Ephesians",
+          "bookId": 49,
+          "chapter": 2,
+          "verse": 2,
+          "reference": "Ephesians 2:2",
+          "quote": "according to the ruler of the authority of the air, the spirit that is now working in the sons of disobedience."
+        },
+        {
+          "book": "1 Thessalonians",
+          "bookId": 52,
+          "chapter": 4,
+          "verse": 17,
+          "reference": "1 Thessalonians 4:17",
+          "quote": "will be caught up together with them in the clouds to a meeting with the Lord in the air; and so we will always be with the Lord."
+        }
+      ],
+      "relatedBeings": [
+        {
+          "id": "satan",
+          "name": "Satan, the devil, and his titles",
+          "kind": "type"
+        },
+        {
+          "id": "powers",
+          "name": "Rulers, authorities, powers, thrones, dominions, and world-rulers",
+          "kind": "type"
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Most readers identify 'the ruler of the authority of the air' with Satan.",
+        "Some ancient writers thought of the air as the region between earth and heaven where evil spirits were active; the text itself does not describe the air as a separate realm."
+      ]
+    },
+    {
+      "id": "the-deep",
+      "name": "The deep (tehom) and the waters",
+      "group": "The deep and the realm of the dead",
+      "groupId": "dead",
+      "description": "At creation 'darkness was over the face of the deep.' In the flood 'the fountains of the great deep burst forth.' The deep is the great waters, which God covers, gathers, and commands. It is sometimes pictured as beneath, just as heaven is above.",
+      "terms": [
+        {
+          "lang": "Hebrew",
+          "term": "תְּהוֹם",
+          "translit": "tehom",
+          "strong": "H8415",
+          "note": "Rendered 'the deep', 'deeps', or 'depths'."
+        },
+        {
+          "lang": "Greek",
+          "term": "ἄβυσσος",
+          "translit": "abyssos",
+          "note": "Used in the Greek Old Testament for tehom; see 'The abyss'."
+        }
+      ],
+      "verseCount": 35,
+      "countMethod": "Verses with the Hebrew lemma H8415.",
+      "refs": [
+        {
+          "book": "Genesis",
+          "bookId": 1,
+          "chapter": 1,
+          "verse": 2,
+          "reference": "Genesis 1:2",
+          "quote": "And the earth was without form and void, and darkness was over the face of the deep, and the Spirit of God was hovering over the face of the waters."
+        },
+        {
+          "book": "Genesis",
+          "bookId": 1,
+          "chapter": 7,
+          "verse": 11,
+          "reference": "Genesis 7:11",
+          "quote": "all the fountains of the great deep burst forth, and the windows of the heavens were opened."
+        },
+        {
+          "book": "Psalms",
+          "bookId": 19,
+          "chapter": 104,
+          "verse": 6,
+          "reference": "Psalms 104:6",
+          "quote": "You covered it with the deep as with a garment; the waters stood above the mountains."
+        },
+        {
+          "book": "Job",
+          "bookId": 18,
+          "chapter": 38,
+          "verse": 16,
+          "reference": "Job 38:16",
+          "quote": "Have you entered the springs of the sea or walked in the recesses of the deep?"
+        }
+      ],
+      "relatedBeings": [
+        {
+          "id": "sea-monsters",
+          "name": "Leviathan, Rahab, and Behemoth",
+          "kind": "type"
+        },
+        {
+          "id": "leviathan",
+          "name": "Leviathan",
+          "kind": "named"
+        }
+      ],
+      "debated": false,
+      "notes": "Genesis 49:25 and Deuteronomy 33:13 pair 'heaven above' with 'the deep that crouches beneath.' Romans 10:7 uses 'abyss' in a question about bringing Christ up from the dead."
+    },
+    {
+      "id": "sheol",
+      "name": "Sheol",
+      "group": "The deep and the realm of the dead",
+      "groupId": "dead",
+      "description": "Sheol is the Old Testament place of the dead, spoken of as below: people 'go down' to Sheol. It is described as dark, with gates and bars, and as a place from which no one returns on his own. Yet God is there, brings people down to Sheol and up again, and can ransom the soul from its power.",
+      "terms": [
+        {
+          "lang": "Hebrew",
+          "term": "שְׁאוֹל",
+          "translit": "sheol",
+          "strong": "H7585",
+          "note": "Always rendered 'Sheol' in the Miller English."
+        }
+      ],
+      "verseCount": 64,
+      "countMethod": "Verses with the Hebrew lemma H7585, all rendered 'Sheol' in the Miller English. Old Testament only.",
+      "refs": [
+        {
+          "book": "Genesis",
+          "bookId": 1,
+          "chapter": 37,
+          "verse": 35,
+          "reference": "Genesis 37:35",
+          "quote": "No, I shall go down to Sheol to my son, mourning."
+        },
+        {
+          "book": "1 Samuel",
+          "bookId": 9,
+          "chapter": 2,
+          "verse": 6,
+          "reference": "1 Samuel 2:6",
+          "quote": "YHWH kills and makes alive; he brings down to Sheol and brings up."
+        },
+        {
+          "book": "Psalms",
+          "bookId": 19,
+          "chapter": 139,
+          "verse": 8,
+          "reference": "Psalms 139:8",
+          "quote": "If I ascend to heaven, you are there! If I make my bed in Sheol, you are there!"
+        },
+        {
+          "book": "Psalms",
+          "bookId": 19,
+          "chapter": 16,
+          "verse": 10,
+          "reference": "Psalms 16:10",
+          "quote": "For you will not abandon my soul to Sheol, and you will not let your faithful one see the pit."
+        },
+        {
+          "book": "Ecclesiastes",
+          "bookId": 21,
+          "chapter": 9,
+          "verse": 10,
+          "reference": "Ecclesiastes 9:10",
+          "quote": "for there is no work and accounting and knowledge and wisdom in Sheol, where you are going."
+        }
+      ],
+      "relatedBeings": [
+        {
+          "id": "spirits-of-dead",
+          "name": "Spirits of the dead, mediums, and Samuel at En-dor",
+          "kind": "type"
+        },
+        {
+          "id": "samuel-endor",
+          "name": "Samuel at En-dor",
+          "kind": "named"
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Some read Sheol as the grave or the state of death in general, the place where all the dead go.",
+        "Others read it as a shadowy underworld where the dead continue a diminished existence, as in Isaiah 14:9.",
+        "Christians differ on what the Old Testament teaches about life after death. Some passages speak of hope beyond Sheol (Psalm 16:10; 49:15), and the New Testament speaks of resurrection (Daniel 12:2)."
+      ],
+      "notes": "Acts 2:27 quotes Psalm 16:10 with 'Hades' in place of 'Sheol', following the Greek Old Testament."
+    },
+    {
+      "id": "pit",
+      "name": "The pit",
+      "group": "The deep and the realm of the dead",
+      "groupId": "dead",
+      "description": "The pit is often used alongside Sheol for the place of the dead: 'those who go down to the pit.' God is praised for bringing people up from the pit. The same Hebrew words can also mean an ordinary pit, cistern, or trap.",
+      "terms": [
+        {
+          "lang": "Hebrew",
+          "term": "בּוֹר",
+          "translit": "bor",
+          "strong": "H953",
+          "note": "'Pit' or 'cistern'."
+        },
+        {
+          "lang": "Hebrew",
+          "term": "שַׁחַת",
+          "translit": "shachat",
+          "strong": "H7845",
+          "note": "'Pit'; related to a word for destruction."
+        }
+      ],
+      "verseCount": 38,
+      "countMethod": "Verses whose Miller English says 'pit' and uses it for the place of the dead, often in parallel with Sheol or death. Reviewed one by one. Ordinary pits, cisterns, traps, and the 'pit' of Isaiah 24:17-18 and Jeremiah 48:43-44 are not counted. The Miller English says 'pit' or 'pits' in 83 verses in all.",
+      "refs": [
+        {
+          "book": "Psalms",
+          "bookId": 19,
+          "chapter": 30,
+          "verse": 3,
+          "reference": "Psalms 30:3",
+          "quote": "YHWH, you brought up my soul from Sheol; you kept me alive, that I should not go down to the pit."
+        },
+        {
+          "book": "Psalms",
+          "bookId": 19,
+          "chapter": 88,
+          "verse": 6,
+          "reference": "Psalms 88:6",
+          "quote": "You have put me in the depths of the pit, in the regions dark and deep."
+        },
+        {
+          "book": "Isaiah",
+          "bookId": 23,
+          "chapter": 14,
+          "verse": 15,
+          "reference": "Isaiah 14:15",
+          "quote": "But you are brought down to Sheol, to the far reaches of the pit."
+        },
+        {
+          "book": "Jonah",
+          "bookId": 32,
+          "chapter": 2,
+          "verse": 6,
+          "reference": "Jonah 2:6",
+          "quote": "the earth with its bars was around me forever; yet you brought up my life from the pit, O YHWH my God."
+        }
+      ],
+      "relatedBeings": [],
+      "debated": false,
+      "notes": "Isaiah 38:17 speaks of 'the pit of destruction', and Psalm 55:23 of being cast 'into the pit of destruction'."
+    },
+    {
+      "id": "abaddon",
+      "name": "Abaddon as a place",
+      "group": "The deep and the realm of the dead",
+      "groupId": "dead",
+      "description": "In the Old Testament Abaddon ('destruction') is a place paired with Sheol and the grave, open before God. In Revelation 9:11 Abaddon is the name of 'the angel of the abyss.'",
+      "terms": [
+        {
+          "lang": "Hebrew",
+          "term": "אֲבַדּוֹן",
+          "translit": "abaddon",
+          "strong": "H11"
+        },
+        {
+          "lang": "Greek",
+          "term": "Ἀβαδδών",
+          "translit": "Abaddōn"
+        }
+      ],
+      "verseCount": 6,
+      "countMethod": "Old Testament verses whose Miller English says 'Abaddon': Job 26:6; 28:22; 31:12; Psalm 88:11; Proverbs 15:11; 27:20. Revelation 9:11, where Abaddon is a being, is listed in the spiritual beings reference and is not counted here.",
+      "refs": [
+        {
+          "book": "Job",
+          "bookId": 18,
+          "chapter": 26,
+          "verse": 6,
+          "reference": "Job 26:6",
+          "quote": "Sheol is naked before him, and Abaddon has no covering."
+        },
+        {
+          "book": "Psalms",
+          "bookId": 19,
+          "chapter": 88,
+          "verse": 11,
+          "reference": "Psalms 88:11",
+          "quote": "Is your steadfast love declared in the grave, or your faithfulness in Abaddon?"
+        },
+        {
+          "book": "Proverbs",
+          "bookId": 20,
+          "chapter": 15,
+          "verse": 11,
+          "reference": "Proverbs 15:11",
+          "quote": "Sheol and Abaddon are before YHWH; how much more the hearts of the children of man."
+        }
+      ],
+      "relatedBeings": [
+        {
+          "id": "abaddon",
+          "name": "Abaddon (Apollyon)",
+          "kind": "type"
+        },
+        {
+          "id": "abaddon",
+          "name": "Abaddon",
+          "kind": "named"
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "shades",
+      "name": "The shades (Rephaim) and the world below",
+      "group": "The deep and the realm of the dead",
+      "groupId": "dead",
+      "description": "The Hebrew rephaim is used for the shades of the dead, who are pictured in Sheol. Isaiah says Sheol 'rouses the shades to greet' the king of Babylon. Ezekiel speaks of 'the world below', where those who go down to the pit dwell.",
+      "terms": [
+        {
+          "lang": "Hebrew",
+          "term": "רְפָאִים",
+          "translit": "rephaim",
+          "strong": "H7496",
+          "note": "Rendered 'shades', 'departed', 'the dead', or 'the assembly of the dead'. The same word names a clan of giants."
+        },
+        {
+          "lang": "Hebrew",
+          "term": "אֶרֶץ תַּחְתִּית",
+          "translit": "erets tachtit",
+          "strong": "'world below' (Ezekiel)"
+        }
+      ],
+      "verseCount": 12,
+      "countMethod": "The 8 verses where the Hebrew lemma H7496 refers to the shades of the dead (Job 26:5; Psalm 88:10; Proverbs 2:18; 9:18; 21:16; Isaiah 14:9; 26:14, 19), plus the 6 verses saying 'world below' (Ezekiel 26:20; 31:14, 16, 18; 32:18, 24). Ezekiel 31:16 is in both lists. Verses naming the Rephaim as a people or place are not counted.",
+      "refs": [
+        {
+          "book": "Isaiah",
+          "bookId": 23,
+          "chapter": 14,
+          "verse": 9,
+          "reference": "Isaiah 14:9",
+          "quote": "Sheol beneath is stirred up to meet you when you come; it rouses the shades to greet you"
+        },
+        {
+          "book": "Job",
+          "bookId": 18,
+          "chapter": 26,
+          "verse": 5,
+          "reference": "Job 26:5",
+          "quote": "The shades tremble beneath the waters and their inhabitants."
+        },
+        {
+          "book": "Ezekiel",
+          "bookId": 26,
+          "chapter": 26,
+          "verse": 20,
+          "reference": "Ezekiel 26:20",
+          "quote": "I will make you to dwell in the world below, among ruins from of old, with those who go down to the pit"
+        },
+        {
+          "book": "Isaiah",
+          "bookId": 23,
+          "chapter": 26,
+          "verse": 19,
+          "reference": "Isaiah 26:19",
+          "quote": "Your dead shall live; their bodies shall rise. You who dwell in the dust, awake and sing for joy!"
+        }
+      ],
+      "relatedBeings": [
+        {
+          "id": "nephilim-giants",
+          "name": "Nephilim and the giant clans (Rephaim, Anakim, Emim, Zamzummim)",
+          "kind": "type"
+        },
+        {
+          "id": "spirits-of-dead",
+          "name": "Spirits of the dead, mediums, and Samuel at En-dor",
+          "kind": "type"
+        }
+      ],
+      "debated": true,
+      "views": [
+        "The poetic passages picture the shades as stirring and speaking, as in Isaiah 14:9. Some readers take this as a picture of continued existence after death.",
+        "Others read it as poetry about the downfall of proud kings, not as a description of the dead."
+      ]
+    },
+    {
+      "id": "depths-of-earth",
+      "name": "The depths, lower parts, and 'under the earth'",
+      "group": "The deep and the realm of the dead",
+      "groupId": "dead",
+      "description": "The Bible speaks of 'the depths of the earth' and 'the depths of Sheol' as the lowest places. Paul says Christ 'descended into the lower parts of the earth', and Philippians and Revelation speak of beings 'under the earth' bowing and praising.",
+      "terms": [
+        {
+          "lang": "Hebrew",
+          "term": "תַּחְתִּית",
+          "translit": "tachtit",
+          "strong": "H8482",
+          "note": "'Lower' or 'lowest'."
+        },
+        {
+          "lang": "Greek",
+          "term": "κατώτερα μέρη τῆς γῆς",
+          "translit": "katōtera merē tēs gēs",
+          "strong": "'lower parts of the earth'"
+        },
+        {
+          "lang": "Greek",
+          "term": "καταχθόνιος",
+          "translit": "katachthonios",
+          "strong": "'under the earth'"
+        }
+      ],
+      "verseCount": 18,
+      "countMethod": "Verses saying 'depths of the earth' (5), 'depths of Sheol' (3), or 'world below' (6), plus Ephesians 4:9 ('the lower parts of the earth') and the New Testament verses saying 'under the earth' (Philippians 2:10; Revelation 5:3, 13). 14 Old Testament, 4 New Testament.",
+      "refs": [
+        {
+          "book": "Psalms",
+          "bookId": 19,
+          "chapter": 63,
+          "verse": 9,
+          "reference": "Psalms 63:9",
+          "quote": "But those who seek to destroy my life shall go down into the depths of the earth;"
+        },
+        {
+          "book": "Psalms",
+          "bookId": 19,
+          "chapter": 139,
+          "verse": 15,
+          "reference": "Psalms 139:15",
+          "quote": "intricately woven in the depths of the earth."
+        },
+        {
+          "book": "Ephesians",
+          "bookId": 49,
+          "chapter": 4,
+          "verse": 9,
+          "reference": "Ephesians 4:9",
+          "quote": "Now the \"he ascended,\" what is it except that he also descended into the lower parts of the earth?"
+        },
+        {
+          "book": "Philippians",
+          "bookId": 50,
+          "chapter": 2,
+          "verse": 10,
+          "reference": "Philippians 2:10",
+          "quote": "of those in heaven and of those on earth and of those under the earth,"
+        }
+      ],
+      "relatedBeings": [],
+      "debated": true,
+      "views": [
+        "Some read 'the depths of the earth' in Psalm 139:15 as a poetic way of saying 'in secret', referring to the womb.",
+        "Readers differ on Ephesians 4:9: some read 'the lower parts of the earth' as the earth itself, to which Christ came down; others read it as the realm of the dead, which Christ entered.",
+        "'Under the earth' in Philippians 2:10 and Revelation 5 is often read as the realm of the dead, but the text does not define it."
+      ]
+    },
+    {
+      "id": "hades",
+      "name": "Hades",
+      "group": "The deep and the realm of the dead",
+      "groupId": "dead",
+      "description": "Hades is the New Testament word for the place of the dead. It is set opposite heaven, has gates, and is paired with Death. Jesus holds 'the keys of death and of Hades', and at the end 'death and Hades' give up their dead and are thrown into the lake of fire.",
+      "terms": [
+        {
+          "lang": "Greek",
+          "term": "ᾅδης",
+          "translit": "hadēs",
+          "strong": "Always rendered 'Hades' in the Miller English."
+        }
+      ],
+      "verseCount": 10,
+      "countMethod": "Verses with the Greek ᾅδης, all rendered 'Hades': Matthew 11:23; 16:18; Luke 10:15; 16:23; Acts 2:27, 31; Revelation 1:18; 6:8; 20:13, 14.",
+      "refs": [
+        {
+          "book": "Matthew",
+          "bookId": 40,
+          "chapter": 11,
+          "verse": 23,
+          "reference": "Matthew 11:23",
+          "quote": "And you, Capernaum, will you be exalted to heaven? You will go down to Hades."
+        },
+        {
+          "book": "Matthew",
+          "bookId": 40,
+          "chapter": 16,
+          "verse": 18,
+          "reference": "Matthew 16:18",
+          "quote": "the gates of Hades will not overpower it."
+        },
+        {
+          "book": "Luke",
+          "bookId": 42,
+          "chapter": 16,
+          "verse": 23,
+          "reference": "Luke 16:23",
+          "quote": "And in Hades lifting up his eyes, being in torments, he sees Abraham from afar and Lazarus in his bosoms."
+        },
+        {
+          "book": "Acts",
+          "bookId": 44,
+          "chapter": 2,
+          "verse": 27,
+          "reference": "Acts 2:27",
+          "quote": "For you will not abandon my soul to Hades, nor will you allow your Holy One to see corruption."
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 1,
+          "verse": 18,
+          "reference": "Revelation 1:18",
+          "quote": "I have the keys of death and of Hades."
+        }
+      ],
+      "relatedBeings": [
+        {
+          "id": "death-rider",
+          "name": "Death (the fourth horseman)",
+          "kind": "named"
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Many read Hades as the Greek equivalent of Sheol, the place of the dead in general.",
+        "In Luke 16:23 Hades is a place of torment, separated from Abraham's bosom. Some read this as showing a division within the realm of the dead; others read the story as a parable and are cautious about drawing a map of the afterlife from it."
+      ]
+    },
+    {
+      "id": "abrahams-bosom",
+      "name": "Abraham's bosom",
+      "group": "The deep and the realm of the dead",
+      "groupId": "dead",
+      "description": "In Jesus' story of the rich man and Lazarus, Lazarus dies and is 'carried away by the angels into the bosom of Abraham.' The rich man, in Hades in torments, sees Lazarus there, and a great chasm separates them.",
+      "terms": [
+        {
+          "lang": "Greek",
+          "term": "κόλπος Ἀβραάμ",
+          "translit": "kolpos Abraam",
+          "strong": "'bosom of Abraham'"
+        }
+      ],
+      "verseCount": 2,
+      "countMethod": "Verses in Luke 16 that speak of Abraham's bosom: Luke 16:22, 23.",
+      "refs": [
+        {
+          "book": "Luke",
+          "bookId": 42,
+          "chapter": 16,
+          "verse": 22,
+          "reference": "Luke 16:22",
+          "quote": "the poor one to die and to be carried away by the angels into the bosom of Abraham"
+        },
+        {
+          "book": "Luke",
+          "bookId": 42,
+          "chapter": 16,
+          "verse": 23,
+          "reference": "Luke 16:23",
+          "quote": "he sees Abraham from afar and Lazarus in his bosoms."
+        },
+        {
+          "book": "Luke",
+          "bookId": 42,
+          "chapter": 16,
+          "verse": 25,
+          "reference": "Luke 16:25",
+          "quote": "but now here he is comforted, but you are in agony."
+        },
+        {
+          "book": "Luke",
+          "bookId": 42,
+          "chapter": 16,
+          "verse": 26,
+          "reference": "Luke 16:26",
+          "quote": "between us and you a great chasm has been fixed"
+        }
+      ],
+      "relatedBeings": [
+        {
+          "id": "angels",
+          "name": "Angels",
+          "kind": "type"
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Many Christians read Abraham's bosom as a place of comfort for the righteous dead, and some connect it with paradise.",
+        "Others read the story as a parable and do not take its details as a description of the afterlife.",
+        "The phrase pictures reclining close to Abraham at a banquet, like the promise that many 'will recline at table with Abraham and Isaac and Jacob in the kingdom of the heavens' (Matthew 8:11)."
+      ]
+    },
+    {
+      "id": "gehenna",
+      "name": "Gehenna and the Valley of Hinnom",
+      "group": "Places of judgment and confinement",
+      "groupId": "judgment",
+      "description": "Jesus warns of being thrown into Gehenna, 'the Gehenna of fire', and 'the unquenchable fire', where both soul and body can be destroyed. The name comes from the Valley of Hinnom near Jerusalem, where children were burned in the fire to Molech and which Jeremiah said would be called 'the Valley of Slaughter.'",
+      "terms": [
+        {
+          "lang": "Greek",
+          "term": "γέεννα",
+          "translit": "geenna",
+          "strong": "Always rendered 'Gehenna' in the Miller English."
+        },
+        {
+          "lang": "Hebrew",
+          "term": "גֵּיא הִנֹּם",
+          "translit": "ge hinnom",
+          "strong": "'Valley of Hinnom'"
+        }
+      ],
+      "verseCount": 12,
+      "countMethod": "Verses with the Greek γέεννα, all rendered 'Gehenna': Matthew 5:22, 29, 30; 10:28; 18:9; 23:15, 33; Mark 9:43, 45, 47; Luke 12:5; James 3:6. The Valley of Hinnom is named in 11 Old Testament verses, listed in the note.",
+      "refs": [
+        {
+          "book": "Matthew",
+          "bookId": 40,
+          "chapter": 5,
+          "verse": 22,
+          "reference": "Matthew 5:22",
+          "quote": "whoever says, Fool, shall be liable to the Gehenna of fire."
+        },
+        {
+          "book": "Matthew",
+          "bookId": 40,
+          "chapter": 10,
+          "verse": 28,
+          "reference": "Matthew 10:28",
+          "quote": "rather fear the one who is able to destroy both soul and body in Gehenna."
+        },
+        {
+          "book": "Mark",
+          "bookId": 41,
+          "chapter": 9,
+          "verse": 43,
+          "reference": "Mark 9:43",
+          "quote": "to go away into Gehenna, into the unquenchable fire."
+        },
+        {
+          "book": "2 Kings",
+          "bookId": 12,
+          "chapter": 23,
+          "verse": 10,
+          "reference": "2 Kings 23:10",
+          "quote": "And he defiled Topheth which is in the Valley of the Sons of Hinnom, so that no one might make his son or his daughter pass in the fire to Molech."
+        },
+        {
+          "book": "Jeremiah",
+          "bookId": 24,
+          "chapter": 7,
+          "verse": 31,
+          "reference": "Jeremiah 7:31",
+          "quote": "they have built the high places of Topheth, which is in the Valley of the Son of Hinnom, to burn their sons and their daughters in the fire"
+        }
+      ],
+      "relatedBeings": [
+        {
+          "id": "molech",
+          "name": "Molech",
+          "kind": "named"
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Most Christians read Gehenna as the place of final judgment.",
+        "Christians differ on the nature and duration of that judgment. Some hold that it is eternal conscious punishment; others hold that it ends in the destruction of the wicked. Mark 9:43 speaks of 'the unquenchable fire', and Matthew 25:46 sets 'eternal punishment' alongside 'eternal life'.",
+        "The Old Testament valley was a real place outside Jerusalem, and Jeremiah 7:32 says it would become a place of burial and judgment."
+      ],
+      "notes": "Valley of Hinnom verses: Joshua 15:8; 18:16; 2 Kings 23:10; 2 Chronicles 28:3; 33:6; Nehemiah 11:30; Jeremiah 7:31, 32; 19:2, 6; 32:35. Topheth, in the valley, is named in 2 Kings 23:10 and Jeremiah 7:31, 32; 19:6, 11-14."
+    },
+    {
+      "id": "tartarus",
+      "name": "Tartarus",
+      "group": "Places of judgment and confinement",
+      "groupId": "judgment",
+      "description": "Peter says God 'did not spare the angels who sinned, but cast them into Tartarus in chains of gloom, delivering them to be kept for judgment.' The Miller English keeps the name Tartarus.",
+      "terms": [
+        {
+          "lang": "Greek",
+          "term": "ταρταρόω",
+          "translit": "tartaroō",
+          "strong": "A verb, 'to cast into Tartarus'; it occurs only here in the New Testament."
+        }
+      ],
+      "verseCount": 1,
+      "countMethod": "Verses with the Greek ταρταρόω: 2 Peter 2:4, rendered 'cast them into Tartarus'.",
+      "refs": [
+        {
+          "book": "2 Peter",
+          "bookId": 61,
+          "chapter": 2,
+          "verse": 4,
+          "reference": "2 Peter 2:4",
+          "quote": "For if God did not spare the angels who sinned, but cast them into Tartarus in chains of gloom, delivering them to be kept for judgment,"
+        },
+        {
+          "book": "Jude",
+          "bookId": 65,
+          "chapter": 1,
+          "verse": 6,
+          "reference": "Jude 1:6",
+          "quote": "And angels who did not keep their own domain, but abandoned their proper dwelling, he has kept in eternal bonds under darkness for the judgment of the great day."
+        }
+      ],
+      "relatedBeings": [
+        {
+          "id": "fallen-angels",
+          "name": "Fallen angels (the devil's angels)",
+          "kind": "type"
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Jude 1:6 describes angels kept 'in eternal bonds under darkness for the judgment of the great day', and many readers connect the two passages.",
+        "Some connect these angels with the 'sons of God' of Genesis 6. Others see a more general reference to angels who rebelled."
+      ]
+    },
+    {
+      "id": "abyss",
+      "name": "The abyss",
+      "group": "Places of judgment and confinement",
+      "groupId": "judgment",
+      "description": "The demons begged Jesus not to command them to depart into the abyss. Revelation describes the abyss with a shaft, from which smoke rises and out of which the beast comes, and says Satan is locked and sealed in it for a thousand years. The Miller English always says 'abyss', never 'bottomless pit'.",
+      "terms": [
+        {
+          "lang": "Greek",
+          "term": "ἄβυσσος",
+          "translit": "abyssos"
+        },
+        {
+          "lang": "Greek",
+          "term": "φρέαρ",
+          "translit": "phrear",
+          "strong": "'Shaft' or 'well'; 'the shaft of the abyss' (Revelation 9:1-2)."
+        }
+      ],
+      "verseCount": 9,
+      "countMethod": "Verses with the Greek ἄβυσσος: Luke 8:31; Romans 10:7; Revelation 9:1, 2, 11; 11:7; 17:8; 20:1, 3.",
+      "refs": [
+        {
+          "book": "Luke",
+          "bookId": 42,
+          "chapter": 8,
+          "verse": 31,
+          "reference": "Luke 8:31",
+          "quote": "And they were begging him that he would not command them to depart into the abyss."
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 9,
+          "verse": 1,
+          "reference": "Revelation 9:1",
+          "quote": "I saw a star fallen from heaven to the earth, and the key of the shaft of the abyss was given to him."
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 20,
+          "verse": 3,
+          "reference": "Revelation 20:3",
+          "quote": "and threw him into the abyss and locked and sealed over him, so that he might not deceive the nations anymore until the thousand years are completed."
+        },
+        {
+          "book": "Romans",
+          "bookId": 45,
+          "chapter": 10,
+          "verse": 7,
+          "reference": "Romans 10:7",
+          "quote": "Who will descend into the abyss? that is, to bring Christ up from the dead."
+        }
+      ],
+      "relatedBeings": [
+        {
+          "id": "demons",
+          "name": "Demons and unclean or evil spirits",
+          "kind": "type"
+        },
+        {
+          "id": "abaddon",
+          "name": "Abaddon (Apollyon)",
+          "kind": "type"
+        },
+        {
+          "id": "dragon-beast-false-prophet",
+          "name": "The dragon, the beast, and the false prophet",
+          "kind": "type"
+        },
+        {
+          "id": "legion",
+          "name": "Legion",
+          "kind": "named"
+        },
+        {
+          "id": "satan",
+          "name": "Satan",
+          "kind": "named"
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Many read the abyss as a prison for evil spirits.",
+        "Romans 10:7 sets the abyss in parallel with the place of the dead, and the Greek Old Testament used abyssos for the deep (tehom)."
+      ]
+    },
+    {
+      "id": "lake-of-fire",
+      "name": "The lake of fire and the second death",
+      "group": "Places of judgment and confinement",
+      "groupId": "judgment",
+      "description": "Revelation describes 'the lake of fire that burns with sulfur.' The beast and the false prophet are thrown into it, then the devil, and then death and Hades. Anyone not found written in the book of life is thrown into it. Revelation calls the lake of fire 'the second death.'",
+      "terms": [
+        {
+          "lang": "Greek",
+          "term": "λίμνη τοῦ πυρός",
+          "translit": "limnē tou pyros",
+          "strong": "'lake of fire'"
+        },
+        {
+          "lang": "Greek",
+          "term": "ὁ θάνατος ὁ δεύτερος",
+          "translit": "ho thanatos ho deuteros",
+          "strong": "'the second death'"
+        }
+      ],
+      "verseCount": 7,
+      "countMethod": "Verses saying 'lake of fire' or 'lake that burns with fire and sulfur' (5: Revelation 19:20; 20:10, 14, 15; 21:8), plus verses saying 'second death' (Revelation 2:11; 20:6, and 20:14 and 21:8, which are already counted).",
+      "refs": [
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 19,
+          "verse": 20,
+          "reference": "Revelation 19:20",
+          "quote": "the two were thrown alive into the lake of fire that burns with sulfur."
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 20,
+          "verse": 10,
+          "reference": "Revelation 20:10",
+          "quote": "And the devil who deceives them was thrown into the lake of fire and sulfur, where also the beast and the false prophet are"
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 20,
+          "verse": 14,
+          "reference": "Revelation 20:14",
+          "quote": "And death and Hades were thrown into the lake of fire. This is the second death, the lake of fire."
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 21,
+          "verse": 8,
+          "reference": "Revelation 21:8",
+          "quote": "their portion is in the lake that burns with fire and sulfur, which is the second death."
+        }
+      ],
+      "relatedBeings": [
+        {
+          "id": "dragon-beast-false-prophet",
+          "name": "The dragon, the beast, and the false prophet",
+          "kind": "type"
+        },
+        {
+          "id": "satan",
+          "name": "Satan",
+          "kind": "named"
+        },
+        {
+          "id": "death-rider",
+          "name": "Death (the fourth horseman)",
+          "kind": "named"
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Most Christians read the lake of fire as the final judgment.",
+        "As with Gehenna, Christians differ on whether the judgment is eternal conscious punishment or final destruction. Revelation 20:10 says the devil, the beast, and the false prophet 'will be tormented day and night forever and ever.'"
+      ],
+      "notes": "Related pictures of judgment by fire elsewhere: 'the eternal fire prepared for the devil and his angels' (Matthew 25:41) and 'the furnace of fire' (Matthew 13:42, 50)."
+    },
+    {
+      "id": "outer-darkness",
+      "name": "Outer darkness",
+      "group": "Places of judgment and confinement",
+      "groupId": "judgment",
+      "description": "Three of Jesus' parables in Matthew end with someone thrown 'into the outer darkness', where 'there will be the weeping and the gnashing of teeth.'",
+      "terms": [
+        {
+          "lang": "Greek",
+          "term": "τὸ σκότος τὸ ἐξώτερον",
+          "translit": "to skotos to exōteron"
+        }
+      ],
+      "verseCount": 3,
+      "countMethod": "Verses saying 'outer darkness': Matthew 8:12; 22:13; 25:30.",
+      "refs": [
+        {
+          "book": "Matthew",
+          "bookId": 40,
+          "chapter": 8,
+          "verse": 12,
+          "reference": "Matthew 8:12",
+          "quote": "But the sons of the kingdom will be thrown out into the outer darkness; there will be the weeping and the gnashing of teeth."
+        },
+        {
+          "book": "Matthew",
+          "bookId": 40,
+          "chapter": 22,
+          "verse": 13,
+          "reference": "Matthew 22:13",
+          "quote": "Binding his feet and hands cast him into the outer darkness; there will be the weeping and the gnashing of teeth."
+        },
+        {
+          "book": "Matthew",
+          "bookId": 40,
+          "chapter": 25,
+          "verse": 30,
+          "reference": "Matthew 25:30",
+          "quote": "And the useless slave cast out into the outer darkness; there will be the weeping and the gnashing of teeth."
+        }
+      ],
+      "relatedBeings": [],
+      "debated": true,
+      "views": [
+        "Many read the outer darkness as a picture of final judgment, outside the feast of the kingdom.",
+        "The phrase appears only in Matthew, and the text does not explain how it relates to Gehenna or the lake of fire."
+      ]
+    },
+    {
+      "id": "prison",
+      "name": "Prison: the spirits in prison and bonds under darkness",
+      "group": "Places of judgment and confinement",
+      "groupId": "judgment",
+      "description": "Peter says Christ 'went and proclaimed to the spirits in prison', who were disobedient in the days of Noah. Jude speaks of angels kept 'in eternal bonds under darkness', and Revelation says Satan will be released from his prison. Isaiah describes rebellious powers gathered 'as prisoners in a pit' and shut up in prison.",
+      "terms": [
+        {
+          "lang": "Greek",
+          "term": "φυλακή",
+          "translit": "phylakē",
+          "strong": "'Prison' or 'guard'; also 'watch' of the night."
+        },
+        {
+          "lang": "Greek",
+          "term": "σειρά",
+          "translit": "seira",
+          "strong": "'chain' (2 Peter 2:4)"
+        },
+        {
+          "lang": "Greek",
+          "term": "δεσμός",
+          "translit": "desmos",
+          "strong": "'bond' (Jude 1:6)"
+        }
+      ],
+      "verseCount": 5,
+      "countMethod": "Verses that speak of a prison or bonds for spirits, angels, rebellious powers, or Satan: 1 Peter 3:19; 2 Peter 2:4; Jude 1:6; Isaiah 24:22; Revelation 20:7. Ordinary human prisons are not counted.",
+      "refs": [
+        {
+          "book": "1 Peter",
+          "bookId": 60,
+          "chapter": 3,
+          "verse": 19,
+          "reference": "1 Peter 3:19",
+          "quote": "in which also he went and proclaimed to the spirits in prison,"
+        },
+        {
+          "book": "1 Peter",
+          "bookId": 60,
+          "chapter": 3,
+          "verse": 20,
+          "reference": "1 Peter 3:20",
+          "quote": "who were formerly disobedient, when the patience of God waited in the days of Noah"
+        },
+        {
+          "book": "Jude",
+          "bookId": 65,
+          "chapter": 1,
+          "verse": 6,
+          "reference": "Jude 1:6",
+          "quote": "he has kept in eternal bonds under darkness for the judgment of the great day."
+        },
+        {
+          "book": "Isaiah",
+          "bookId": 23,
+          "chapter": 24,
+          "verse": 22,
+          "reference": "Isaiah 24:22",
+          "quote": "They will be gathered together as prisoners in a pit; they will be shut up in a prison, and after many days they will be punished."
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 20,
+          "verse": 7,
+          "reference": "Revelation 20:7",
+          "quote": "And when the thousand years are completed, Satan will be released from his prison"
+        }
+      ],
+      "relatedBeings": [
+        {
+          "id": "fallen-angels",
+          "name": "Fallen angels (the devil's angels)",
+          "kind": "type"
+        },
+        {
+          "id": "satan",
+          "name": "Satan",
+          "kind": "named"
+        },
+        {
+          "id": "demons",
+          "name": "Demons and unclean or evil spirits",
+          "kind": "type"
+        }
+      ],
+      "debated": true,
+      "views": [
+        "Some read the 'spirits in prison' as the disobedient people of Noah's day, to whom Christ preached through Noah.",
+        "Others read them as fallen angels, perhaps those of Genesis 6, and understand Christ as proclaiming his victory to them.",
+        "Others read the passage as Christ proclaiming to the dead between his death and resurrection, sometimes linked with 1 Peter 4:6, 'the gospel was proclaimed also to the dead'.",
+        "The passage is one of the most debated in the New Testament, and Christians in different traditions read it differently."
+      ]
+    }
+  ],
+  "stats": {
+    "realms": 33,
+    "groups": 6,
+    "debatedRealms": 23,
+    "keyReferences": 131,
+    "distinctVersesCited": 122
+  }
+}
