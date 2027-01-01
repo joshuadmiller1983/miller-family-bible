@@ -1,0 +1,3173 @@
+{
+  "format": "miller-family-bible-guided-studies",
+  "version": 1,
+  "placement": "Reading plans > Guided studies",
+  "scriptureMode": "dynamic-reference",
+  "notes": "All Scripture passages are stored as structured references (bookId, chapter, verseStart, verseEnd) with no baked verse text, so the app renders live text from builtin-notes.json.",
+  "plans": [
+    {
+      "planId": "guided-braid",
+      "title": "The God Who Comes Looking",
+      "subtitle": "A 14-session guided walk through Scripture",
+      "category": "guided-studies",
+      "order": 1,
+      "advanced": false,
+      "optional": false,
+      "description": "A 14-session guided walk through a recurring thread across the whole Bible: a God who keeps coming to look for people who are hiding, lost, exiled, or broken — in order to dwell with them, binding himself by covenant, merciful and just at the same time, lifting the lowly and the outsider — until the garden becomes a city where he lives with them for good.",
+      "howToUse": "Read the listed passages in order directly in the Miller Family Bible (each reference opens the live text). Pause to read the connection, talk through the questions on your own or with family, and sit with the 'Test it hardest' passage before closing in prayer. Expect about 10–20 minutes per session.",
+      "scriptureMode": "dynamic-reference",
+      "sessions": [
+        {
+          "session": 1,
+          "title": "“Where Are You?” — The God Who Comes Looking",
+          "focus": "The Bible opens its story of sin not with a sentence from a distance, but with God walking toward people who are hiding and calling them by a question.",
+          "passages": [
+            {
+              "reference": "Genesis 3:8-9",
+              "book": "Genesis",
+              "bookId": 1,
+              "chapter": 3,
+              "verseStart": 8,
+              "verseEnd": 9
+            },
+            {
+              "reference": "Genesis 4:9",
+              "book": "Genesis",
+              "bookId": 1,
+              "chapter": 4,
+              "verseStart": 9,
+              "verseEnd": 9
+            },
+            {
+              "reference": "Genesis 16:8",
+              "book": "Genesis",
+              "bookId": 1,
+              "chapter": 16,
+              "verseStart": 8,
+              "verseEnd": 8
+            },
+            {
+              "reference": "Ezekiel 34:11",
+              "book": "Ezekiel",
+              "bookId": 26,
+              "chapter": 34,
+              "verseStart": 11,
+              "verseEnd": 11
+            },
+            {
+              "reference": "Luke 15:4",
+              "book": "Luke",
+              "bookId": 42,
+              "chapter": 15,
+              "verseStart": 4,
+              "verseEnd": 4
+            },
+            {
+              "reference": "Luke 15:20",
+              "book": "Luke",
+              "bookId": 42,
+              "chapter": 15,
+              "verseStart": 20,
+              "verseEnd": 20
+            },
+            {
+              "reference": "Luke 19:10",
+              "book": "Luke",
+              "bookId": 42,
+              "chapter": 19,
+              "verseStart": 10,
+              "verseEnd": 10
+            },
+            {
+              "reference": "Revelation 3:20",
+              "book": "Revelation",
+              "bookId": 66,
+              "chapter": 3,
+              "verseStart": 20,
+              "verseEnd": 20
+            },
+            {
+              "reference": "Luke 15:25-32",
+              "book": "Luke",
+              "bookId": 42,
+              "chapter": 15,
+              "verseStart": 25,
+              "verseEnd": 32
+            }
+          ],
+          "connection": "this is the main thread of this recurring theme — a God who interrogates in order to find people, not because he lacks information. The same seeking runs from the garden to the shepherd who searches for his sheep, to Jesus naming his own mission, to the risen Christ still knocking at a door. Read this way, being found comes before being fixed.",
+          "questions": [
+            "Who moves first in each passage — the hiding person, or God? What verbs give it away?",
+            "God's questions here locate people rather than gather facts. How does that change how you hear “Where are you?”",
+            "In Luke 15, who is outside at the end, and who goes out to plead with him?"
+          ],
+          "testItHardest": {
+            "reference": "Psalms 88:18",
+            "book": "Psalms",
+            "bookId": 19,
+            "chapter": 88,
+            "verseStart": 18,
+            "verseEnd": 18,
+            "note": "The hardest test: a prayer that ends in darkness, with no finder arriving inside the psalm. This session keeps Psalm 88 here on purpose — seeking must make room for felt silence, or it turns sentimental."
+          },
+          "closing": "Lord who comes looking, help me stop hiding long enough to answer when you call my name.",
+          "interpretationNote": "the seeking pattern is explicit and repeated (Genesis 3:9; Ezekiel 34:11; Luke 19:10); calling it the main thread is one way of tracing the whole Bible's story."
+        },
+        {
+          "session": 2,
+          "title": "“That I May Dwell in Their Midst” — Presence",
+          "focus": "From garden to sanctuary to Jesus to the final city, the question underneath the architecture is where God will live — and the answer keeps moving closer.",
+          "passages": [
+            {
+              "reference": "Exodus 25:8",
+              "book": "Exodus",
+              "bookId": 2,
+              "chapter": 25,
+              "verseStart": 8,
+              "verseEnd": 8
+            },
+            {
+              "reference": "Exodus 40:34",
+              "book": "Exodus",
+              "bookId": 2,
+              "chapter": 40,
+              "verseStart": 34,
+              "verseEnd": 34
+            },
+            {
+              "reference": "Leviticus 26:12",
+              "book": "Leviticus",
+              "bookId": 3,
+              "chapter": 26,
+              "verseStart": 12,
+              "verseEnd": 12
+            },
+            {
+              "reference": "Ezekiel 10:18",
+              "book": "Ezekiel",
+              "bookId": 26,
+              "chapter": 10,
+              "verseStart": 18,
+              "verseEnd": 18
+            },
+            {
+              "reference": "Ezekiel 43:5",
+              "book": "Ezekiel",
+              "bookId": 26,
+              "chapter": 43,
+              "verseStart": 5,
+              "verseEnd": 5
+            },
+            {
+              "reference": "Matthew 1:23",
+              "book": "Matthew",
+              "bookId": 40,
+              "chapter": 1,
+              "verseStart": 23,
+              "verseEnd": 23
+            },
+            {
+              "reference": "John 1:14",
+              "book": "John",
+              "bookId": 43,
+              "chapter": 1,
+              "verseStart": 14,
+              "verseEnd": 14
+            },
+            {
+              "reference": "Matthew 28:20",
+              "book": "Matthew",
+              "bookId": 40,
+              "chapter": 28,
+              "verseStart": 20,
+              "verseEnd": 20
+            },
+            {
+              "reference": "Revelation 21:3",
+              "book": "Revelation",
+              "bookId": 66,
+              "chapter": 21,
+              "verseStart": 3,
+              "verseEnd": 3
+            }
+          ],
+          "connection": "this is the strongest structural arc in the book — garden, tent, temple, incarnation, church, city. Even the long stretches of tabernacle measurements stop looking like filler once you see the point: where God lives is the point. And the middle of the arc is largely absence, glory departing before it returns, which is either its depth or its refutation — the text lets you feel both.",
+          "questions": [
+            "Trace the addresses in order. What gets closer, and what gets more personal, at each step?",
+            "Why might Ezekiel show the glory leaving before it returns? What would the story lose if presence were never interrupted?",
+            "Matthew bookends his Gospel with “God with us” and “I am with you always.” What sits between those two promises?"
+          ],
+          "testItHardest": {
+            "reference": "Lamentations 1:1",
+            "book": "Lamentations",
+            "bookId": 25,
+            "chapter": 1,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "note": "A city sitting lonely, where dwelling has become desolation. Presence in this Bible is not a guarantee against ruin — it is a promise that survives being tested by ruin."
+          },
+          "closing": "God who dwells with us, make room in my ordinary days for your nearness.",
+          "interpretationNote": "the dwelling arc is explicit at each stage (Exodus 25:8; John 1:14; Revelation 21:3); its weight as the organising structure is interpretive."
+        },
+        {
+          "session": 3,
+          "title": "God Binds Himself — Covenant and Kingdom",
+          "focus": "Again and again God does the unexpected thing with power: he makes promises, signs them himself, and announces a kingdom that does not run on grasping.",
+          "passages": [
+            {
+              "reference": "Genesis 9:13",
+              "book": "Genesis",
+              "bookId": 1,
+              "chapter": 9,
+              "verseStart": 13,
+              "verseEnd": 13
+            },
+            {
+              "reference": "Genesis 15:7-18",
+              "book": "Genesis",
+              "bookId": 1,
+              "chapter": 15,
+              "verseStart": 7,
+              "verseEnd": 18
+            },
+            {
+              "reference": "Genesis 17:7",
+              "book": "Genesis",
+              "bookId": 1,
+              "chapter": 17,
+              "verseStart": 7,
+              "verseEnd": 7
+            },
+            {
+              "reference": "Exodus 19:5-6",
+              "book": "Exodus",
+              "bookId": 2,
+              "chapter": 19,
+              "verseStart": 5,
+              "verseEnd": 6
+            },
+            {
+              "reference": "Jeremiah 31:31",
+              "book": "Jeremiah",
+              "bookId": 24,
+              "chapter": 31,
+              "verseStart": 31,
+              "verseEnd": 31
+            },
+            {
+              "reference": "Jeremiah 31:33",
+              "book": "Jeremiah",
+              "bookId": 24,
+              "chapter": 31,
+              "verseStart": 33,
+              "verseEnd": 33
+            },
+            {
+              "reference": "Mark 1:15",
+              "book": "Mark",
+              "bookId": 41,
+              "chapter": 1,
+              "verseStart": 15,
+              "verseEnd": 15
+            },
+            {
+              "reference": "Daniel 7:14",
+              "book": "Daniel",
+              "bookId": 27,
+              "chapter": 7,
+              "verseStart": 14,
+              "verseEnd": 14
+            },
+            {
+              "reference": "Revelation 11:15",
+              "book": "Revelation",
+              "bookId": 66,
+              "chapter": 11,
+              "verseStart": 15,
+              "verseEnd": 15
+            }
+          ],
+          "connection": "covenant is the Bible's strongest explicit vocabulary for how God relates — he binds himself, passing alone between the pieces, putting his bow in the cloud, writing the law on hearts. Kingdom is that covenant going public: a priestly people, then Jesus' headline announcement, then a kingdom that outlasts empires. Power here is self-giving, which reverses what we expect power to do.",
+          "questions": [
+            "In Genesis 15, who walks between the pieces — and who does not? What does that say about who carries the promise?",
+            "“Kingdom of priests” comes before Israel has a king. How does that order shape what kingdom means?",
+            "Where does the new covenant say the law will live, and why might that matter more than new rules?"
+          ],
+          "testItHardest": {
+            "reference": "1 Samuel 8:7",
+            "book": "1 Samuel",
+            "bookId": 9,
+            "chapter": 8,
+            "verseStart": 7,
+            "verseEnd": 7,
+            "note": "Israel demands a king like the nations, and God names it rejection. Human kingship in this book is as much problem as promise — the kingdom thread has to carry that warning inside itself."
+          },
+          "closing": "Faithful God, teach me to trust the promises you have bound yourself to keep.",
+          "interpretationNote": "demonstrable — covenant and kingdom are explicit, repeated vocabulary (covenant 325 times; kingdom 400 times in this translation); reading them as one movement is interpretive."
+        },
+        {
+          "session": 4,
+          "title": "Merciful and Just, Both Halves Always",
+          "focus": "When God describes himself at Sinai, mercy and judgment arrive in consecutive verses — and the rest of the Bible keeps quoting both halves, sometimes in complaint.",
+          "passages": [
+            {
+              "reference": "Exodus 34:6-7",
+              "book": "Exodus",
+              "bookId": 2,
+              "chapter": 34,
+              "verseStart": 6,
+              "verseEnd": 7
+            },
+            {
+              "reference": "Psalms 103:8",
+              "book": "Psalms",
+              "bookId": 19,
+              "chapter": 103,
+              "verseStart": 8,
+              "verseEnd": 8
+            },
+            {
+              "reference": "Micah 6:8",
+              "book": "Micah",
+              "bookId": 33,
+              "chapter": 6,
+              "verseStart": 8,
+              "verseEnd": 8
+            },
+            {
+              "reference": "Micah 7:18",
+              "book": "Micah",
+              "bookId": 33,
+              "chapter": 7,
+              "verseStart": 18,
+              "verseEnd": 18
+            },
+            {
+              "reference": "Jonah 4:2",
+              "book": "Jonah",
+              "bookId": 32,
+              "chapter": 4,
+              "verseStart": 2,
+              "verseEnd": 2
+            },
+            {
+              "reference": "Matthew 9:13",
+              "book": "Matthew",
+              "bookId": 40,
+              "chapter": 9,
+              "verseStart": 13,
+              "verseEnd": 13
+            },
+            {
+              "reference": "Romans 5:8",
+              "book": "Romans",
+              "bookId": 45,
+              "chapter": 5,
+              "verseStart": 8,
+              "verseEnd": 8
+            }
+          ],
+          "connection": "this is the most pervasive tension in the canon, and the thread that houses the awkward books best, because they are largely about felt mercy, felt judgment, or their felt absence. Jonah even throws God's mercy back at him as an accusation — proof the formula was known by heart. Drop either half and you get a smaller God than the text describes.",
+          "questions": [
+            "Read Exodus 34:6–7 slowly. Which half do you naturally underline, and which do you skip?",
+            "Jonah quotes God's mercy as a complaint. What does that tell you about who mercy is for?",
+            "Micah 6:8 holds justice, mercy, and humility together. Which of the three is hardest in your actual week?"
+          ],
+          "testItHardest": {
+            "reference": "Nahum 3:19",
+            "book": "Nahum",
+            "bookId": 34,
+            "chapter": 3,
+            "verseStart": 19,
+            "verseEnd": 19,
+            "note": "Nahum celebrates Nineveh's fall with no softening — the same city Jonah watched God spare. The Bible does not harmonise Jonah and Nahum for us; these are the prayers of the crushed, kept side by side."
+          },
+          "closing": "Merciful and just God, keep me from editing you down to the half I prefer.",
+          "interpretationNote": "both halves are explicit in Exodus 34:6–7 and repeated across the canon; holding them together without resolving them is an honest way to read these passages."
+        },
+        {
+          "session": 5,
+          "title": "The Lowly Lifted First",
+          "focus": "Younger sons, barren women, a Moabite widow, the youngest shepherd, a crucified Messiah — God's characteristic move is reversal.",
+          "passages": [
+            {
+              "reference": "Genesis 25:23",
+              "book": "Genesis",
+              "bookId": 1,
+              "chapter": 25,
+              "verseStart": 23,
+              "verseEnd": 23
+            },
+            {
+              "reference": "Genesis 48:14",
+              "book": "Genesis",
+              "bookId": 1,
+              "chapter": 48,
+              "verseStart": 14,
+              "verseEnd": 14
+            },
+            {
+              "reference": "Ruth 1:16",
+              "book": "Ruth",
+              "bookId": 8,
+              "chapter": 1,
+              "verseStart": 16,
+              "verseEnd": 16
+            },
+            {
+              "reference": "1 Samuel 2:7-8",
+              "book": "1 Samuel",
+              "bookId": 9,
+              "chapter": 2,
+              "verseStart": 7,
+              "verseEnd": 8
+            },
+            {
+              "reference": "1 Samuel 16:11",
+              "book": "1 Samuel",
+              "bookId": 9,
+              "chapter": 16,
+              "verseStart": 11,
+              "verseEnd": 11
+            },
+            {
+              "reference": "Luke 1:46-55",
+              "book": "Luke",
+              "bookId": 42,
+              "chapter": 1,
+              "verseStart": 46,
+              "verseEnd": 55
+            },
+            {
+              "reference": "1 Corinthians 1:27",
+              "book": "1 Corinthians",
+              "bookId": 46,
+              "chapter": 1,
+              "verseStart": 27,
+              "verseEnd": 27
+            },
+            {
+              "reference": "2 Corinthians 12:9",
+              "book": "2 Corinthians",
+              "bookId": 47,
+              "chapter": 12,
+              "verseStart": 9,
+              "verseEnd": 9
+            }
+          ],
+          "connection": "Hannah sings the pattern, and Mary quotes her centuries later — the lowly raised, the proud brought down. This is reversal applied everywhere: birth order, fertility, ethnicity, strength. It prepares for a Messiah whose power shows up in weakness, and it means nobody in this story is too small to be chosen first.",
+          "questions": [
+            "List who gets chosen in these passages. What do they have in common, and what do they lack?",
+            "Mary's song echoes Hannah's. What does it mean that two women, centuries apart, get to state the pattern?",
+            "Where does “power in weakness” stop being a slogan and start costing something?"
+          ],
+          "testItHardest": {
+            "reference": "Ecclesiastes 9:11",
+            "book": "Ecclesiastes",
+            "bookId": 21,
+            "chapter": 9,
+            "verseStart": 11,
+            "verseEnd": 11,
+            "note": "The sceptic's vote: the race is not always to the swift, and time and chance happen to all. Reversal is God's characteristic move, not a mechanism that fires on schedule — Ecclesiastes forbids turning it into one."
+          },
+          "closing": "God who lifts the lowly, give me eyes for the people the world walks past — starting with how I see myself."
+        },
+        {
+          "session": 6,
+          "title": "Outsiders Getting It — Blessing for the Nations",
+          "focus": "From Abraham onward the stated purpose is blessing for all families of the earth, and outsiders keep recognising God before insiders do.",
+          "passages": [
+            {
+              "reference": "Genesis 12:3",
+              "book": "Genesis",
+              "bookId": 1,
+              "chapter": 12,
+              "verseStart": 3,
+              "verseEnd": 3
+            },
+            {
+              "reference": "Joshua 2:11",
+              "book": "Joshua",
+              "bookId": 6,
+              "chapter": 2,
+              "verseStart": 11,
+              "verseEnd": 11
+            },
+            {
+              "reference": "Ruth 4:14",
+              "book": "Ruth",
+              "bookId": 8,
+              "chapter": 4,
+              "verseStart": 14,
+              "verseEnd": 14
+            },
+            {
+              "reference": "Jonah 3:10",
+              "book": "Jonah",
+              "bookId": 32,
+              "chapter": 3,
+              "verseStart": 10,
+              "verseEnd": 10
+            },
+            {
+              "reference": "Isaiah 49:6",
+              "book": "Isaiah",
+              "bookId": 23,
+              "chapter": 49,
+              "verseStart": 6,
+              "verseEnd": 6
+            },
+            {
+              "reference": "Matthew 2:11",
+              "book": "Matthew",
+              "bookId": 40,
+              "chapter": 2,
+              "verseStart": 11,
+              "verseEnd": 11
+            },
+            {
+              "reference": "Luke 7:9",
+              "book": "Luke",
+              "bookId": 42,
+              "chapter": 7,
+              "verseStart": 9,
+              "verseEnd": 9
+            },
+            {
+              "reference": "Acts 10:34",
+              "book": "Acts",
+              "bookId": 44,
+              "chapter": 10,
+              "verseStart": 34,
+              "verseEnd": 34
+            },
+            {
+              "reference": "Revelation 22:2",
+              "book": "Revelation",
+              "bookId": 66,
+              "chapter": 22,
+              "verseStart": 2,
+              "verseEnd": 2
+            }
+          ],
+          "connection": "Rahab confesses Israel's God before Israel does; Nineveh repents while Jonah sulks; a centurion's faith astonishes Jesus. The pattern is not “outsiders good, insiders bad” — it is that God is not contained by the boundary. And the throughline is stated at both ends: all families blessed in Genesis 12, leaves for the healing of the nations in Revelation 22.",
+          "questions": [
+            "Who recognises God first in each scene, and who is surprised by it?",
+            "Genesis 12:3 is a promise about other people. How does that reframe what being chosen is for?",
+            "Where do you notice yourself acting like Jonah — glad for mercy, as long as it stops at your border?"
+          ],
+          "testItHardest": {
+            "reference": "Obadiah 1:15",
+            "book": "Obadiah",
+            "bookId": 31,
+            "chapter": 1,
+            "verseStart": 15,
+            "verseEnd": 15,
+            "note": "Outsiders are also judged: “as you have done, it shall be done to you.” Blessing of the nations never means nobody is accountable — Obadiah and Nahum keep that edge in this recurring theme."
+          },
+          "closing": "God of all nations, widen my heart to the size of your blessing.",
+          "interpretationNote": "demonstrable — outsiders recognising God is a repeated narrative fact, and blessing of the nations is stated purpose from Genesis 12:3 to Revelation 22:2; calling it the organising purpose of every book would be interpretive."
+        },
+        {
+          "session": 7,
+          "title": "Women at the Hinges",
+          "focus": "At the turning points of the story — promise, exodus, kingship, exile, resurrection — women keep carrying the turning point the plot swings on.",
+          "passages": [
+            {
+              "reference": "Genesis 3:15",
+              "book": "Genesis",
+              "bookId": 1,
+              "chapter": 3,
+              "verseStart": 15,
+              "verseEnd": 15
+            },
+            {
+              "reference": "Genesis 16:13",
+              "book": "Genesis",
+              "bookId": 1,
+              "chapter": 16,
+              "verseStart": 13,
+              "verseEnd": 13
+            },
+            {
+              "reference": "Joshua 2:11",
+              "book": "Joshua",
+              "bookId": 6,
+              "chapter": 2,
+              "verseStart": 11,
+              "verseEnd": 11
+            },
+            {
+              "reference": "Ruth 1:16",
+              "book": "Ruth",
+              "bookId": 8,
+              "chapter": 1,
+              "verseStart": 16,
+              "verseEnd": 16
+            },
+            {
+              "reference": "1 Samuel 2:1-10",
+              "book": "1 Samuel",
+              "bookId": 9,
+              "chapter": 2,
+              "verseStart": 1,
+              "verseEnd": 10
+            },
+            {
+              "reference": "Esther 4:14",
+              "book": "Esther",
+              "bookId": 17,
+              "chapter": 4,
+              "verseStart": 14,
+              "verseEnd": 14
+            },
+            {
+              "reference": "Esther 4:16",
+              "book": "Esther",
+              "bookId": 17,
+              "chapter": 4,
+              "verseStart": 16,
+              "verseEnd": 16
+            },
+            {
+              "reference": "Luke 1:52",
+              "book": "Luke",
+              "bookId": 42,
+              "chapter": 1,
+              "verseStart": 52,
+              "verseEnd": 52
+            },
+            {
+              "reference": "John 20:16",
+              "book": "John",
+              "bookId": 43,
+              "chapter": 20,
+              "verseStart": 16,
+              "verseEnd": 16
+            }
+          ],
+          "connection": "Hagar names God, Rahab confesses him, Hannah theologises, Esther risks death in a book that never names God at all, and Mary Magdalene is the first witness, recognised by name. The Bible is also patriarchal in law and custom, and women are sometimes unnamed victims — the turning point pattern sits inside that, which is precisely why it is noticeable. Handle both halves.",
+          "questions": [
+            "What would each story lose if the woman in it were removed?",
+            "Esther's book never names God. Where do you see the hand of providence, and where do you only see courage?",
+            "Jesus calls Mary by name before she recognises him. How does that echo the seeking God of Session 1?"
+          ],
+          "testItHardest": {
+            "reference": "Judges 19:30",
+            "book": "Judges",
+            "bookId": 7,
+            "chapter": 19,
+            "verseStart": 30,
+            "verseEnd": 30,
+            "note": "The darkest counterweight: a woman destroyed, and the text's terrible instruction to consider, take counsel, and speak. This passage should be faced honestly, not skipped — the turning point pattern is real, and so is the violence it sits inside."
+          },
+          "closing": "God who sees Hagar and calls Mary by name, teach me to notice the people carrying more of your story than I assumed.",
+          "contentNote": "Content note for families: Judges 19:30 refers to a violent sexual assault and murder in the preceding chapter. Parents reading with younger children may want to summarize this verse.",
+          "interpretationNote": "the turning point roles are explicit in the stories themselves; Esther's hidden providence is interpretive, since her book never names God."
+        },
+        {
+          "session": 8,
+          "title": "Lament — Permission to Protest",
+          "focus": "A large share of the Psalter is complaint, and God vindicates the protester over the tidy moralists: protest is canonised prayer, not faithlessness.",
+          "passages": [
+            {
+              "reference": "Psalms 13:1",
+              "book": "Psalms",
+              "bookId": 19,
+              "chapter": 13,
+              "verseStart": 1,
+              "verseEnd": 1
+            },
+            {
+              "reference": "Psalms 22:1",
+              "book": "Psalms",
+              "bookId": 19,
+              "chapter": 22,
+              "verseStart": 1,
+              "verseEnd": 1
+            },
+            {
+              "reference": "Psalms 88:1",
+              "book": "Psalms",
+              "bookId": 19,
+              "chapter": 88,
+              "verseStart": 1,
+              "verseEnd": 1
+            },
+            {
+              "reference": "Psalms 88:18",
+              "book": "Psalms",
+              "bookId": 19,
+              "chapter": 88,
+              "verseStart": 18,
+              "verseEnd": 18
+            },
+            {
+              "reference": "Psalms 130:1",
+              "book": "Psalms",
+              "bookId": 19,
+              "chapter": 130,
+              "verseStart": 1,
+              "verseEnd": 1
+            },
+            {
+              "reference": "Psalms 137:1",
+              "book": "Psalms",
+              "bookId": 19,
+              "chapter": 137,
+              "verseStart": 1,
+              "verseEnd": 1
+            },
+            {
+              "reference": "Habakkuk 1:2",
+              "book": "Habakkuk",
+              "bookId": 35,
+              "chapter": 1,
+              "verseStart": 2,
+              "verseEnd": 2
+            },
+            {
+              "reference": "Lamentations 3:22-23",
+              "book": "Lamentations",
+              "bookId": 25,
+              "chapter": 3,
+              "verseStart": 22,
+              "verseEnd": 23
+            },
+            {
+              "reference": "Job 42:7",
+              "book": "Job",
+              "bookId": 18,
+              "chapter": 42,
+              "verseStart": 7,
+              "verseEnd": 7
+            },
+            {
+              "reference": "Matthew 27:46",
+              "book": "Matthew",
+              "bookId": 40,
+              "chapter": 27,
+              "verseStart": 46,
+              "verseEnd": 46
+            }
+          ],
+          "connection": "“How long, O YHWH?” is not a failure of faith in this book — it is one of faith's native languages, prayed by exiles, by Job, and by Jesus himself quoting Psalm 22 from the cross. Even “great is your faithfulness” is spoken by a man in ruins, choosing to remember mercy before any evidence changes. Pastorally, this may be the most useful overlooked pattern in the Bible.",
+          "questions": [
+            "Which of these prayers ends without a turn to praise? What does its presence in the Bible permit you to say?",
+            "Jesus quotes Psalm 22:1, a psalm that ends in vindication. Does knowing the ending change the cry — or does the cry stand on its own first?",
+            "What would honest lament sound like in your own words this week, without tidying it up?"
+          ],
+          "testItHardest": {
+            "reference": "Lamentations 5:21-22",
+            "book": "Lamentations",
+            "bookId": 25,
+            "chapter": 5,
+            "verseStart": 21,
+            "verseEnd": 22,
+            "note": "Lamentations ends on an “unless” — restore us, unless you have utterly rejected us. Quote the famous center (3:22–23) only with the ending attached; this recurring theme does not skip it."
+          },
+          "closing": "Lord, when I have no praise ready, teach me that “how long?” is still a prayer you keep."
+        },
+        {
+          "session": 9,
+          "title": "The Books That Argue Back — Job and Ecclesiastes",
+          "focus": "Wisdom literature stands at an angle to the covenant story: it argues from observation, refuses tidy retribution, and will not be used as a the question of God's justice machine.",
+          "passages": [
+            {
+              "reference": "Proverbs 3:5",
+              "book": "Proverbs",
+              "bookId": 20,
+              "chapter": 3,
+              "verseStart": 5,
+              "verseEnd": 5
+            },
+            {
+              "reference": "Proverbs 3:18",
+              "book": "Proverbs",
+              "bookId": 20,
+              "chapter": 3,
+              "verseStart": 18,
+              "verseEnd": 18
+            },
+            {
+              "reference": "Ecclesiastes 1:2",
+              "book": "Ecclesiastes",
+              "bookId": 21,
+              "chapter": 1,
+              "verseStart": 2,
+              "verseEnd": 2
+            },
+            {
+              "reference": "Ecclesiastes 3:1",
+              "book": "Ecclesiastes",
+              "bookId": 21,
+              "chapter": 3,
+              "verseStart": 1,
+              "verseEnd": 1
+            },
+            {
+              "reference": "Ecclesiastes 7:16",
+              "book": "Ecclesiastes",
+              "bookId": 21,
+              "chapter": 7,
+              "verseStart": 16,
+              "verseEnd": 16
+            },
+            {
+              "reference": "Job 3:3",
+              "book": "Job",
+              "bookId": 18,
+              "chapter": 3,
+              "verseStart": 3,
+              "verseEnd": 3
+            },
+            {
+              "reference": "Job 19:25",
+              "book": "Job",
+              "bookId": 18,
+              "chapter": 19,
+              "verseStart": 25,
+              "verseEnd": 25
+            },
+            {
+              "reference": "Job 38:4",
+              "book": "Job",
+              "bookId": 18,
+              "chapter": 38,
+              "verseStart": 4,
+              "verseEnd": 4
+            },
+            {
+              "reference": "Ecclesiastes 12:13",
+              "book": "Ecclesiastes",
+              "bookId": 21,
+              "chapter": 12,
+              "verseStart": 13,
+              "verseEnd": 13
+            }
+          ],
+          "connection": "Job's friends had a unifying thread — righteousness rewarded — and God called it folly. Ecclesiastes never says “YHWH” or “covenant” at all, yet the canon kept it. What houses these books is a God who finally comes, though with questions rather than explanations, and a seeker who cannot find God under the sun still addressing him. A message that silences these books is a message about a smaller Bible.",
+          "questions": [
+            "Where do Proverbs and Ecclesiastes seem to disagree? What does it mean that both were kept?",
+            "God answers Job with questions about creation, not with reasons for suffering. Is that presence, evasion, or something else?",
+            "“I know that my redeemer lives” is hope spoken mid-ash-heap. How is that different from a doctrine about suffering?"
+          ],
+          "testItHardest": {
+            "reference": "Ecclesiastes 9:11",
+            "book": "Ecclesiastes",
+            "bookId": 21,
+            "chapter": 9,
+            "verseStart": 11,
+            "verseEnd": 11,
+            "note": "Time and chance happen to all — the verse that dismantles every tidy system, including a tidy version of this study plan. Let it vote."
+          },
+          "closing": "God of Job and the Preacher, keep my faith honest enough to argue and humble enough to listen.",
+          "interpretationNote": "interpretive — wisdom as the view of the unseen realm the story happens inside is the framing of this session; that Job and Ecclesiastes resist tidy retribution is demonstrable (Job 42:7; Ecclesiastes 9:11)."
+        },
+        {
+          "session": 10,
+          "title": "Sabbath — Rest as Gift and Resistance",
+          "focus": "Rest is blessed at creation, grounded in exodus, extended to slaves, and offered by Jesus: a gift before it is a rule, and a refusal of endless production.",
+          "passages": [
+            {
+              "reference": "Genesis 2:2-3",
+              "book": "Genesis",
+              "bookId": 1,
+              "chapter": 2,
+              "verseStart": 2,
+              "verseEnd": 3
+            },
+            {
+              "reference": "Exodus 20:8",
+              "book": "Exodus",
+              "bookId": 2,
+              "chapter": 20,
+              "verseStart": 8,
+              "verseEnd": 8
+            },
+            {
+              "reference": "Exodus 20:10",
+              "book": "Exodus",
+              "bookId": 2,
+              "chapter": 20,
+              "verseStart": 10,
+              "verseEnd": 10
+            },
+            {
+              "reference": "Isaiah 58:13",
+              "book": "Isaiah",
+              "bookId": 23,
+              "chapter": 58,
+              "verseStart": 13,
+              "verseEnd": 13
+            },
+            {
+              "reference": "Matthew 11:28",
+              "book": "Matthew",
+              "bookId": 40,
+              "chapter": 11,
+              "verseStart": 28,
+              "verseEnd": 28
+            },
+            {
+              "reference": "Mark 2:27",
+              "book": "Mark",
+              "bookId": 41,
+              "chapter": 2,
+              "verseStart": 27,
+              "verseEnd": 27
+            },
+            {
+              "reference": "Hebrews 4:9",
+              "book": "Hebrews",
+              "bookId": 58,
+              "chapter": 4,
+              "verseStart": 9,
+              "verseEnd": 9
+            }
+          ],
+          "connection": "the arc from creation to Hebrews is demonstrable, and its overlooked force is gift. Pharaoh is the Bible's recurring villain precisely because he will not let people rest; Sabbath says people are not machines for output. Jesus' “Come to me, all you who labor and are burdened, and I will give you rest” lands differently when rest has been God's idea since before there was a law to keep.",
+          "questions": [
+            "Rest appears before the fall and before Sinai. What does that order say about what rest is for?",
+            "Who is explicitly included in the Sabbath command, and why might slaves be named?",
+            "What would receiving rest as a gift — not earning it, not collapsing into it — look like this week?"
+          ],
+          "testItHardest": {
+            "reference": "Amos 5:21",
+            "book": "Amos",
+            "bookId": 30,
+            "chapter": 5,
+            "verseStart": 21,
+            "verseEnd": 21,
+            "note": "God rejects festivals and assemblies when justice is absent. Sabbath kept as performance, while people are crushed, is exactly what the prophets protest — rest and righteousness belong together."
+          },
+          "closing": "Lord of the Sabbath, teach my body and my calendar that I am loved before I produce.",
+          "interpretationNote": "Sabbath and rest run explicitly from Genesis 2:2–3 through Mark 2:27 to Hebrews 4:9; framing it as resistance to endless production is interpretive."
+        },
+        {
+          "session": 11,
+          "title": "The Table — Who Eats With Whom",
+          "focus": "Bread and wine with Melchizedek, Passover, a table in the valley, a feast for all peoples, breakfast on the beach: meals are where the kingdom becomes concrete.",
+          "passages": [
+            {
+              "reference": "Genesis 14:18",
+              "book": "Genesis",
+              "bookId": 1,
+              "chapter": 14,
+              "verseStart": 18,
+              "verseEnd": 18
+            },
+            {
+              "reference": "Exodus 12:8",
+              "book": "Exodus",
+              "bookId": 2,
+              "chapter": 12,
+              "verseStart": 8,
+              "verseEnd": 8
+            },
+            {
+              "reference": "Psalms 23:5",
+              "book": "Psalms",
+              "bookId": 19,
+              "chapter": 23,
+              "verseStart": 5,
+              "verseEnd": 5
+            },
+            {
+              "reference": "Isaiah 25:6",
+              "book": "Isaiah",
+              "bookId": 23,
+              "chapter": 25,
+              "verseStart": 6,
+              "verseEnd": 6
+            },
+            {
+              "reference": "Luke 15:32",
+              "book": "Luke",
+              "bookId": 42,
+              "chapter": 15,
+              "verseStart": 32,
+              "verseEnd": 32
+            },
+            {
+              "reference": "Luke 22:19",
+              "book": "Luke",
+              "bookId": 42,
+              "chapter": 22,
+              "verseStart": 19,
+              "verseEnd": 19
+            },
+            {
+              "reference": "John 21:12",
+              "book": "John",
+              "bookId": 43,
+              "chapter": 21,
+              "verseStart": 12,
+              "verseEnd": 12
+            },
+            {
+              "reference": "Acts 2:42",
+              "book": "Acts",
+              "bookId": 44,
+              "chapter": 2,
+              "verseStart": 42,
+              "verseEnd": 42
+            },
+            {
+              "reference": "Revelation 3:20",
+              "book": "Revelation",
+              "bookId": 66,
+              "chapter": 3,
+              "verseStart": 20,
+              "verseEnd": 20
+            },
+            {
+              "reference": "Revelation 19:9",
+              "book": "Revelation",
+              "bookId": 66,
+              "chapter": 19,
+              "verseStart": 9,
+              "verseEnd": 9
+            }
+          ],
+          "connection": "Jesus' controversies were so often about who eats with whom that the table may be the kingdom's most concrete sign. The seeking God of Session 1 ends up knocking and asking to come in and eat; the prodigal's homecoming is a feast; the last supper is not the last meal. Meals can also betray and exclude — but the direction of this recurring theme is a widening table.",
+          "questions": [
+            "Who is invited, who is surprised, and who objects at each table?",
+            "Psalm 23 sets the table “in the presence of enemies,” not after they leave. Why might that matter?",
+            "Who would be hard for you to have at your table — and what does this thread ask about that?"
+          ],
+          "testItHardest": {
+            "reference": "Matthew 9:13",
+            "book": "Matthew",
+            "bookId": 40,
+            "chapter": 9,
+            "verseStart": 13,
+            "verseEnd": 13,
+            "note": "“I desire mercy, and not sacrifice” — spoken in a dispute about eating with the wrong people. The table tests our mercy, not just our manners; a feast that excludes has missed the point of the feast."
+          },
+          "closing": "Lord who prepares a table, make my table a place where the lost are found and fed.",
+          "interpretationNote": ", interpretive-arc — table scenes recur explicitly from Genesis 14:18 to Revelation 19:9; reading them as one widening arc is one way of tracing the story."
+        },
+        {
+          "session": 12,
+          "title": "Hear — Listening, Obeying, and Honest Disagreement",
+          "focus": "“Hear” appears in over two thousand verses while “obey” appears far less: listening is the posture, and the canon even honors some disobedience and keeps James and Paul side by side.",
+          "passages": [
+            {
+              "reference": "Deuteronomy 6:4-5",
+              "book": "Deuteronomy",
+              "bookId": 5,
+              "chapter": 6,
+              "verseStart": 4,
+              "verseEnd": 5
+            },
+            {
+              "reference": "1 Samuel 3:10",
+              "book": "1 Samuel",
+              "bookId": 9,
+              "chapter": 3,
+              "verseStart": 10,
+              "verseEnd": 10
+            },
+            {
+              "reference": "Isaiah 6:8",
+              "book": "Isaiah",
+              "bookId": 23,
+              "chapter": 6,
+              "verseStart": 8,
+              "verseEnd": 8
+            },
+            {
+              "reference": "Habakkuk 2:4",
+              "book": "Habakkuk",
+              "bookId": 35,
+              "chapter": 2,
+              "verseStart": 4,
+              "verseEnd": 4
+            },
+            {
+              "reference": "Galatians 2:16",
+              "book": "Galatians",
+              "bookId": 48,
+              "chapter": 2,
+              "verseStart": 16,
+              "verseEnd": 16
+            },
+            {
+              "reference": "James 2:24",
+              "book": "James",
+              "bookId": 59,
+              "chapter": 2,
+              "verseStart": 24,
+              "verseEnd": 24
+            },
+            {
+              "reference": "James 2:17",
+              "book": "James",
+              "bookId": 59,
+              "chapter": 2,
+              "verseStart": 17,
+              "verseEnd": 17
+            },
+            {
+              "reference": "Revelation 22:17",
+              "book": "Revelation",
+              "bookId": 66,
+              "chapter": 22,
+              "verseStart": 17,
+              "verseEnd": 17
+            }
+          ],
+          "connection": "hearing is the human response half of this recurring theme — God seeks and speaks; people listen. But the book refuses to flatten that into compliance: Esther goes in unbidden, Daniel's friends say “but if not,” Job protests and is vindicated. And James (“justified by works”) and Paul (“not from works of the law”) sit unedited in the same canon, modelling internal argument rather than a single formula. Many Protestant readers harmonize Paul and James by noting that faith alone saves a person, and genuine saving faith naturally produces loving works.",
+          "questions": [
+            "Samuel's “speak, for your servant hears” comes before he knows what will be said. What is the difference between hearing and agreeing in advance?",
+            "James and Paul use similar words differently. What is each one arguing against?",
+            "When has listening — really hearing a person — changed what obedience looked like for you?"
+          ],
+          "testItHardest": {
+            "reference": "Esther 4:16",
+            "book": "Esther",
+            "bookId": 17,
+            "chapter": 4,
+            "verseStart": 16,
+            "verseEnd": 16,
+            "note": "Esther breaks the king's law to save her people: “if I perish, I perish.” Hearing God sometimes looks like courageous disobedience to lesser authorities — this recurring theme keeps that tension rather than resolving it."
+          },
+          "closing": "Speaking God, give me Samuel's ears before you give me answers.",
+          "interpretationNote": "hearing vocabulary is everywhere (hear 1,250 times; obey 128 in this translation); pairing it with seeking as the response half is interpretive."
+        },
+        {
+          "session": 13,
+          "title": "Exile, Homecoming, and Life Through Death",
+          "focus": "Eden, Egypt, Babylon, return: displacement is the Old Testament's dominant plot, homecoming its great verb — and the New Testament presses it further, through death itself.",
+          "passages": [
+            {
+              "reference": "Genesis 3:23",
+              "book": "Genesis",
+              "bookId": 1,
+              "chapter": 3,
+              "verseStart": 23,
+              "verseEnd": 23
+            },
+            {
+              "reference": "Exodus 3:7",
+              "book": "Exodus",
+              "bookId": 2,
+              "chapter": 3,
+              "verseStart": 7,
+              "verseEnd": 7
+            },
+            {
+              "reference": "Psalms 137:1",
+              "book": "Psalms",
+              "bookId": 19,
+              "chapter": 137,
+              "verseStart": 1,
+              "verseEnd": 1
+            },
+            {
+              "reference": "Jeremiah 29:11",
+              "book": "Jeremiah",
+              "bookId": 24,
+              "chapter": 29,
+              "verseStart": 11,
+              "verseEnd": 11
+            },
+            {
+              "reference": "Ezekiel 37:10",
+              "book": "Ezekiel",
+              "bookId": 26,
+              "chapter": 37,
+              "verseStart": 10,
+              "verseEnd": 10
+            },
+            {
+              "reference": "Daniel 12:2",
+              "book": "Daniel",
+              "bookId": 27,
+              "chapter": 12,
+              "verseStart": 2,
+              "verseEnd": 2
+            },
+            {
+              "reference": "John 11:35",
+              "book": "John",
+              "bookId": 43,
+              "chapter": 11,
+              "verseStart": 35,
+              "verseEnd": 35
+            },
+            {
+              "reference": "John 11:25",
+              "book": "John",
+              "bookId": 43,
+              "chapter": 11,
+              "verseStart": 25,
+              "verseEnd": 25
+            },
+            {
+              "reference": "1 Corinthians 15:20",
+              "book": "1 Corinthians",
+              "bookId": 46,
+              "chapter": 15,
+              "verseStart": 20,
+              "verseEnd": 20
+            },
+            {
+              "reference": "Hebrews 11:13",
+              "book": "Hebrews",
+              "bookId": 58,
+              "chapter": 11,
+              "verseStart": 13,
+              "verseEnd": 13
+            }
+          ],
+          "connection": "exile is the circumstance and homecoming the longing, but presence is what makes a place home — which is why the return from Babylon, famously incomplete, still leaves people waiting. Resurrection is the climax, genuinely seeded in Ezekiel's valley and Daniel, decisive in Jesus; Jesus weeps at a tomb he is about to empty, so grief is not edited out on the way. Reading back resurrection uniformly onto Job or Ecclesiastes would force them — This study reads the climax as a climax, not as every book's native vocabulary.",
+          "questions": [
+            "What makes a place “home” in these passages — land, people, or presence?",
+            "Jesus weeps before he raises Lazarus. What does that order permit in your own grief?",
+            "Hebrews calls the faithful “strangers and exiles” who died without receiving. How does that sit beside Jeremiah's promise of a future and a hope?"
+          ],
+          "testItHardest": {
+            "reference": "Haggai 2:9",
+            "book": "Haggai",
+            "bookId": 37,
+            "chapter": 2,
+            "verseStart": 9,
+            "verseEnd": 9,
+            "note": "The rebuilt temple's glory is still a promise, not a possession — homecoming in this Bible is real and unfinished at the same time. Ezra's grief and Malachi's disputes say the same."
+          },
+          "closing": "God who gathers exiles, bring me home to you — and teach me to wait honestly until you do.",
+          "interpretationNote": "over demonstrable-historical — exile and return are the explicit historical plot; resurrection as the climax that completes homecoming is one way of reading this climax, seeded in Ezekiel 37:10 and Daniel 12:2."
+        },
+        {
+          "session": 14,
+          "title": "The Garden Becomes a City",
+          "focus": "The Bible ends where it began, transformed: tree and river return, but the garden is now a city, the curse is gone, and the last word is an open invitation.",
+          "passages": [
+            {
+              "reference": "Genesis 2:9",
+              "book": "Genesis",
+              "bookId": 1,
+              "chapter": 2,
+              "verseStart": 9,
+              "verseEnd": 9
+            },
+            {
+              "reference": "Genesis 2:15",
+              "book": "Genesis",
+              "bookId": 1,
+              "chapter": 2,
+              "verseStart": 15,
+              "verseEnd": 15
+            },
+            {
+              "reference": "Ezekiel 47:12",
+              "book": "Ezekiel",
+              "bookId": 26,
+              "chapter": 47,
+              "verseStart": 12,
+              "verseEnd": 12
+            },
+            {
+              "reference": "Revelation 21:3-5",
+              "book": "Revelation",
+              "bookId": 66,
+              "chapter": 21,
+              "verseStart": 3,
+              "verseEnd": 5
+            },
+            {
+              "reference": "Revelation 22:2",
+              "book": "Revelation",
+              "bookId": 66,
+              "chapter": 22,
+              "verseStart": 2,
+              "verseEnd": 2
+            },
+            {
+              "reference": "Revelation 22:17",
+              "book": "Revelation",
+              "bookId": 66,
+              "chapter": 22,
+              "verseStart": 17,
+              "verseEnd": 17
+            },
+            {
+              "reference": "Revelation 22:20",
+              "book": "Revelation",
+              "bookId": 66,
+              "chapter": 22,
+              "verseStart": 20,
+              "verseEnd": 20
+            }
+          ],
+          "connection": "this seam is demonstrable at the level of vocabulary — “tree of life” three times at each end, garden giving way to city, river and leaves carried over “for the healing of the nations.” The seeking God of Genesis 3:9 is finally dwelling with his people for good, wiping tears, saying “Come” to anyone thirsty. The book does not end with a period; it ends with an open door. Revelation 22:17 gives the closing open invitation ('Come'), while the book's final verse, Revelation 22:21, closes with a blessing of grace.",
+          "questions": [
+            "What carries over from garden to city, and what is gone for good — death, curse, night, sea?",
+            "Why a city, do you think, and not simply a return to the garden? What does that say about people, work, and neighbors?",
+            "The final invitation is to the thirsty. Where are you thirsty, and what would “come” mean there?"
+          ],
+          "testItHardest": {
+            "reference": "Lamentations 5:21-22",
+            "book": "Lamentations",
+            "bookId": 25,
+            "chapter": 5,
+            "verseStart": 21,
+            "verseEnd": 22,
+            "note": "Even at the end of this recurring theme, Lamentations' “unless” still stands in the canon, unanswered inside its own book. The city is promise, not yet possession — this recurring theme ends in hope, not in pretending."
+          },
+          "closing": "Come, Lord Jesus — and until you do, let me live like the city is already on its way.",
+          "interpretationNote": "the garden-to-city vocabulary swap is checkable in the text (Genesis 2:9; Revelation 22:2); reading it as this recurring theme's final setting is interpretive, and no speculative numerology is needed to see it."
+        }
+      ]
+    },
+    {
+      "planId": "guided-gift",
+      "title": "The Gift We Keep Trying to Own",
+      "subtitle": "An 18-session guided study across Scripture",
+      "category": "guided-studies",
+      "order": 2,
+      "advanced": false,
+      "optional": false,
+      "description": "An 18-session guided study across the whole Bible: God gives life so that creation may live with him; humanity repeatedly turns that gift into something to possess and control; and God acts to restore communion through covenant, judgment, mercy, and the self-giving death and resurrection of Jesus Christ.",
+      "howToUse": "Read the passages in order directly in the Miller Family Bible, pause to consider the connection, work through the discussion questions, and test the theme against the challenging passage where included. Expect about 15–25 minutes per session.",
+      "scriptureMode": "dynamic-reference",
+      "sessions": [
+        {
+          "session": 1,
+          "title": "Already given, already keepers",
+          "focus": "Before anything is grasped, life and likeness are given — and keeping is the first calling.",
+          "passages": [
+            {
+              "reference": "Genesis 1:26-31",
+              "book": "Genesis",
+              "bookId": 1,
+              "chapter": 1,
+              "verseStart": 26,
+              "verseEnd": 31
+            },
+            {
+              "reference": "Genesis 2:15",
+              "book": "Genesis",
+              "bookId": 1,
+              "chapter": 2,
+              "verseStart": 15,
+              "verseEnd": 15
+            },
+            {
+              "reference": "Genesis 3:5-6",
+              "book": "Genesis",
+              "bookId": 1,
+              "chapter": 3,
+              "verseStart": 5,
+              "verseEnd": 6
+            },
+            {
+              "reference": "Genesis 4:9-10",
+              "book": "Genesis",
+              "bookId": 1,
+              "chapter": 4,
+              "verseStart": 9,
+              "verseEnd": 10
+            }
+          ],
+          "connection": "This session begins with what is already true: humanity is made in God's image and placed in a good world, then set in the garden to work and keep it. He points out that the Hebrew word for keeping in Genesis 2:15 is the same root Cain uses when he asks whether he is his brother's keeper. Here, the problem in Genesis 3 is not curiosity or ambition as such, but mistrust that turns a generous gift into something to take — and the fracture quickly reaches brother and ground.",
+          "questions": [
+            "What has God already given in Genesis 1-2 before any boundary is mentioned?",
+            "Where do you hear the word 'keep' change its meaning between the garden and Cain's question?",
+            "What is the difference, in these passages, between receiving likeness and trying to seize it?"
+          ],
+          "testItHardest": null,
+          "closing": "Giver of life, teach me to receive what you have given and to keep what you have entrusted to me."
+        },
+        {
+          "session": 2,
+          "title": "A name given, not seized",
+          "focus": "Greatness grasped to secure ourselves is set beside greatness given to bless others.",
+          "passages": [
+            {
+              "reference": "Genesis 11:4",
+              "book": "Genesis",
+              "bookId": 1,
+              "chapter": 11,
+              "verseStart": 4,
+              "verseEnd": 4
+            },
+            {
+              "reference": "Genesis 12:2-3",
+              "book": "Genesis",
+              "bookId": 1,
+              "chapter": 12,
+              "verseStart": 2,
+              "verseEnd": 3
+            },
+            {
+              "reference": "Deuteronomy 8:10-18",
+              "book": "Deuteronomy",
+              "bookId": 5,
+              "chapter": 8,
+              "verseStart": 10,
+              "verseEnd": 18
+            },
+            {
+              "reference": "2 Peter 1:4",
+              "book": "2 Peter",
+              "bookId": 61,
+              "chapter": 1,
+              "verseStart": 4,
+              "verseEnd": 4
+            }
+          ],
+          "connection": "This session pairs Babel, which wants to make a name for itself, with God's promise to make Abram's name great so that he can be a blessing; the same Hebrew word for 'name' links them. Deuteronomy then warns a prosperous people not to credit their own power for wealth, since even the capacity to produce it is received. Notice also the far end of the arc: in 2 Peter, sharing in the divine nature is granted through God's promises, not taken.",
+          "questions": [
+            "What is each group in Genesis 11 and 12 trying to secure, and for whom?",
+            "In Deuteronomy 8, what exactly does forgetting look like — and what does it lead people to say about themselves?",
+            "How does 2 Peter 1:4 change the way you hear the temptation in Genesis 3?"
+          ],
+          "testItHardest": {
+            "reference": "Genesis 47:13-26",
+            "book": "Genesis",
+            "bookId": 1,
+            "chapter": 47,
+            "verseStart": 13,
+            "verseEnd": 26,
+            "note": "Consider to test this reading against Joseph, who refuses vengeance in Genesis 50 yet earlier consolidates land and labor under Pharaoh during famine. The Egyptians describe their survival with gratitude, and this study notes the narrative gives no simple modern political verdict — both passages must be held together."
+          },
+          "closing": "Lord, make whatever name or strength I have a means of blessing, not a wall to hide behind."
+        },
+        {
+          "session": 3,
+          "title": "The king who must not take: Law and warning",
+          "focus": "Israel's law restrains the king from hoarding power, and Samuel warns what happens when a ruler takes instead of serves.",
+          "passages": [
+            {
+              "reference": "Deuteronomy 17:14-20",
+              "book": "Deuteronomy",
+              "bookId": 5,
+              "chapter": 17,
+              "verseStart": 14,
+              "verseEnd": 20
+            },
+            {
+              "reference": "1 Samuel 8:11-18",
+              "book": "1 Samuel",
+              "bookId": 9,
+              "chapter": 8,
+              "verseStart": 11,
+              "verseEnd": 18
+            }
+          ],
+          "connection": "Set the law of kingship in Deuteronomy 17 — no accumulating horses, wives, or riches, and no heart lifted above brothers — beside Samuel's warning about a king who will repeatedly take. God's design for leadership is stewardship under his word, not ownership of people.",
+          "questions": [
+            "Which specific accumulations does Deuteronomy forbid the king, and what inner change are they meant to prevent?",
+            "How many times does Samuel's king 'take' — and who ends up serving whom?"
+          ],
+          "testItHardest": {
+            "reference": "Judges 8:22-27",
+            "book": "Judges",
+            "bookId": 7,
+            "chapter": 8,
+            "verseStart": 22,
+            "verseEnd": 27,
+            "note": "This passage shows Gideon as an ambiguous hero: he refuses royal office, yet the gold he collects becomes a snare. A pattern, may expose tensions in people that no single character fully resolves."
+          },
+          "closing": "God of heaven, keep my heart from rising above my brothers and sisters."
+        },
+        {
+          "session": 4,
+          "title": "The king who must not take: Solomon and Nebuchadnezzar",
+          "focus": "Even great wisdom and splendor curdle into self-credit when rulers forget that everything they hold is a gift.",
+          "passages": [
+            {
+              "reference": "1 Kings 10:14-29",
+              "book": "1 Kings",
+              "bookId": 11,
+              "chapter": 10,
+              "verseStart": 14,
+              "verseEnd": 29
+            },
+            {
+              "reference": "1 Kings 11:1-8",
+              "book": "1 Kings",
+              "bookId": 11,
+              "chapter": 11,
+              "verseStart": 1,
+              "verseEnd": 8
+            },
+            {
+              "reference": "Daniel 4:27-37",
+              "book": "Daniel",
+              "bookId": 27,
+              "chapter": 4,
+              "verseStart": 27,
+              "verseEnd": 37
+            }
+          ],
+          "connection": "Solomon genuinely received wisdom from God, yet came to accumulate the very wealth, horses, and alliances Deuteronomy warned against. Nebuchadnezzar's boast in Daniel 4 shows the same temptation in a Gentile empire — and how God humbles pride to restore true sight.",
+          "questions": [
+            "What is similar in Solomon's story and Nebuchadnezzar's boast, and what is different in how each ends?",
+            "Where do you see the subtle shift from receiving a blessing gratefully to claiming credit for it?"
+          ],
+          "testItHardest": null,
+          "closing": "Lord, keep us from mistaking your gifts for our own greatness. Give us humble hearts that steward what you entrust to us for the good of others. Amen."
+        },
+        {
+          "session": 5,
+          "title": "All things in his hands — and a towel",
+          "focus": "This session places Jesus washing feet, with full knowledge of his authority, at the center of the Bible's test of power.",
+          "passages": [
+            {
+              "reference": "Psalms 72:1-14",
+              "book": "Psalms",
+              "bookId": 19,
+              "chapter": 72,
+              "verseStart": 1,
+              "verseEnd": 14
+            },
+            {
+              "reference": "Isaiah 11:1-9",
+              "book": "Isaiah",
+              "bookId": 23,
+              "chapter": 11,
+              "verseStart": 1,
+              "verseEnd": 9
+            },
+            {
+              "reference": "Mark 10:42-45",
+              "book": "Mark",
+              "bookId": 41,
+              "chapter": 10,
+              "verseStart": 42,
+              "verseEnd": 45
+            },
+            {
+              "reference": "John 13:3-5",
+              "book": "John",
+              "bookId": 43,
+              "chapter": 13,
+              "verseStart": 3,
+              "verseEnd": 5
+            }
+          ],
+          "connection": "this study notes that if he had to choose one scene for the center of this study, it would be John 13:3-5: Jesus knows the Father has given all things into his hands, and the next thing he does is take a towel. The footwashing happens not from lack of authority but in full knowledge of it. Read beside Psalm 72 and Isaiah 11, where the true ruler is measured by rescue of those who cannot rescue themselves, and beside Mark 10, where the Son of Man serves and gives his life as a ransom, Scripture presents one coherent vision of what authority is for.",
+          "questions": [
+            "In Psalm 72 and Isaiah 11, how would you tell whether a ruler is ruling well? Who benefits first?",
+            "What does John tell you Jesus knows in John 13:3 before he picks up the towel — and why might that order matter?",
+            "Where does Mark 10 place ambition: is Jesus abolishing greatness, or redefining it?"
+          ],
+          "testItHardest": {
+            "reference": "Romans 3:21-26",
+            "book": "Romans",
+            "bookId": 45,
+            "chapter": 3,
+            "verseStart": 21,
+            "verseEnd": 26,
+            "note": "Notice this is more than an ethical example: the cross deals with sin and reconciles enemies, and resurrection overcomes death. A reading that kept only the towel and lost the saving death would, in his words, fail to account for the Gospels and Romans."
+          },
+          "closing": "Lord Jesus, you who hold all things, teach my hands the towel as well as the task."
+        },
+        {
+          "session": 6,
+          "title": "Not grasping, and exalted by God",
+          "focus": "Christ does not exploit equality with God, but takes a servant's form — and exaltation, when it comes, is given.",
+          "passages": [
+            {
+              "reference": "John 17:2-3",
+              "book": "John",
+              "bookId": 43,
+              "chapter": 17,
+              "verseStart": 2,
+              "verseEnd": 3
+            },
+            {
+              "reference": "Philippians 2:5-11",
+              "book": "Philippians",
+              "bookId": 50,
+              "chapter": 2,
+              "verseStart": 5,
+              "verseEnd": 11
+            },
+            {
+              "reference": "1 Peter 5:2-4",
+              "book": "1 Peter",
+              "bookId": 60,
+              "chapter": 5,
+              "verseStart": 2,
+              "verseEnd": 4
+            },
+            {
+              "reference": "Revelation 5:5-10",
+              "book": "Revelation",
+              "bookId": 66,
+              "chapter": 5,
+              "verseStart": 5,
+              "verseEnd": 10
+            }
+          ],
+          "connection": "This session reads Philippians 2 as the reverse of grasping: Christ does not treat equality with God as something to seize or exploit, takes a servant's form, obeys to death, and receives exaltation from God. He is candid that the Adam/Christ link here is a plausible thematic reading rather than an explicit quotation, and that the key Greek word is disputed — the larger movement, he says, is clear. The same shape appears in John 17, where authority over all flesh is given so that Jesus may give eternal life, in 1 Peter's non-domineering shepherds, and in Revelation, where the announced Lion is seen as a Lamb standing as slain.",
+          "questions": [
+            "Trace the verbs in Philippians 2: what does Christ refuse, what does he take, and what does God then do?",
+            "In John 17:2-3, what is authority for, and how is eternal life defined?",
+            "What do you actually see in Revelation 5 when you expect a Lion — and what does the Lamb then receive?"
+          ],
+          "testItHardest": {
+            "reference": "Ephesians 2:8-10",
+            "book": "Ephesians",
+            "bookId": 49,
+            "chapter": 2,
+            "verseStart": 8,
+            "verseEnd": 10,
+            "note": "The test here is grace: good deeds do not purchase salvation. They are, he says, the fruit of a gift — service follows receiving, it does not buy it."
+          },
+          "closing": "Father, let me hold whatever I have been given the way your Son held his: open-handed, for others."
+        },
+        {
+          "session": 7,
+          "title": "Remember you were slaves",
+          "focus": "In the Torah, remembering deliverance becomes rest, open hands, and harvest left for the vulnerable.",
+          "passages": [
+            {
+              "reference": "Exodus 20:8-11",
+              "book": "Exodus",
+              "bookId": 2,
+              "chapter": 20,
+              "verseStart": 8,
+              "verseEnd": 11
+            },
+            {
+              "reference": "Exodus 22:21-27",
+              "book": "Exodus",
+              "bookId": 2,
+              "chapter": 22,
+              "verseStart": 21,
+              "verseEnd": 27
+            },
+            {
+              "reference": "Leviticus 25:23",
+              "book": "Leviticus",
+              "bookId": 3,
+              "chapter": 25,
+              "verseStart": 23,
+              "verseEnd": 23
+            },
+            {
+              "reference": "Deuteronomy 5:12-15",
+              "book": "Deuteronomy",
+              "bookId": 5,
+              "chapter": 5,
+              "verseStart": 12,
+              "verseEnd": 15
+            },
+            {
+              "reference": "Deuteronomy 15:7-15",
+              "book": "Deuteronomy",
+              "bookId": 5,
+              "chapter": 15,
+              "verseStart": 7,
+              "verseEnd": 15
+            },
+            {
+              "reference": "Deuteronomy 24:17-22",
+              "book": "Deuteronomy",
+              "bookId": 5,
+              "chapter": 24,
+              "verseStart": 17,
+              "verseEnd": 22
+            }
+          ],
+          "connection": "This study suggests that the exodus is not complete if the rescued become Pharaoh: the Torah spends enormous effort teaching freed people how not to reproduce Egypt. Sabbath is grounded both in creation and in the memory of slavery, so servants rest too; treatment of foreigners, release of servants, and gleanings left in the field are all tied to remembering. Even landowners are sojourners with God, since the land is his. Memory, is not mere recall — it becomes calendars, wages, rest, harvests, debt, and hospitality.",
+          "questions": [
+            "Compare the two reasons given for Sabbath in Exodus 20 and Deuteronomy 5. Who is protected by each?",
+            "How often do these laws say 'remember' — and what concrete action does remembering produce each time?",
+            "What changes if the land, and everything on it, ultimately belongs to God rather than to its current holder?"
+          ],
+          "testItHardest": {
+            "reference": "Leviticus 25:44-46",
+            "book": "Leviticus",
+            "bookId": 3,
+            "chapter": 25,
+            "verseStart": 44,
+            "verseEnd": 46,
+            "note": "Scripture does not hide this: the same chapter that calls Israel sojourners with God permits perpetual possession of foreign slaves, and Deuteronomy's liberation provisions are not identical in reach. He calls this a genuine moral and historical tension that cannot be resolved by calling the ancient legal Scripture abolitionist."
+          },
+          "closing": "God who brought your people out, keep my memory of mercy stronger than my comfort."
+        },
+        {
+          "session": 8,
+          "title": "When the rescued rebuild Egypt: Debt and mercy",
+          "focus": "Communities that have received mercy can still re-enslave and refuse to forgive — and Scripture names that failure plainly.",
+          "passages": [
+            {
+              "reference": "Nehemiah 5:1-13",
+              "book": "Nehemiah",
+              "bookId": 16,
+              "chapter": 5,
+              "verseStart": 1,
+              "verseEnd": 13
+            },
+            {
+              "reference": "Matthew 18:23-35",
+              "book": "Matthew",
+              "bookId": 40,
+              "chapter": 18,
+              "verseStart": 23,
+              "verseEnd": 35
+            }
+          ],
+          "connection": "Nehemiah 5 records a striking act of self-criticism: a people released from exile is enslaving its own brothers through debt, and Nehemiah demands restoration. Set beside it Jesus' parable of the servant whose huge debt is canceled and who then chokes a fellow servant over a small sum.",
+          "questions": [
+            "In Nehemiah 5, what exactly has the community done, and what does Nehemiah make them give back?",
+            "In Matthew 18, is the servant's failure that he misunderstood the size of his debt, or something else?"
+          ],
+          "testItHardest": null,
+          "closing": "Lord, when we have been forgiven much, keep us from demanding harshly from others. Teach us to pass on the mercy we have received. Amen."
+        },
+        {
+          "session": 9,
+          "title": "When the rescued rebuild Egypt: Freedom to serve",
+          "focus": "Remembering the grace that rescued us turns freedom from a tool of domination into loving service.",
+          "passages": [
+            {
+              "reference": "Galatians 5:13",
+              "book": "Galatians",
+              "bookId": 48,
+              "chapter": 5,
+              "verseStart": 13,
+              "verseEnd": 13
+            },
+            {
+              "reference": "Ephesians 2:11-22",
+              "book": "Ephesians",
+              "bookId": 49,
+              "chapter": 2,
+              "verseStart": 11,
+              "verseEnd": 22
+            },
+            {
+              "reference": "Titus 3:3-8",
+              "book": "Titus",
+              "bookId": 56,
+              "chapter": 3,
+              "verseStart": 3,
+              "verseEnd": 8
+            }
+          ],
+          "connection": "Paul calls believers to remember who they were before grace — alienated, powerless, rescued solely by God's mercy — so that freedom in Christ becomes mutual service rather than a new hierarchy.",
+          "questions": [
+            "What do Ephesians 2 and Titus 3 ask believers to remember before they talk about good works?",
+            "How does Philemon 1:8-17 challenge believers to treat every brother and sister in Christ?"
+          ],
+          "testItHardest": {
+            "reference": "Philemon 1:8-17",
+            "book": "Philemon",
+            "bookId": 57,
+            "chapter": 1,
+            "verseStart": 8,
+            "verseEnd": 17,
+            "note": "Notice that Philemon reimagines an enslaved person as a beloved brother, yet does not explicitly abolish slavery. Readers are invited not to ignore that continuing context, even while hearing the appeal grounded in love rather than compulsion."
+          },
+          "closing": "Merciful God, let the mercy I have received decide how I treat the next person who owes me anything."
+        },
+        {
+          "session": 10,
+          "title": "Is not this to know me?",
+          "focus": "Jeremiah ties knowing God to defending the poor; John ties eternal life to knowing the Father and the Son.",
+          "passages": [
+            {
+              "reference": "Isaiah 58:6-10",
+              "book": "Isaiah",
+              "bookId": 23,
+              "chapter": 58,
+              "verseStart": 6,
+              "verseEnd": 10
+            },
+            {
+              "reference": "Jeremiah 22:13-17",
+              "book": "Jeremiah",
+              "bookId": 24,
+              "chapter": 22,
+              "verseStart": 13,
+              "verseEnd": 17
+            },
+            {
+              "reference": "Hosea 6:6",
+              "book": "Hosea",
+              "bookId": 28,
+              "chapter": 6,
+              "verseStart": 6,
+              "verseEnd": 6
+            },
+            {
+              "reference": "John 17:3",
+              "book": "John",
+              "bookId": 43,
+              "chapter": 17,
+              "verseStart": 3,
+              "verseEnd": 3
+            },
+            {
+              "reference": "1 John 4:7-21",
+              "book": "1 John",
+              "bookId": 62,
+              "chapter": 4,
+              "verseStart": 7,
+              "verseEnd": 21
+            }
+          ],
+          "connection": "this session lingers over Jeremiah 22, where a ruler building with unpaid labor is contrasted with a father who defended the poor and needy, and God asks, 'Is not this to know me?' Set beside John 17:3, where eternal life is knowing the Father and the Son, and beside Hosea, Isaiah 58, and 1 this session, a pattern forms: knowing God is not mere information, nor is it reduced to charity, but a gap keeps appearing between accurate religious speech and actual acquaintance with the God described. In 1 this session, Notice, loving the visible brother and receiving God's prior love cannot be separated — and God sending the Son as atoning sacrifice stands behind both.",
+          "questions": [
+            "What does the father in Jeremiah 22 actually do, and what does God call it?",
+            "How does Isaiah 58 describe the fast God chooses? Who eats, who is housed, who is freed?",
+            "In 1 John 4, what test does the writer give for a claim to love God — and what came first, our love or God's?"
+          ],
+          "testItHardest": null,
+          "closing": "God, let knowing you make me the kind of person who notices who is being left unpaid and unseen."
+        },
+        {
+          "session": 11,
+          "title": "The mercy we would rather ration",
+          "focus": "Jonah's theology is accurate — and that is exactly why he ran.",
+          "passages": [
+            {
+              "reference": "Exodus 34:6-7",
+              "book": "Exodus",
+              "bookId": 2,
+              "chapter": 34,
+              "verseStart": 6,
+              "verseEnd": 7
+            },
+            {
+              "reference": "Joel 2:12-13",
+              "book": "Joel",
+              "bookId": 29,
+              "chapter": 2,
+              "verseStart": 12,
+              "verseEnd": 13
+            },
+            {
+              "reference": "Jonah 4:1-11",
+              "book": "Jonah",
+              "bookId": 32,
+              "chapter": 4,
+              "verseStart": 1,
+              "verseEnd": 11
+            },
+            {
+              "reference": "Nahum 1:3",
+              "book": "Nahum",
+              "bookId": 34,
+              "chapter": 1,
+              "verseStart": 3,
+              "verseEnd": 3
+            },
+            {
+              "reference": "James 1:22-27",
+              "book": "James",
+              "bookId": 59,
+              "chapter": 1,
+              "verseStart": 22,
+              "verseEnd": 27
+            },
+            {
+              "reference": "James 3:13-18",
+              "book": "James",
+              "bookId": 59,
+              "chapter": 3,
+              "verseStart": 13,
+              "verseEnd": 18
+            },
+            {
+              "reference": "Ruth 1:16",
+              "book": "Ruth",
+              "bookId": 8,
+              "chapter": 1,
+              "verseStart": 16,
+              "verseEnd": 16
+            },
+            {
+              "reference": "Isaiah 56:6-7",
+              "book": "Isaiah",
+              "bookId": 23,
+              "chapter": 56,
+              "verseStart": 6,
+              "verseEnd": 7
+            }
+          ],
+          "connection": "Jonah is both beautiful and uncomfortable: Jonah knows God is gracious, compassionate, and slow to anger, and flees precisely because that mercy might reach Nineveh. The same divine self-description from Exodus 34 becomes, in Joel, a reason to return; in Jonah, a stumbling block; in Nahum, assurance that a violent oppressor will face judgment. Mercy is not indifference to evil, and justice is not permission to enjoy another's destruction. James adds the companion warning: hearing without doing, and wisdom driven by envy, turn knowledge into a possession for ranking oneself.",
+          "questions": [
+            "Compare how Exodus 34, Joel 2, Jonah 4, and Nahum 1 each use God's slowness to anger. What is each writer hoping for?",
+            "What reason does Jonah himself give for fleeing — and what does God's final question include that Jonah had not considered?",
+            "In James 3, how can you tell the two kinds of wisdom apart by their fruit?"
+          ],
+          "testItHardest": {
+            "reference": "Ezra 10:10-12",
+            "book": "Ezra",
+            "bookId": 15,
+            "chapter": 10,
+            "verseStart": 10,
+            "verseEnd": 12,
+            "note": "This session sets Ruth's incorporation and Isaiah 56's invitation in genuine tension with the separations of Ezra 10, whose context centers on covenant identity. He says such texts demand separate treatment, not selective quotation."
+          },
+          "closing": "Slow-to-anger God, widen my heart where I would rather keep your mercy rationed."
+        },
+        {
+          "session": 12,
+          "title": "A cry that travels",
+          "focus": "Blood, groaning, stones, and withheld wages all find a voice — and God hears.",
+          "passages": [
+            {
+              "reference": "Genesis 4:10",
+              "book": "Genesis",
+              "bookId": 1,
+              "chapter": 4,
+              "verseStart": 10,
+              "verseEnd": 10
+            },
+            {
+              "reference": "Exodus 2:23-25",
+              "book": "Exodus",
+              "bookId": 2,
+              "chapter": 2,
+              "verseStart": 23,
+              "verseEnd": 25
+            },
+            {
+              "reference": "Exodus 3:7-12",
+              "book": "Exodus",
+              "bookId": 2,
+              "chapter": 3,
+              "verseStart": 7,
+              "verseEnd": 12
+            },
+            {
+              "reference": "Habakkuk 2:6-12",
+              "book": "Habakkuk",
+              "bookId": 35,
+              "chapter": 2,
+              "verseStart": 6,
+              "verseEnd": 12
+            },
+            {
+              "reference": "James 5:1-6",
+              "book": "James",
+              "bookId": 59,
+              "chapter": 5,
+              "verseStart": 1,
+              "verseEnd": 6
+            }
+          ],
+          "connection": "This session traces a voice that the powerful can otherwise ignore: Abel's blood crying from the ground, Israel groaning in Egypt while God hears, remembers, sees, and knows, the stone crying from the wall of a city built by injustice, and withheld wages crying out in James. He is careful to say these are not all quotations of one earlier verse, but variations on a recurring image — injustice leaves testimony even when the victim is silenced or absent. And in Exodus, hearing leads to God coming down to deliver and promising his presence.",
+          "questions": [
+            "List what God does in Exodus 2:23-25 before he speaks to Moses. Which verb surprises you most?",
+            "In Habakkuk 2 and James 5, what inanimate things are given a voice, and what have they witnessed?",
+            "Who in these passages cannot make themselves heard by human courts — and who hears them anyway?"
+          ],
+          "testItHardest": {
+            "reference": "Habakkuk 1:2-4",
+            "book": "Habakkuk",
+            "bookId": 35,
+            "chapter": 1,
+            "verseStart": 2,
+            "verseEnd": 4,
+            "note": "Notice the Bible refuses to pretend every cry gets a visible answer at once: Habakkuk asks how long he will cry without apparent intervention. The pattern must make room for that question, not silence it."
+          },
+          "closing": "God who hears, give me ears for the cries I could most easily walk past."
+        },
+        {
+          "session": 13,
+          "title": "How long — and tears wiped away",
+          "focus": "Lament is allowed to be lament, even inside a story that ends with crying abolished.",
+          "passages": [
+            {
+              "reference": "Psalms 22:1",
+              "book": "Psalms",
+              "bookId": 19,
+              "chapter": 22,
+              "verseStart": 1,
+              "verseEnd": 1
+            },
+            {
+              "reference": "Lamentations 2:18-19",
+              "book": "Lamentations",
+              "bookId": 25,
+              "chapter": 2,
+              "verseStart": 18,
+              "verseEnd": 19
+            },
+            {
+              "reference": "Mark 15:34",
+              "book": "Mark",
+              "bookId": 41,
+              "chapter": 15,
+              "verseStart": 34,
+              "verseEnd": 34
+            },
+            {
+              "reference": "Hebrews 2:14-18",
+              "book": "Hebrews",
+              "bookId": 58,
+              "chapter": 2,
+              "verseStart": 14,
+              "verseEnd": 18
+            },
+            {
+              "reference": "Revelation 6:9-11",
+              "book": "Revelation",
+              "bookId": 66,
+              "chapter": 6,
+              "verseStart": 9,
+              "verseEnd": 11
+            },
+            {
+              "reference": "Revelation 21:4",
+              "book": "Revelation",
+              "bookId": 66,
+              "chapter": 21,
+              "verseStart": 4,
+              "verseEnd": 4
+            }
+          ],
+          "connection": "Scripture will not let the cry be tidied up: Psalm 22 begins in abandonment, Habakkuk asks how long, Lamentations weeps over starving children, and Revelation's slain witnesses must wait. In the Christian narrative, he says, God does not remain a distant auditor — Jesus cries the opening of Psalm 22 on the cross, and Hebrews ties his shared flesh, death, and suffering to liberation and merciful priesthood. Revelation 21:4 then presents death, mourning, crying, and pain abolished: the cry is finally answered, because sufferers mattered to God even when the world denied them a voice.",
+          "questions": [
+            "What is actually being asked for in Lamentations 2 and Revelation 6 — and what answer is given, or delayed?",
+            "What does it mean that Jesus' cry in Mark 15:34 is a quotation of Psalm 22's opening line?",
+            "In Hebrews 2, what does Jesus share with those he helps, and what does that sharing accomplish?"
+          ],
+          "testItHardest": {
+            "reference": "Job 21:7-13",
+            "book": "Job",
+            "bookId": 18,
+            "chapter": 21,
+            "verseStart": 7,
+            "verseEnd": 13,
+            "note": "Job resists neat explanations: the wicked can prosper, and the speeches of Job's friends do not settle suffering. He warns against telling the bereaved their pain is necessary for a grand narrative, or that faith guarantees immediate deliverance."
+          },
+          "closing": "God of the psalmist's cry, hold my unanswered questions and my hope in the same hands.",
+          "interpretationNote": ", held with lament"
+        },
+        {
+          "session": 14,
+          "title": "Gifts are not private monopolies",
+          "focus": "Moses, Jesus, and Peter each refuse to treat God's gift as their group's exclusive property.",
+          "passages": [
+            {
+              "reference": "Numbers 11:24-29",
+              "book": "Numbers",
+              "bookId": 4,
+              "chapter": 11,
+              "verseStart": 24,
+              "verseEnd": 29
+            },
+            {
+              "reference": "Joel 2:28-29",
+              "book": "Joel",
+              "bookId": 29,
+              "chapter": 2,
+              "verseStart": 28,
+              "verseEnd": 29
+            },
+            {
+              "reference": "Mark 9:38-41",
+              "book": "Mark",
+              "bookId": 41,
+              "chapter": 9,
+              "verseStart": 38,
+              "verseEnd": 41
+            },
+            {
+              "reference": "Acts 2:16-21",
+              "book": "Acts",
+              "bookId": 44,
+              "chapter": 2,
+              "verseStart": 16,
+              "verseEnd": 21
+            },
+            {
+              "reference": "Acts 8:18-23",
+              "book": "Acts",
+              "bookId": 44,
+              "chapter": 8,
+              "verseStart": 18,
+              "verseEnd": 23
+            },
+            {
+              "reference": "Acts 10:44-48",
+              "book": "Acts",
+              "bookId": 44,
+              "chapter": 10,
+              "verseStart": 44,
+              "verseEnd": 48
+            },
+            {
+              "reference": "1 Corinthians 12:12-27",
+              "book": "1 Corinthians",
+              "bookId": 46,
+              "chapter": 12,
+              "verseStart": 12,
+              "verseEnd": 27
+            }
+          ],
+          "connection": "Notice Numbers 11, where Joshua wants Moses to stop two men prophesying outside the expected gathering and Moses wishes all God's people were prophets. Joel imagines the Spirit poured out across age, sex, and standing, and Acts 2 keeps human languages rather than erasing them. The disciples try to stop an outsider acting in Jesus' name and are told not to; Peter must reckon with God giving the Spirit to Gentiles before Peter has approved it. In 1 Corinthians 12, Notice, Paul does not solve rivalry by making everyone the same — the apparently weaker members prove necessary. Simon's attempt to buy the Spirit shows the opposite error: treating gift as commercial privilege.",
+          "questions": [
+            "What is Joshua, and later the disciples, actually worried about — and how do Moses and Jesus answer?",
+            "In Acts 10, what has God already done before Peter finishes speaking, and what question does Peter ask himself?",
+            "In 1 Corinthians 12, which members are called necessary, and what does that do to ranking gifts?"
+          ],
+          "testItHardest": {
+            "reference": "2 John 1:7-11",
+            "book": "2 John",
+            "bookId": 63,
+            "chapter": 1,
+            "verseStart": 7,
+            "verseEnd": 11,
+            "note": "Keep this qualification in mind: Acts and the letters insist on discernment, and 2 This study refuses hospitality that would endorse false teaching. The principle is not that every voice is God's voice, but that being entrusted with a gift is not owning the giver."
+          },
+          "closing": "Spirit of God, keep me from confusing being entrusted with your gift with owning you."
+        },
+        {
+          "session": 15,
+          "title": "The world is not disposable scenery",
+          "focus": "Creation has a relation to God that is not exhausted by its usefulness to us.",
+          "passages": [
+            {
+              "reference": "Genesis 9:8-17",
+              "book": "Genesis",
+              "bookId": 1,
+              "chapter": 9,
+              "verseStart": 8,
+              "verseEnd": 17
+            },
+            {
+              "reference": "Exodus 23:10-12",
+              "book": "Exodus",
+              "bookId": 2,
+              "chapter": 23,
+              "verseStart": 10,
+              "verseEnd": 12
+            },
+            {
+              "reference": "Job 38:25-27",
+              "book": "Job",
+              "bookId": 18,
+              "chapter": 38,
+              "verseStart": 25,
+              "verseEnd": 27
+            },
+            {
+              "reference": "Job 39:5-8",
+              "book": "Job",
+              "bookId": 18,
+              "chapter": 39,
+              "verseStart": 5,
+              "verseEnd": 8
+            },
+            {
+              "reference": "Psalms 104:24-30",
+              "book": "Psalms",
+              "bookId": 19,
+              "chapter": 104,
+              "verseStart": 24,
+              "verseEnd": 30
+            },
+            {
+              "reference": "Hosea 4:1-3",
+              "book": "Hosea",
+              "bookId": 28,
+              "chapter": 4,
+              "verseStart": 1,
+              "verseEnd": 3
+            },
+            {
+              "reference": "Jonah 4:11",
+              "book": "Jonah",
+              "bookId": 32,
+              "chapter": 4,
+              "verseStart": 11,
+              "verseEnd": 11
+            },
+            {
+              "reference": "Romans 8:18-25",
+              "book": "Romans",
+              "bookId": 45,
+              "chapter": 8,
+              "verseStart": 18,
+              "verseEnd": 25
+            }
+          ],
+          "connection": "Keep in mind that a human-centered reading can turn creation into a stage for our story. Against that he sets the post-flood covenant made with living creatures, fallow land that feeds the poor and wildlife, rain sent on wilderness with no human inhabitant, the wild donkey beyond human labor, creatures depending on God's life-giving spirit, land mourning under human violence, and God's final question to Jonah, which includes Nineveh's animals. Romans 8, he notes, has creation itself groaning in hope of liberation alongside the redemption of human bodies. Salvation, in this reading, is not escape from materiality.",
+          "questions": [
+            "Who is included in the covenant in Genesis 9, and who is rested in Exodus 23?",
+            "In Job 38-39, what does God provide for places and creatures no human uses?",
+            "In Romans 8, what is creation waiting for — and how does that sit beside human hope rather than beneath it?"
+          ],
+          "testItHardest": {
+            "reference": "Isaiah 65:17-25",
+            "book": "Isaiah",
+            "bookId": 23,
+            "chapter": 65,
+            "verseStart": 17,
+            "verseEnd": 25,
+            "note": "Be careful not to flattening the visions: Isaiah's new heavens and earth still depict long mortal life, homes, gardens, and the fruit of labor, while Revelation 21-22 has death itself gone. They should not be treated as identical descriptions."
+          },
+          "closing": "Creator God, teach me to keep your world as something you love, not scenery I use up.",
+          "interpretationNote": "strong textual pattern; stewardship implication interpretive"
+        },
+        {
+          "session": 16,
+          "title": "Love cannot be bought",
+          "focus": "From Job's question to Babylon's cargo list, Scripture refuses to put God — or people — up for sale.",
+          "passages": [
+            {
+              "reference": "Job 1:9",
+              "book": "Job",
+              "bookId": 18,
+              "chapter": 1,
+              "verseStart": 9,
+              "verseEnd": 9
+            },
+            {
+              "reference": "Psalms 50:9-15",
+              "book": "Psalms",
+              "bookId": 19,
+              "chapter": 50,
+              "verseStart": 9,
+              "verseEnd": 15
+            },
+            {
+              "reference": "Song of Solomon 8:6-7",
+              "book": "Song of Solomon",
+              "bookId": 22,
+              "chapter": 8,
+              "verseStart": 6,
+              "verseEnd": 7
+            },
+            {
+              "reference": "Isaiah 55:1-3",
+              "book": "Isaiah",
+              "bookId": 23,
+              "chapter": 55,
+              "verseStart": 1,
+              "verseEnd": 3
+            },
+            {
+              "reference": "Matthew 10:8",
+              "book": "Matthew",
+              "bookId": 40,
+              "chapter": 10,
+              "verseStart": 8,
+              "verseEnd": 8
+            },
+            {
+              "reference": "Acts 17:24-28",
+              "book": "Acts",
+              "bookId": 44,
+              "chapter": 17,
+              "verseStart": 24,
+              "verseEnd": 28
+            },
+            {
+              "reference": "Revelation 18:9-13",
+              "book": "Revelation",
+              "bookId": 66,
+              "chapter": 18,
+              "verseStart": 9,
+              "verseEnd": 13
+            },
+            {
+              "reference": "Revelation 22:17",
+              "book": "Revelation",
+              "bookId": 66,
+              "chapter": 22,
+              "verseStart": 17,
+              "verseEnd": 17
+            }
+          ],
+          "connection": "This session begins with the accuser's question in Job: is devotion just a transaction for protection? Psalm 50 and Acts 17 answer that God needs nothing from us — he is the giver of life and breath, not a debtor to be fed. Song of Songs, heard first as human love poetry and not dissolved into allegory, says love cannot be bought; Isaiah invites the thirsty without payment; Jesus says give freely; Revelation ends with water of life given freely. Against all that stands Babylon in Revelation 18, whose long commercial inventory ends, with human bodies and lives — people themselves become purchasable.",
+          "questions": [
+            "What exactly is the accuser claiming about Job in Job 1:9, and what would prove or disprove it?",
+            "In Psalm 50 and Acts 17, what does God say he does not need — and what does he ask for instead?",
+            "Read the cargo list in Revelation 18 slowly. What is listed last, and why might its position matter?"
+          ],
+          "testItHardest": {
+            "reference": "Malachi 3:5-10",
+            "book": "Malachi",
+            "bookId": 39,
+            "chapter": 3,
+            "verseStart": 5,
+            "verseEnd": 10,
+            "note": "Notice that Malachi and other covenant texts do speak of blessing connected with faithfulness; Scripture is not hostile to hope of reward. The target is reducing the relationship to a bargain, not gratitude or expectation."
+          },
+          "closing": "God who cannot be bought, free me from treating you — or anyone — as a transaction."
+        },
+        {
+          "session": 17,
+          "title": "Enough, shared at the table",
+          "focus": "Manna in the wilderness and grace in Christ both ask whether others have enough.",
+          "passages": [
+            {
+              "reference": "Exodus 16:14-30",
+              "book": "Exodus",
+              "bookId": 2,
+              "chapter": 16,
+              "verseStart": 14,
+              "verseEnd": 30
+            },
+            {
+              "reference": "1 Corinthians 11:20-29",
+              "book": "1 Corinthians",
+              "bookId": 46,
+              "chapter": 11,
+              "verseStart": 20,
+              "verseEnd": 29
+            },
+            {
+              "reference": "2 Corinthians 8:9-15",
+              "book": "2 Corinthians",
+              "bookId": 47,
+              "chapter": 8,
+              "verseStart": 9,
+              "verseEnd": 15
+            },
+            {
+              "reference": "2 Corinthians 9:6-8",
+              "book": "2 Corinthians",
+              "bookId": 47,
+              "chapter": 9,
+              "verseStart": 6,
+              "verseEnd": 8
+            }
+          ],
+          "connection": "This study highlights this one of the clearest bridges between Torah and New Testament life. In 1 Corinthians 11, a meal remembering Christ's gift contradicts itself when one person goes hungry while another has plenty and the needy are shamed. In 2 Corinthians 8, Paul speaks of Christ's grace and the churches' generosity aiming at equality, and explicitly recalls the manna distribution of Exodus 16:18; in chapter 9 he rejects compulsion. The gift of bread and the grace of Christ, are not only topics for contemplation — they give reasons to care whether others have enough.",
+          "questions": [
+            "In Exodus 16, what happens to manna that is hoarded, and what rule governs how much each household gathers?",
+            "What precisely goes wrong at the table in 1 Corinthians 11 — who is shamed, and how?",
+            "How does Paul use the manna story in 2 Corinthians 8, and what does he say giving must not be in chapter 9?"
+          ],
+          "testItHardest": {
+            "reference": "Acts 5:4",
+            "book": "Acts",
+            "bookId": 44,
+            "chapter": 5,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "note": "Notice that Acts 5:4 retains the voluntary character of property decisions. Sharing, in this reading, is the free fruit of grace — not compulsion dressed as generosity."
+          },
+          "closing": "Lord of the table, show me who is going hungry within reach of what I have been given."
+        },
+        {
+          "session": 18,
+          "title": "Dwelling, not merely escape",
+          "focus": "The story that began with a home in God's creation ends with God dwelling with his peoples.",
+          "passages": [
+            {
+              "reference": "Exodus 19:4",
+              "book": "Exodus",
+              "bookId": 2,
+              "chapter": 19,
+              "verseStart": 4,
+              "verseEnd": 4
+            },
+            {
+              "reference": "Exodus 25:8",
+              "book": "Exodus",
+              "bookId": 2,
+              "chapter": 25,
+              "verseStart": 8,
+              "verseEnd": 8
+            },
+            {
+              "reference": "Leviticus 26:11-13",
+              "book": "Leviticus",
+              "bookId": 3,
+              "chapter": 26,
+              "verseStart": 11,
+              "verseEnd": 13
+            },
+            {
+              "reference": "Ezekiel 37:26-28",
+              "book": "Ezekiel",
+              "bookId": 26,
+              "chapter": 37,
+              "verseStart": 26,
+              "verseEnd": 28
+            },
+            {
+              "reference": "Ezekiel 47:7-12",
+              "book": "Ezekiel",
+              "bookId": 26,
+              "chapter": 47,
+              "verseStart": 7,
+              "verseEnd": 12
+            },
+            {
+              "reference": "John 1:14",
+              "book": "John",
+              "bookId": 43,
+              "chapter": 1,
+              "verseStart": 14,
+              "verseEnd": 14
+            },
+            {
+              "reference": "John 14:23",
+              "book": "John",
+              "bookId": 43,
+              "chapter": 14,
+              "verseStart": 23,
+              "verseEnd": 23
+            },
+            {
+              "reference": "Ephesians 2:19-22",
+              "book": "Ephesians",
+              "bookId": 49,
+              "chapter": 2,
+              "verseStart": 19,
+              "verseEnd": 22
+            },
+            {
+              "reference": "Revelation 21:3",
+              "book": "Revelation",
+              "bookId": 66,
+              "chapter": 21,
+              "verseStart": 3,
+              "verseEnd": 3
+            },
+            {
+              "reference": "Revelation 21:22",
+              "book": "Revelation",
+              "bookId": 66,
+              "chapter": 21,
+              "verseStart": 22,
+              "verseEnd": 22
+            },
+            {
+              "reference": "Revelation 22:1-5",
+              "book": "Revelation",
+              "bookId": 66,
+              "chapter": 22,
+              "verseStart": 1,
+              "verseEnd": 5
+            },
+            {
+              "reference": "Ezekiel 36:26",
+              "book": "Ezekiel",
+              "bookId": 26,
+              "chapter": 36,
+              "verseStart": 26,
+              "verseEnd": 26
+            }
+          ],
+          "connection": "This study highlights presence the strongest literary thread uniting beginning, middle, and end. God carries Israel out of Egypt and brings them to himself, directs a sanctuary so he may dwell among them, and in Leviticus ties that dwelling to the God who broke their yoke. Ezekiel envisions a new heart, God's dwelling, and a river from the sanctuary bringing healing; John 1:14 uses a word suggesting pitching a tent for the Word's dwelling among humans; Ephesians presents reconciled people as God's dwelling in the Spirit. In Revelation 21-22 there is no temple, because God and the Lamb are its temple, the river and tree return, and God's servants see his face, bear his name, and reign — likeness received, not grasped.",
+          "questions": [
+            "Trace the word 'dwell' through these passages: who moves toward whom, each time?",
+            "What flows from the sanctuary in Ezekiel 47, and where does that river reappear in Revelation 22?",
+            "Compare Genesis 3 with Revelation 22: what was grasped at in the garden, and what is given in the city?"
+          ],
+          "testItHardest": {
+            "reference": "Deuteronomy 7:1-6",
+            "book": "Deuteronomy",
+            "bookId": 5,
+            "chapter": 7,
+            "verseStart": 1,
+            "verseEnd": 6,
+            "note": "This study faces hard texts honestly: commands of destruction in Deuteronomy, Joshua, and 1 Samuel, and judgment in Revelation, remain difficult, and distinguishing divine justice from human grasping does not by itself resolve every ethical problem. He claims no single formula settles them, and the restored city still excludes evil."
+          },
+          "closing": "God who comes to dwell with us, make my life a place where your presence is welcome and your gift is shared."
+        }
+      ]
+    },
+    {
+      "planId": "guided-nations",
+      "title": "God and the Nations",
+      "subtitle": "A 10-session advanced optional study",
+      "category": "guided-studies",
+      "order": 3,
+      "advanced": true,
+      "optional": true,
+      "description": "An optional advanced study tracing how Scripture moves from nations apportioned under God's sovereignty to all nations gathered and healed under the reign of Christ. Note on interpretation: Christians hold different views on passages like Deuteronomy 32:8, Psalm 82, and Daniel 10 (whether they describe a heavenly assembly of spiritual powers or human rulers and judges). This study explores the spiritual-powers reading while keeping alternative views visible and avoiding speculative territory-by-territory claims or treating any human people group as demonic.",
+      "howToUse": "Recommended after completing one of the core guided studies. Read the passages directly in the Miller Family Bible, weigh the connections carefully against the text itself, and note where Christians legitimately interpret unseen-realm passages differently. Expect about 15–25 minutes per session.",
+      "scriptureMode": "dynamic-reference",
+      "sessions": [
+        {
+          "session": 1,
+          "title": "A Heavenly Assembly, and Nations Apportioned",
+          "focus": "Scripture pictures a heavenly assembly under the Most High, and nations whose borders and inheritance are in God's hands.",
+          "passages": [
+            {
+              "reference": "1 Kings 22:19-23",
+              "book": "1 Kings",
+              "bookId": 11,
+              "chapter": 22,
+              "verseStart": 19,
+              "verseEnd": 23
+            },
+            {
+              "reference": "Job 1:6-12",
+              "book": "Job",
+              "bookId": 18,
+              "chapter": 1,
+              "verseStart": 6,
+              "verseEnd": 12
+            },
+            {
+              "reference": "Psalms 89:5-7",
+              "book": "Psalms",
+              "bookId": 19,
+              "chapter": 89,
+              "verseStart": 5,
+              "verseEnd": 7
+            },
+            {
+              "reference": "Genesis 10:5",
+              "book": "Genesis",
+              "bookId": 1,
+              "chapter": 10,
+              "verseStart": 5,
+              "verseEnd": 5
+            },
+            {
+              "reference": "Genesis 10:32",
+              "book": "Genesis",
+              "bookId": 1,
+              "chapter": 10,
+              "verseStart": 32,
+              "verseEnd": 32
+            },
+            {
+              "reference": "Deuteronomy 32:8-9",
+              "book": "Deuteronomy",
+              "bookId": 5,
+              "chapter": 32,
+              "verseStart": 8,
+              "verseEnd": 9
+            },
+            {
+              "reference": "Deuteronomy 4:19-20",
+              "book": "Deuteronomy",
+              "bookId": 5,
+              "chapter": 4,
+              "verseStart": 19,
+              "verseEnd": 20
+            }
+          ],
+          "connection": "This session begins with the assembly itself: in 1 Kings, Job, and Psalms 89 the heavenly beings stand before YHWH, and none of them compares with him. He then sets Deuteronomy 32:8-9 beside Genesis 10, where the nations spread out in their lands and languages, and notes that Deuteronomy speaks of the Most High fixing the peoples' borders while Israel is YHWH's own portion. Be careful about the text of Deuteronomy 32:8: the Miller Family Bible's main text reads \"sons of Israel,\" while its variant note records the earlier manuscript tradition reading \"sons of God,\" which This study highlights a strong textual argument for a heavenly reference. He also stresses that Genesis never narrates a council meeting at Babel or lists heavenly rulers assigned to particular nations, so that link is an inference from reading the passages together, not an explicit story.",
+          "questions": [
+            "What changes in how you picture the nations when you read that their borders and inheritance are spoken of as something God apportioned?",
+            "How does it help, rather than hurt, to know that Deuteronomy 32:8 has a manuscript variant — \"sons of Israel\" in the main text, \"sons of God\" in an earlier tradition?",
+            "Where do you notice the line in these passages between honoring God's sovereignty over the nations and worshipping anything other than God?"
+          ],
+          "testItHardest": {
+            "reference": "Deuteronomy 32:16-17",
+            "book": "Deuteronomy",
+            "bookId": 5,
+            "chapter": 32,
+            "verseStart": 16,
+            "verseEnd": 17,
+            "note": "Whatever the heavenly arrangement means, it is not permission for the nations to worship other gods indefinitely: Israel is condemned here for sacrificing to strange gods and demons, and Deuteronomy 32:12 stresses that YHWH alone led Israel. Notice also the external witnesses Sirach 17:17 and Jubilees 15:31-32 show this reading existed before Christianity, but they are outside the 66-book Scripture of this plan."
+          },
+          "closing": "Lord Most High, teach us to see every nation as held in your hands, and to worship you alone."
+        },
+        {
+          "session": 2,
+          "title": "The Council Put on Trial",
+          "focus": "Psalms 82 puts unjust authorities on trial and ends by asking God to inherit all the nations.",
+          "passages": [
+            {
+              "reference": "Psalms 82:1-4",
+              "book": "Psalms",
+              "bookId": 19,
+              "chapter": 82,
+              "verseStart": 1,
+              "verseEnd": 4
+            },
+            {
+              "reference": "Psalms 82:6-8",
+              "book": "Psalms",
+              "bookId": 19,
+              "chapter": 82,
+              "verseStart": 6,
+              "verseEnd": 8
+            },
+            {
+              "reference": "Psalms 2:7-8",
+              "book": "Psalms",
+              "bookId": 19,
+              "chapter": 2,
+              "verseStart": 7,
+              "verseEnd": 8
+            },
+            {
+              "reference": "Psalms 72:12-14",
+              "book": "Psalms",
+              "bookId": 19,
+              "chapter": 72,
+              "verseStart": 12,
+              "verseEnd": 14
+            },
+            {
+              "reference": "Jeremiah 22:13-17",
+              "book": "Jeremiah",
+              "bookId": 24,
+              "chapter": 22,
+              "verseStart": 13,
+              "verseEnd": 17
+            },
+            {
+              "reference": "John 10:34-36",
+              "book": "John",
+              "bookId": 43,
+              "chapter": 10,
+              "verseStart": 34,
+              "verseEnd": 36
+            }
+          ],
+          "connection": "This study highlights Psalms 82 the heart of the whole pattern: God judges in the divine council, charges the \"gods\" and \"sons of the Most High\" with failing the weak and needy, sentences them to die like human beings, and is asked to rise and inherit all nations. Read beside Deuteronomy 32:8-9 and Psalms 2:7-8, where the nations are promised as an inheritance to God's anointed Son, these passages trace a sequence — nations apportioned, unjust authorities confronted, God inherits the nations, the Son receives them. His most striking point is the charge itself: if these are heavenly administrators, they are judged not only for rebellion but for unjust rule and failure to protect vulnerable people, the same standard Psalms 72 and Jeremiah 22 apply to Israel's human kings. That, is the cosmic counterpart to Jesus using authority to serve rather than exploit.",
+          "questions": [
+            "Why do you think the charge in Psalms 82 centers on the weak, the fatherless, and the needy rather than on power or territory?",
+            "How does Psalms 2:8 — the nations given to the Son as an inheritance — change the way you hear Psalms 82:8?",
+            "What would it mean for people with any kind of authority today, large or small, to be measured by Psalms 82:3-4?"
+          ],
+          "testItHardest": {
+            "reference": "Psalms 82:6-7",
+            "book": "Psalms",
+            "bookId": 19,
+            "chapter": 82,
+            "verseStart": 6,
+            "verseEnd": 7,
+            "note": "Note clearly that interpreters differ here: some read Psalms 82 as addressing human judges, others heavenly beings, and others heavenly governance with earthly implications. He finds the heavenly reading very plausible given the council setting and the sentence of dying like men, but it is not the only interpretation. Jesus quotes Psalms 82:6 in John 10:34-36 to defend his claim to be the Son of God, without spelling out a territorial reclamation programme."
+          },
+          "closing": "Arise, O God, judge the earth with justice, and teach us to defend the weak as you do."
+        },
+        {
+          "session": 3,
+          "title": "Princes Named — Persia, Greece, and Michael",
+          "focus": "Daniel names a prince of Persia, a prince of Greece, and Michael, the prince of Daniel's people — and no one else.",
+          "passages": [
+            {
+              "reference": "Daniel 10:13",
+              "book": "Daniel",
+              "bookId": 27,
+              "chapter": 10,
+              "verseStart": 13,
+              "verseEnd": 13
+            },
+            {
+              "reference": "Daniel 10:20-21",
+              "book": "Daniel",
+              "bookId": 27,
+              "chapter": 10,
+              "verseStart": 20,
+              "verseEnd": 21
+            },
+            {
+              "reference": "Daniel 12:1",
+              "book": "Daniel",
+              "bookId": 27,
+              "chapter": 12,
+              "verseStart": 1,
+              "verseEnd": 1
+            },
+            {
+              "reference": "Daniel 7:13-14",
+              "book": "Daniel",
+              "bookId": 27,
+              "chapter": 7,
+              "verseStart": 13,
+              "verseEnd": 14
+            },
+            {
+              "reference": "Daniel 7:26-27",
+              "book": "Daniel",
+              "bookId": 27,
+              "chapter": 7,
+              "verseStart": 26,
+              "verseEnd": 27
+            }
+          ],
+          "connection": "this study notes Daniel makes the geographic side of the pattern more concrete than anything else in the 66 books, because Daniel 10 explicitly distinguishes the prince of Persia, the prince of Greece, and Michael, called Daniel's people's prince. Daniel 12:1 reinforces Michael's charge over the people, while Daniel 7 looks beyond the conflict to a heavenly judgment and everlasting dominion given to the Son of Man figure and the saints. For many readers, this is real evidence for cosmic governance and conflict associated with earthly peoples. It is also, he insists, where the naming stops.",
+          "questions": [
+            "What does it do to your reading of history to think of earthly empires and heavenly conflict side by side, as Daniel 10 does?",
+            "How does Daniel 7's promise of dominion given, rather than seized, shape the way you think about God's kingdom?",
+            "Why might it matter that Michael is pictured as a defender of God's people rather than as an enemy to be overthrown?"
+          ],
+          "testItHardest": {
+            "reference": "Daniel 10:13",
+            "book": "Daniel",
+            "bookId": 27,
+            "chapter": 10,
+            "verseStart": 13,
+            "verseEnd": 13,
+            "note": "This is a helpful test case: searching all the full text of Scripture for explicit language about spiritual rulers over nations returned only Daniel 10:13, 10:20-21, and 12:1, naming just Persia, Greece, and Michael's people. Notice plainly that we do not have seventy individually named rulers or an authoritative list of their boundaries, and the princes' exact nature is debated."
+          },
+          "closing": "Ancient of Days, we trust that dominion belongs to you and to the one you have given it to, however long the conflict lasts.",
+          "interpretationNote": "Interpreters differ on how literally to read the spiritual 'princes' of nations in Daniel 10."
+        },
+        {
+          "session": 4,
+          "title": "Jesus across the borders: Gerasenes, Tyre, and Caesarea Philippi",
+          "focus": "Jesus exercises authority beyond Israel's borders — freeing a man in the Gerasene region, healing a Syrophoenician woman's daughter, and receiving Peter's confession at Caesarea Philippi.",
+          "passages": [
+            {
+              "reference": "Mark 5:1-20",
+              "book": "Mark",
+              "bookId": 41,
+              "chapter": 5,
+              "verseStart": 1,
+              "verseEnd": 20
+            },
+            {
+              "reference": "Mark 7:24-31",
+              "book": "Mark",
+              "bookId": 41,
+              "chapter": 7,
+              "verseStart": 24,
+              "verseEnd": 31
+            },
+            {
+              "reference": "Matthew 15:21-28",
+              "book": "Matthew",
+              "bookId": 40,
+              "chapter": 15,
+              "verseStart": 21,
+              "verseEnd": 28
+            },
+            {
+              "reference": "Matthew 16:13-19",
+              "book": "Matthew",
+              "bookId": 40,
+              "chapter": 16,
+              "verseStart": 13,
+              "verseEnd": 19
+            }
+          ],
+          "connection": "Examining these named places one by one keeps us grounded in what the text actually says. In the Gerasene region, the unclean spirits beg not to be sent out of the country, and the restored man is sent to tell his own people what the Lord has done. In Tyre and Sidon, Jesus frees the woman's daughter from a distance, showing his authority is never limited by location.",
+          "questions": [
+            "Which of these boundary-crossings stays with you most, and why?",
+            "In Mark 5 the restored man is sent home to tell what Jesus did, while the townspeople ask Jesus to leave — what do those two responses show side by side?",
+            "How does Jesus freeing the woman's daughter from a distance in Mark 7 and Matthew 15 challenge the idea that his authority is tied to being physically present in a place?"
+          ],
+          "testItHardest": {
+            "reference": "Matthew 16:13-19",
+            "book": "Matthew",
+            "bookId": 40,
+            "chapter": 16,
+            "verseStart": 13,
+            "verseEnd": 19,
+            "note": "Caesarea Philippi, ancient Paneas, had a sanctuary of Pan, which makes the setting suggestive — but Keep in mind that the precise setting of Jesus' conversation is not stated. We cannot say he stood at the grotto, identified it as hell's gate, or displaced Pan; claims of a direct Jesus-versus-Pan confrontation go beyond what the text establishes. Likewise, Ezekiel 28's oracle against Tyre's ruler should not be asserted as identifying the daughter's demon or a heavenly prince."
+          },
+          "closing": "Jesus, Savior of the world, thank you that no boundary puts anyone beyond your reach or your mercy.",
+          "interpretationNote": "The Gospel text states the region of Caesarea Philippi without claiming Jesus stood at a specific pagan shrine."
+        },
+        {
+          "session": 5,
+          "title": "Jesus and the apostles in Samaria",
+          "focus": "Jesus meets a Samaritan woman at Jacob's well and is confessed as Savior of the world; later, the apostles see Samaria receive the gospel with joy.",
+          "passages": [
+            {
+              "reference": "John 4:1-42",
+              "book": "John",
+              "bookId": 43,
+              "chapter": 4,
+              "verseStart": 1,
+              "verseEnd": 42
+            },
+            {
+              "reference": "Acts 8:4-8",
+              "book": "Acts",
+              "bookId": 44,
+              "chapter": 8,
+              "verseStart": 4,
+              "verseEnd": 8
+            }
+          ],
+          "connection": "In John 4, Jesus crosses deep ethnic and religious barriers in Samaria, declaring that true worship is no longer tied to a single mountain, and the Samaritans confess him as 'the Savior of the world.' Acts 8 shows the harvest of that seed as Philip proclaims Christ in Samaria and unclean spirits flee.",
+          "questions": [
+            "How does Jesus' conversation at the well reshape the question of where God is worshiped?",
+            "What connects the Samaritans' confession in John 4:42 with the joy in Acts 8:4-8?"
+          ],
+          "testItHardest": null,
+          "closing": "Lord Jesus, Savior of the world, teach us to worship in spirit and truth and to carry your peace across every boundary. Amen."
+        },
+        {
+          "session": 6,
+          "title": "The Strong Man, the Greeks, and All Authority",
+          "focus": "Jesus explains his own ministry as binding a strong man, announces the casting out of this world's ruler at the cross, and sends his followers to all nations.",
+          "passages": [
+            {
+              "reference": "Matthew 10:5-8",
+              "book": "Matthew",
+              "bookId": 40,
+              "chapter": 10,
+              "verseStart": 5,
+              "verseEnd": 8
+            },
+            {
+              "reference": "Matthew 12:25-29",
+              "book": "Matthew",
+              "bookId": 40,
+              "chapter": 12,
+              "verseStart": 25,
+              "verseEnd": 29
+            },
+            {
+              "reference": "Luke 11:18-22",
+              "book": "Luke",
+              "bookId": 42,
+              "chapter": 11,
+              "verseStart": 18,
+              "verseEnd": 22
+            },
+            {
+              "reference": "John 12:20-33",
+              "book": "John",
+              "bookId": 43,
+              "chapter": 12,
+              "verseStart": 20,
+              "verseEnd": 33
+            },
+            {
+              "reference": "Matthew 28:18-20",
+              "book": "Matthew",
+              "bookId": 40,
+              "chapter": 28,
+              "verseStart": 18,
+              "verseEnd": 20
+            }
+          ],
+          "connection": "This study highlights Matthew 12 the strongest single explanation of Jesus' ministry: casting out demons by God's Spirit means God's kingdom has arrived, like a stronger authority binding a strong man and rescuing his captives. In John 12, Greek seekers arrive and the scene turns at once to Jesus' death, the casting out of this world's ruler, and the promise that, lifted up, he will draw all to himself — so the cross is the means of the victory. After the resurrection, Matthew 28 joins all authority in heaven and on earth to the command to disciple all nations. Notice that the widening mission rests on the risen Christ's authority, not on a calculation that particular locations have already been conquered.",
+          "questions": [
+            "How does the strong-man picture in Matthew 12 change the way you think about rescue — who does the rescuing, and who gets rescued?",
+            "In John 12, why do you think the arrival of Greek seekers leads Jesus to speak about his death rather than about a campaign?",
+            "What difference does it make that the mission to all nations in Matthew 28 begins with \"all authority\" already given to Jesus?"
+          ],
+          "testItHardest": {
+            "reference": "Matthew 10:5-8",
+            "book": "Matthew",
+            "bookId": 40,
+            "chapter": 10,
+            "verseStart": 5,
+            "verseEnd": 8,
+            "note": "The widening was not immediate: during his ministry Jesus directs the Twelve to Israel before Gentiles and Samaritans, and he reiterates that priority even while healing the Canaanite woman's daughter. This session treats this order as part of the story, which sits awkwardly with any claim that Jesus was working through a checklist of Gentile territories during his ministry."
+          },
+          "closing": "Lifted-up Lord, draw us and all peoples to yourself, and make us witnesses to your rescue rather than conquerors in our own strength."
+        },
+        {
+          "session": 7,
+          "title": "Seventy(-Two) Sent Out",
+          "focus": "Luke's sending of the seventy(-two) may echo the nations of Genesis 10 — a suggestive symbol that is plausible, though not proven.",
+          "passages": [
+            {
+              "reference": "Genesis 10:32",
+              "book": "Genesis",
+              "bookId": 1,
+              "chapter": 10,
+              "verseStart": 32,
+              "verseEnd": 32
+            },
+            {
+              "reference": "Numbers 11:16-29",
+              "book": "Numbers",
+              "bookId": 4,
+              "chapter": 11,
+              "verseStart": 16,
+              "verseEnd": 29
+            },
+            {
+              "reference": "Luke 10:1-20",
+              "book": "Luke",
+              "bookId": 42,
+              "chapter": 10,
+              "verseStart": 1,
+              "verseEnd": 20
+            }
+          ],
+          "connection": "Notice that the Table of Nations in Genesis 10 has traditionally been counted as seventy in the Hebrew tradition and seventy-two in some Greek traditions, and that Luke 10:1 and 17 carry the same seventy/seventy-two manuscript variant. It is reasonable, he says, to see the seventy(-two) as a symbolic anticipation of the universal mission, in contrast with the Twelve and Israel, especially as the returning disciples report demons submitting and Jesus speaks of Satan falling. But Luke says they went in pairs to places Jesus was about to visit and names no disciple for each nation. Notice where Jesus puts the emphasis: not rejoicing merely in authority over spirits, but in belonging to heaven.",
+          "questions": [
+            "What is the difference between enjoying a suggestive symbol, like seventy(-two) echoing the nations, and treating it as proof?",
+            "Why do you think Jesus redirects the disciples' joy from spirits submitting to their names being written in heaven?",
+            "How does being sent in pairs, to places Jesus himself was about to visit, shape what mission looks like?"
+          ],
+          "testItHardest": {
+            "reference": "Numbers 11:16-29",
+            "book": "Numbers",
+            "bookId": 4,
+            "chapter": 11,
+            "verseStart": 16,
+            "verseEnd": 29,
+            "note": "There is a rival or complementary background: the seventy elders of Numbers 11, plus Eldad and Medad prophesying in the camp. Notice ancient interpreters proposed several associations and that the textual case for reading \"seventy-two\" in Luke is not proof of any particular symbolic interpretation. No one-to-one map of disciple to nation can be reconstructed."
+          },
+          "closing": "Lord, let our deepest joy be that our names are written in heaven, and send us out in pairs as witnesses of your peace."
+        },
+        {
+          "session": 8,
+          "title": "Acts: From Darkness to Light",
+          "focus": "Acts presents the Gentile mission as a transfer of allegiance from Satan's authority to God, through witness, repentance, and faith.",
+          "passages": [
+            {
+              "reference": "Acts 1:8",
+              "book": "Acts",
+              "bookId": 44,
+              "chapter": 1,
+              "verseStart": 8,
+              "verseEnd": 8
+            },
+            {
+              "reference": "Acts 2:5-12",
+              "book": "Acts",
+              "bookId": 44,
+              "chapter": 2,
+              "verseStart": 5,
+              "verseEnd": 12
+            },
+            {
+              "reference": "Acts 10:44-48",
+              "book": "Acts",
+              "bookId": 44,
+              "chapter": 10,
+              "verseStart": 44,
+              "verseEnd": 48
+            },
+            {
+              "reference": "Acts 11:17",
+              "book": "Acts",
+              "bookId": 44,
+              "chapter": 11,
+              "verseStart": 17,
+              "verseEnd": 17
+            },
+            {
+              "reference": "Acts 16:16-19",
+              "book": "Acts",
+              "bookId": 44,
+              "chapter": 16,
+              "verseStart": 16,
+              "verseEnd": 19
+            },
+            {
+              "reference": "Acts 17:22-31",
+              "book": "Acts",
+              "bookId": 44,
+              "chapter": 17,
+              "verseStart": 22,
+              "verseEnd": 31
+            },
+            {
+              "reference": "Acts 19:18-20",
+              "book": "Acts",
+              "bookId": 44,
+              "chapter": 19,
+              "verseStart": 18,
+              "verseEnd": 20
+            },
+            {
+              "reference": "Acts 19:23-29",
+              "book": "Acts",
+              "bookId": 44,
+              "chapter": 19,
+              "verseStart": 23,
+              "verseEnd": 29
+            },
+            {
+              "reference": "Acts 26:17-18",
+              "book": "Acts",
+              "bookId": 44,
+              "chapter": 26,
+              "verseStart": 17,
+              "verseEnd": 18
+            }
+          ],
+          "connection": "This study highlights Acts the strongest evidence for the pattern: Pentecost gathers hearers in many languages — Babel scattered, Pentecost permits understanding without erasing difference — and at Athens Paul announces that the God who determined the nations' times and boundaries now commands all people everywhere to repent. At Philippi a spirit of divination (Greek: pneuma pythōna, associated with the Python oracle) is expelled and an enslaved girl freed from exploitation, at Ephesus people voluntarily renounce magic while a silversmith fears for his trade and Artemis' prestige, and at Caesarea Gentiles receive the Spirit on God's initiative, prompting Peter's question of who he was to hinder God. The most decisive passage, is Acts 26:17-18, where the risen Jesus sends Paul to turn the Gentiles from darkness to light and from the authority of Satan to God. The mission is explicitly a transfer from one spiritual authority to another, through witness, repentance, faith, forgiveness, and new belonging.",
+          "questions": [
+            "How does Acts 26:18 describe what changes for a person who turns to God — and what means does God use to bring that change about?",
+            "At Athens, Paul speaks of God setting the nations' boundaries so that people might seek him; how does that purpose shape the announcement that follows?",
+            "In Philippi and Ephesus, freedom from spiritual oppression immediately affects money and livelihood — where do you see that same connection today?"
+          ],
+          "testItHardest": {
+            "reference": "Acts 20:2",
+            "book": "Acts",
+            "bookId": 44,
+            "chapter": 20,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "note": "Test case: Paul's arrival in Greece is explicitly recorded, and the Macedonian and Greek missions are a real correspondence to Daniel's prince of Greece — yet Acts never names that prince as their opponent, and Philippi's spirit is not identified as Daniel's prince. No direct visit of Jesus or the apostles to Persia is narrated; Parthian, Median, and Elamite hearers at Pentecost (Acts 2:9) are not evidence of a later journey there. Ephesus likewise records people turning from idols, not Artemis confronting Paul or a territorial ruler being announced defeated."
+          },
+          "closing": "God who sets the nations' boundaries so we might seek you, open our eyes and turn us from darkness to light."
+        },
+        {
+          "session": 9,
+          "title": "The Letters Explain the Mechanism",
+          "focus": "The letters locate the victory in the cross and resurrection, and the church's part in truth, peace, faith, and prayer.",
+          "passages": [
+            {
+              "reference": "1 Corinthians 10:19-22",
+              "book": "1 Corinthians",
+              "bookId": 46,
+              "chapter": 10,
+              "verseStart": 19,
+              "verseEnd": 22
+            },
+            {
+              "reference": "Colossians 1:12-16",
+              "book": "Colossians",
+              "bookId": 51,
+              "chapter": 1,
+              "verseStart": 12,
+              "verseEnd": 16
+            },
+            {
+              "reference": "Colossians 2:13-15",
+              "book": "Colossians",
+              "bookId": 51,
+              "chapter": 2,
+              "verseStart": 13,
+              "verseEnd": 15
+            },
+            {
+              "reference": "Ephesians 1:20-23",
+              "book": "Ephesians",
+              "bookId": 49,
+              "chapter": 1,
+              "verseStart": 20,
+              "verseEnd": 23
+            },
+            {
+              "reference": "Ephesians 3:8-12",
+              "book": "Ephesians",
+              "bookId": 49,
+              "chapter": 3,
+              "verseStart": 8,
+              "verseEnd": 12
+            },
+            {
+              "reference": "Ephesians 6:12-18",
+              "book": "Ephesians",
+              "bookId": 49,
+              "chapter": 6,
+              "verseStart": 12,
+              "verseEnd": 18
+            },
+            {
+              "reference": "Hebrews 2:5-9",
+              "book": "Hebrews",
+              "bookId": 58,
+              "chapter": 2,
+              "verseStart": 5,
+              "verseEnd": 9
+            },
+            {
+              "reference": "1 Corinthians 15:24-28",
+              "book": "1 Corinthians",
+              "bookId": 46,
+              "chapter": 15,
+              "verseStart": 24,
+              "verseEnd": 28
+            }
+          ],
+          "connection": "this study notes the rest of the New Testament strongly confirms the spiritual pattern while shifting the emphasis from locations to the cross, the resurrection, and a community united in Christ. Colossians speaks of rescue from the authority of darkness and transfer into the Son's kingdom, with every throne and authority created through and for Christ, and the cross as the triumph over the rulers and authorities; Ephesians places the risen Christ above every rule and says God's wisdom is made known to heavenly authorities through the church, in the context of Jew and Gentile reconciled. The prescribed armour in Ephesians 6 is truth, righteousness, peace, faith, salvation, God's word, and prayer, and Hebrews insists the coming world is not subjected to angels but to Jesus, crowned through suffering death. Paul in 1 Corinthians 10 echoes Deuteronomy 32:17 about demons while denying the manufactured idol itself is anything, and he warns against participation rather than mapping each idol to a separate being.",
+          "questions": [
+            "How do Colossians 1:13 and Acts 26:18 say the same thing in different words, and why might that matter?",
+            "What does it say about the nature of the struggle that the armour of Ephesians 6 is made of truth, peace, faith, and prayer?",
+            "How does Ephesians 3:8-12, read with the reconciliation of Jew and Gentile around it, guard against turning this theme into a new ethnic hierarchy?"
+          ],
+          "testItHardest": {
+            "reference": "1 Corinthians 15:24-28",
+            "book": "1 Corinthians",
+            "bookId": 46,
+            "chapter": 15,
+            "verseStart": 24,
+            "verseEnd": 28,
+            "note": "The timing matters, this study notes: Christ's victory is already proclaimed, hostile powers still resist, and the final abolishing of hostile rule, with death as the last enemy, remains future. The apostles are not adding sovereignty to Christ one city at a time; they witness to a victory already secured and a kingdom still being consummated."
+          },
+          "closing": "Father, thank you for rescuing us from the authority of darkness; clothe us in truth, peace, and faith as we stand in Christ's victory."
+        },
+        {
+          "session": 10,
+          "title": "The Nations Healed, Not Erased",
+          "focus": "Revelation ends with the nations bringing their glory into God's city and the tree of life healing them.",
+          "passages": [
+            {
+              "reference": "Revelation 2:26-27",
+              "book": "Revelation",
+              "bookId": 66,
+              "chapter": 2,
+              "verseStart": 26,
+              "verseEnd": 27
+            },
+            {
+              "reference": "Revelation 5:9-10",
+              "book": "Revelation",
+              "bookId": 66,
+              "chapter": 5,
+              "verseStart": 9,
+              "verseEnd": 10
+            },
+            {
+              "reference": "Revelation 11:15",
+              "book": "Revelation",
+              "bookId": 66,
+              "chapter": 11,
+              "verseStart": 15,
+              "verseEnd": 15
+            },
+            {
+              "reference": "Revelation 12:7-11",
+              "book": "Revelation",
+              "bookId": 66,
+              "chapter": 12,
+              "verseStart": 7,
+              "verseEnd": 11
+            },
+            {
+              "reference": "Revelation 20:1-3",
+              "book": "Revelation",
+              "bookId": 66,
+              "chapter": 20,
+              "verseStart": 1,
+              "verseEnd": 3
+            },
+            {
+              "reference": "Revelation 21:24-27",
+              "book": "Revelation",
+              "bookId": 66,
+              "chapter": 21,
+              "verseStart": 24,
+              "verseEnd": 27
+            },
+            {
+              "reference": "Revelation 22:1-5",
+              "book": "Revelation",
+              "bookId": 66,
+              "chapter": 22,
+              "verseStart": 1,
+              "verseEnd": 5
+            },
+            {
+              "reference": "1 Corinthians 6:2-3",
+              "book": "1 Corinthians",
+              "bookId": 46,
+              "chapter": 6,
+              "verseStart": 2,
+              "verseEnd": 3
+            }
+          ],
+          "connection": "this study notes the last pages answer the first assignment: the conqueror is promised authority over the nations in words echoing Psalms 2, the slain Lamb purchases people from every tribe, language, people, and nation, and the kingdom of the world becomes the kingdom of God and his Christ. Michael contends with the dragon, Satan is bound so he cannot deceive the nations, and the faithful overcome through the Lamb's blood and their testimony, not through domination. In the final vision the nations still exist, bring their glory to God's city, and are healed by the tree of life while God's servants reign with him. In one sentence, what was divided among the nations under God's sovereignty is ultimately gathered under the reign of his Son, and the mission of Jesus and the church is the announcement and unfolding of that restoration.",
+          "questions": [
+            "What does it mean to you that the nations are healed and bring their glory into the city, rather than disappearing?",
+            "Revelation 12 says the faithful overcome by the Lamb's blood and their testimony — how does that define what \"conquering\" looks like?",
+            "Looking back over the whole plan, where do you now see the difference between the strong theological pattern and the speculative territorial map?"
+          ],
+          "testItHardest": {
+            "reference": "1 Corinthians 6:2-3",
+            "book": "1 Corinthians",
+            "bookId": 46,
+            "chapter": 6,
+            "verseStart": 2,
+            "verseEnd": 3,
+            "note": "Paul asks whether the saints know they will judge the world and angels, which This study highlights an intriguing echo of Psalms 82 and Daniel 7 — but Paul does not say \"you will replace the seventy heavenly governors.\" Keep in mind also that the conclusion is not that national identities must disappear or that Christians should seize earthly governments: Christ's authority does not legitimise human coercion or identifying real peoples with demons."
+          },
+          "closing": "Lamb who was slain, gather every tribe and tongue and people and nation, and heal the nations as you have promised."
+        }
+      ]
+    }
+  ]
+}

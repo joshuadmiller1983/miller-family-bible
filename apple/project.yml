@@ -1,0 +1,33 @@
+name: MillerFamilyBible
+options:
+  bundleIdPrefix: com.millerfamily
+  deploymentTarget:
+    iOS: "16.0"
+    macOS: "13.0"
+settings:
+  base:
+    PRODUCT_BUNDLE_IDENTIFIER: com.millerfamily.bible
+    MARKETING_VERSION: "1.2"
+    CURRENT_PROJECT_VERSION: "6"
+    SWIFT_VERSION: "5.9"
+    GENERATE_INFOPLIST_FILE: YES
+    INFOPLIST_KEY_CFBundleDisplayName: Miller Family Bible
+    INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.reference
+    INFOPLIST_KEY_UIBackgroundModes: audio
+    CODE_SIGNING_ALLOWED: NO
+packages:
+  MillerBibleCore:
+    path: .
+targets:
+  MillerFamilyBible:
+    type: application
+    supportedDestinations: [iOS, macOS]
+    sources:
+      - Sources/MillerFamilyBible
+      - path: Resources
+        buildPhase: resources
+    dependencies:
+      - package: MillerBibleCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.millerfamily.bible

@@ -1,0 +1,8 @@
+.build/
+Resources/scripture.db
+Resources/study.bin.gz
+Resources/builtin-notes.json.gz
+Resources/references/
+Resources/studies/
+*.xcodeproj
+build/

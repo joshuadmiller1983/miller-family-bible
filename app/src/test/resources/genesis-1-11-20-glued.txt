@@ -1,0 +1,51 @@
+Genesis 1:11–20Genesis 1:11
+Accepted original-language text: וַיֹּאמֶר אֱלֹהִים תַּֽדְשֵׁא הָאָרֶץ דֶּשֶׁא עֵשֶׂב מַזְרִיעַ זֶרַע עֵץ פְּרִי עֹשֶׂה פְּרִי לְמִינוֹ אֲשֶׁר זַרְעוֹ־בוֹ עַל־הָאָרֶץ וַֽיְהִי־כֵֽן
+English translation: And God said, “Let the earth sprout vegetation...” And it was so.
+Notable textual variants: Masoretic Text is stable (κατὰ γένος). 4QGen^b does not change the sense.
+Parallels: No direct verbal parallel. Thematic connections appear in the provision of plants (e.g., Genesis 1:29–30; the agricultural imagery of later Israel).
+Original narrative / historical sense: God commands the earth to sprout vegetation, and the command is accomplished by divine speech.Genesis 1:12
+Accepted original-language text: וַתּוֹצֵא הָאָרֶץ דֶּשֶׁא עֵשֶׂב מַזְרִיעַ זֶרַע לְמִינֵהוּ וְעֵץ עֹֽשֶׂה־פְּרִי אֲשֶׁר זַרְעוֹ־בוֹ לְמִינֵהוּ וַיַּרְא אֱלֹהִים כִּי־טֽוֹב
+English translation: The earth brought forth vegetation, plants yielding seed according to their kinds, and trees bearing fruit. And God saw that it was good.
+Notable textual variants: The Masoretic Text and the Septuagint agree that the earth brought forth plants according to their kinds.
+Parallels: Genesis 1:11 is fulfilled here. The seed and fruit according to kind stay within this day.
+Original narrative / historical sense: The earth answers the command, bringing forth plants and fruit trees, completing the plant creation on the third day.Genesis 1:13
+Accepted original-language text: וַֽיְהִי־עֶרֶב וַֽיְהִי־בֹקֶר יוֹם שְׁלִישִֽׁי
+English translation: And there was evening and there was morning, the third day.
+Notable textual variants: The evening-morning formula is stable in the Masoretic Text.
+Parallels: The evening-morning day formula is repeated structurally throughout Genesis 1 (verses 5, 8, 13, 19, 23, 31).
+Original narrative / historical sense: Evening and morning close the third day after the plants have appeared.Genesis 1:14
+Accepted original-language text: וַיֹּאמֶר אֱלֹהִים יְהִי מְאֹרֹת בִּרְקִיעַ הַשָּׁמַיִם לְהַבְדִּיל בֵּין הַיּוֹם וּבֵין הַלָּיְלָה וְהָיוּ לְאֹתֹת וּלְמוֹעֲדִים וּלְיָמִים וְשָׁנִֽים
+English translation: And God said, Let there be lights in the expanse of the heavens to separate the day from the night.
+Notable textual variants: Masoretic Text is stable. The lights are set in the expanse.
+Parallels: The separation of light and darkness echoes Genesis 1:4.
+Original narrative / historical sense: God commands lights into the expanse so that day and night, signs, and seasons can be marked.Genesis 1:15
+Accepted original-language text: וְהָיוּ לִמְאוֹרֹת בִּרְקִיעַ הַשָּׁמַיִם לְהָאִיר עַל־הָאָרֶץ וַֽיְהִי־כֵֽן
+English translation: And let them be for lights in the expanse of the heavens to give light upon the earth. And it was so.
+Notable textual variants: No significant early variant changes the purpose of the lights.
+Parallels: Psalm 136:7–9 praises the one who made the great lights.
+Original narrative / historical sense: The lights are also to shine on the earth, and the narrator says that it was so.Genesis 1:16
+Accepted original-language text: וַיַּעַשׂ אֱלֹהִים אֶת־שְׁנֵי הַמְּאֹרֹת הַגְּדֹלִים אֶת־הַמָּאוֹר הַגָּדֹל לְמֶמְשֶׁלֶת הַיּוֹם וְאֶת־הַמָּאוֹר הַקָּטֹן לְמֶמְשֶׁלֶת הַלַּיְלָה וְאֵת הַכּוֹכָבִֽים
+English translation: And God made the two great lights, the greater light to rule the day and the lesser light to rule the night, and the stars.
+Notable textual variants: The two great lights are stable in the Masoretic Text and the Septuagint.
+Parallels: Psalm 104:19 marks the moon for seasons. Matthew 24:29 speaks of the sun and moon being darkened.
+Original narrative / historical sense: God makes the greater light, the lesser light, and the stars.Genesis 1:17
+Accepted original-language text: וַיִּתֵּן אֹתָם אֱלֹהִים בִּרְקִיעַ הַשָּׁמָיִם לְהָאִיר עַל־הָאָֽרֶץ
+English translation: And God set them in the expanse of the heavens to give light on the earth,
+Notable textual variants: The placement of the lights is stable. 4QGen^g offers no different sense.
+Parallels: Psalm 8:3 remembers the lights God set in place.
+Original narrative / historical sense: God sets those lights in the expanse so they shine on the earth.Genesis 1:18
+Accepted original-language text: וְלִמְשֹׁל בַּיּוֹם וּבַלַּיְלָה וּֽלֲהַבְדִּיל בֵּין הָאוֹר וּבֵין הַחֹשֶׁךְ וַיַּרְא אֱלֹהִים כִּי־טֽוֹב
+English translation: to rule over the day and over the night, and to separate the light from the darkness. And God saw that it was good.
+Notable textual variants: Ruling day and night is stable in the Masoretic Text.
+Parallels: Jeremiah 31:35 names the statutes of the moon and stars.
+Original narrative / historical sense: The lights rule day and night and separate light from darkness, and God sees that it is good.Genesis 1:19
+Accepted original-language text: וַֽיְהִי־עֶרֶב וַֽיְהִי־בֹקֶר יוֹם רְבִיעִֽי
+English translation: And there was evening and there was morning, the fourth day.
+Notable textual variants: The fourth day closing formula matches the other day closings in the Masoretic Text.
+Parallels: The day closes as Genesis 1:13 closed the previous day.
+Original narrative / historical sense: Evening and morning close the fourth day.Genesis 1:20
+Accepted original-language text: וַיֹּאמֶר אֱלֹהִים יִשְׁרְצוּ הַמַּיִם שֶׁרֶץ נֶפֶשׁ חַיָּה וְעוֹף יְעוֹפֵף עַל־הָאָרֶץ עַל־פְּנֵי רְקִיעַ הַשָּׁמָֽיִם
+English translation: And God said, Let the waters swarm with swarms of living creatures, and let birds fly above the earth.
+Notable textual variants: Masoretic Text is stable for the command that the waters swarm.
+Parallels: Psalm 104:25–26 looks to the sea and its creatures.
+Original narrative / historical sense: God commands the waters to swarm with living creatures and the birds to fly, still by a spoken word.
