@@ -1,0 +1,81 @@
+// Generated from the Android Books list. Do not edit by hand.
+public struct BibleBook: Identifiable, Hashable, Sendable {
+    public let id: Int
+    public let name: String
+    public let testament: String
+    public let chapters: Int
+    public let aliases: [String]
+}
+
+public enum BibleBooks {
+    public static let all: [BibleBook] = [
+        BibleBook(id: 1, name: "Genesis", testament: "OT", chapters: 50, aliases: ["genesis", "gen", "ge", "gn"]),
+        BibleBook(id: 2, name: "Exodus", testament: "OT", chapters: 40, aliases: ["exodus", "exod", "exo", "ex"]),
+        BibleBook(id: 3, name: "Leviticus", testament: "OT", chapters: 27, aliases: ["leviticus", "lev", "le"]),
+        BibleBook(id: 4, name: "Numbers", testament: "OT", chapters: 36, aliases: ["numbers", "num", "nu", "nm"]),
+        BibleBook(id: 5, name: "Deuteronomy", testament: "OT", chapters: 34, aliases: ["deuteronomy", "deut", "de", "dt"]),
+        BibleBook(id: 6, name: "Joshua", testament: "OT", chapters: 24, aliases: ["joshua", "josh"]),
+        BibleBook(id: 7, name: "Judges", testament: "OT", chapters: 21, aliases: ["judges", "judg", "jgs", "jdg"]),
+        BibleBook(id: 8, name: "Ruth", testament: "OT", chapters: 4, aliases: ["ruth", "ru"]),
+        BibleBook(id: 9, name: "1 Samuel", testament: "OT", chapters: 31, aliases: ["1 samuel", "i samuel", "1samuel", "1 sam", "i sam", "1sam"]),
+        BibleBook(id: 10, name: "2 Samuel", testament: "OT", chapters: 24, aliases: ["ii samuel", "2 samuel", "2samuel", "ii sam", "2 sam", "2sam"]),
+        BibleBook(id: 11, name: "1 Kings", testament: "OT", chapters: 22, aliases: ["1 kings", "i kings", "1kings", "i kgs", "1 kgs", "1kgs"]),
+        BibleBook(id: 12, name: "2 Kings", testament: "OT", chapters: 25, aliases: ["ii kings", "2 kings", "2kings", "ii kgs", "2 kgs", "2kgs"]),
+        BibleBook(id: 13, name: "1 Chronicles", testament: "OT", chapters: 29, aliases: ["1 chronicles", "i chronicles", "1 chron", "i chr", "1 chr", "1chr"]),
+        BibleBook(id: 14, name: "2 Chronicles", testament: "OT", chapters: 36, aliases: ["ii chronicles", "2 chronicles", "2 chron", "ii chr", "2 chr", "2chr"]),
+        BibleBook(id: 15, name: "Ezra", testament: "OT", chapters: 10, aliases: ["ezra", "ezr"]),
+        BibleBook(id: 16, name: "Nehemiah", testament: "OT", chapters: 13, aliases: ["nehemiah", "neh", "ne"]),
+        BibleBook(id: 17, name: "Esther", testament: "OT", chapters: 10, aliases: ["esther", "esth", "est"]),
+        BibleBook(id: 18, name: "Job", testament: "OT", chapters: 42, aliases: ["job", "jb"]),
+        BibleBook(id: 19, name: "Psalms", testament: "OT", chapters: 150, aliases: ["psalms", "psalm", "psa", "psm", "ps"]),
+        BibleBook(id: 20, name: "Proverbs", testament: "OT", chapters: 31, aliases: ["proverbs", "prov", "prv", "pro"]),
+        BibleBook(id: 21, name: "Ecclesiastes", testament: "OT", chapters: 12, aliases: ["ecclesiastes", "eccl", "ecc"]),
+        BibleBook(id: 22, name: "Song of Solomon", testament: "OT", chapters: 8, aliases: ["song of solomon", "song of songs", "canticles", "canticle", "song", "sos"]),
+        BibleBook(id: 23, name: "Isaiah", testament: "OT", chapters: 66, aliases: ["isaiah", "isa"]),
+        BibleBook(id: 24, name: "Jeremiah", testament: "OT", chapters: 52, aliases: ["jeremiah", "jer"]),
+        BibleBook(id: 25, name: "Lamentations", testament: "OT", chapters: 5, aliases: ["lamentations", "lam"]),
+        BibleBook(id: 26, name: "Ezekiel", testament: "OT", chapters: 48, aliases: ["ezekiel", "ezek", "ezk", "eze"]),
+        BibleBook(id: 27, name: "Daniel", testament: "OT", chapters: 12, aliases: ["daniel", "dan", "dn"]),
+        BibleBook(id: 28, name: "Hosea", testament: "OT", chapters: 14, aliases: ["hosea", "hos"]),
+        BibleBook(id: 29, name: "Joel", testament: "OT", chapters: 3, aliases: ["joel", "joe", "jl"]),
+        BibleBook(id: 30, name: "Amos", testament: "OT", chapters: 9, aliases: ["amos"]),
+        BibleBook(id: 31, name: "Obadiah", testament: "OT", chapters: 1, aliases: ["obadiah", "obad", "oba"]),
+        BibleBook(id: 32, name: "Jonah", testament: "OT", chapters: 4, aliases: ["jonah", "jnh", "jon"]),
+        BibleBook(id: 33, name: "Micah", testament: "OT", chapters: 7, aliases: ["micah", "mic"]),
+        BibleBook(id: 34, name: "Nahum", testament: "OT", chapters: 3, aliases: ["nahum", "nah"]),
+        BibleBook(id: 35, name: "Habakkuk", testament: "OT", chapters: 3, aliases: ["habakkuk", "hab"]),
+        BibleBook(id: 36, name: "Zephaniah", testament: "OT", chapters: 3, aliases: ["zephaniah", "zeph", "zep"]),
+        BibleBook(id: 37, name: "Haggai", testament: "OT", chapters: 2, aliases: ["haggai", "hag"]),
+        BibleBook(id: 38, name: "Zechariah", testament: "OT", chapters: 14, aliases: ["zechariah", "zech", "zec"]),
+        BibleBook(id: 39, name: "Malachi", testament: "OT", chapters: 4, aliases: ["malachi", "mal"]),
+        BibleBook(id: 40, name: "Matthew", testament: "NT", chapters: 28, aliases: ["matthew", "matt", "mt"]),
+        BibleBook(id: 41, name: "Mark", testament: "NT", chapters: 16, aliases: ["mark", "mrk", "mk"]),
+        BibleBook(id: 42, name: "Luke", testament: "NT", chapters: 24, aliases: ["luke", "lk", "lu"]),
+        BibleBook(id: 43, name: "John", testament: "NT", chapters: 21, aliases: ["john", "joh", "jn"]),
+        BibleBook(id: 44, name: "Acts", testament: "NT", chapters: 28, aliases: ["acts", "ac"]),
+        BibleBook(id: 45, name: "Romans", testament: "NT", chapters: 16, aliases: ["romans", "rom", "ro"]),
+        BibleBook(id: 46, name: "1 Corinthians", testament: "NT", chapters: 16, aliases: ["1 corinthians", "i corinthians", "i cor", "1 cor", "1cor"]),
+        BibleBook(id: 47, name: "2 Corinthians", testament: "NT", chapters: 13, aliases: ["ii corinthians", "2 corinthians", "ii cor", "2 cor", "2cor"]),
+        BibleBook(id: 48, name: "Galatians", testament: "NT", chapters: 6, aliases: ["galatians", "gal"]),
+        BibleBook(id: 49, name: "Ephesians", testament: "NT", chapters: 6, aliases: ["ephesians", "eph"]),
+        BibleBook(id: 50, name: "Philippians", testament: "NT", chapters: 4, aliases: ["philippians", "phil", "php"]),
+        BibleBook(id: 51, name: "Colossians", testament: "NT", chapters: 4, aliases: ["colossians", "col"]),
+        BibleBook(id: 52, name: "1 Thessalonians", testament: "NT", chapters: 5, aliases: ["i thessalonians", "1 thessalonians", "1 thess", "i thess", "1 thes", "1thess", "1th"]),
+        BibleBook(id: 53, name: "2 Thessalonians", testament: "NT", chapters: 3, aliases: ["ii thessalonians", "2 thessalonians", "ii thess", "2 thess", "2thess", "2 thes", "2th"]),
+        BibleBook(id: 54, name: "1 Timothy", testament: "NT", chapters: 6, aliases: ["i timothy", "1 timothy", "1 tim", "i tim", "1tim"]),
+        BibleBook(id: 55, name: "2 Timothy", testament: "NT", chapters: 4, aliases: ["ii timothy", "2 timothy", "ii tim", "2 tim", "2tim"]),
+        BibleBook(id: 56, name: "Titus", testament: "NT", chapters: 3, aliases: ["titus", "tit"]),
+        BibleBook(id: 57, name: "Philemon", testament: "NT", chapters: 1, aliases: ["philemon", "philem", "phlm", "phm"]),
+        BibleBook(id: 58, name: "Hebrews", testament: "NT", chapters: 13, aliases: ["hebrews", "heb"]),
+        BibleBook(id: 59, name: "James", testament: "NT", chapters: 5, aliases: ["james", "jas", "jm"]),
+        BibleBook(id: 60, name: "1 Peter", testament: "NT", chapters: 5, aliases: ["1 peter", "i peter", "1 pet", "i pet", "1pet"]),
+        BibleBook(id: 61, name: "2 Peter", testament: "NT", chapters: 3, aliases: ["ii peter", "2 peter", "ii pet", "2 pet", "2pet"]),
+        BibleBook(id: 62, name: "1 John", testament: "NT", chapters: 5, aliases: ["1 john", "i john", "1john", "1 jn", "i jn", "1jn"]),
+        BibleBook(id: 63, name: "2 John", testament: "NT", chapters: 1, aliases: ["ii john", "2 john", "ii jn", "2john", "2 jn", "2jn"]),
+        BibleBook(id: 64, name: "3 John", testament: "NT", chapters: 1, aliases: ["iii john", "iii jn", "3 john", "3john", "3 jn", "3jn"]),
+        BibleBook(id: 65, name: "Jude", testament: "NT", chapters: 1, aliases: ["jude", "jud"]),
+        BibleBook(id: 66, name: "Revelation", testament: "NT", chapters: 22, aliases: ["revelation", "apocalypse", "rev"]),
+    ]
+
+    public static func book(_ id: Int) -> BibleBook { all.first { $0.id == id }! }
+}

@@ -1,0 +1,3530 @@
+{
+  "format": "miller-family-bible-festivals",
+  "version": "1.0.0",
+  "title": "Festivals and Celebrations of the Bible",
+  "companionTo": "Spiritual Beings in the Bible (miller-family-bible-spiritual-beings 1.0.0); Spiritual Realms in the Bible (miller-family-bible-spiritual-realms 1.0.0); An Investigator's Timeline of the Life of Jesus (miller-family-bible-gospel-timeline 1.0.0)",
+  "source": {
+    "corpus": "Miller Family Bible text and notes (31,102 verses)",
+    "quoteField": "Miller English",
+    "originalLanguages": "Hebrew, Aramaic, and Greek text in the same corpus; Hebrew and Aramaic lemmas from the Open Scriptures Hebrew Bible morphology",
+    "verseNumbering": "KJV/English verse numbering"
+  },
+  "divineNameNote": "The Miller English renders God's personal name (יהוה) as YHWH, Adonai YHWH as Lord YHWH, and the short form (יָהּ) as Yah. New Testament passages render Greek Kyrios as Lord.",
+  "quoteRegeneration": "Quotations are stored by verse (bookId, chapter, verse) and verified word-for-word against the updated YHWH Miller English corpus.",
+  "intro": {
+    "title": "Appointed times, feasts, and celebrations",
+    "note": "Leviticus 23 opens the Bible's main calendar of sacred times by calling them 'the appointed times of YHWH', and it begins not with a yearly feast but with the weekly Sabbath. Alongside these appointed times the Bible records many other celebrations: dedications, coronations, weddings, harvests, and victory songs, as well as feasts held for other gods. This reference gathers them all. For each one it gives the names the text uses, when it fell, what was done, what it meant, the key passages, and how Jesus and the New Testament relate to it where the text shows a connection. Historical and cultural background that comes from outside the Bible is labeled as background, not Scripture.",
+    "points": [
+      {
+        "text": "The lights in the heavens were made 'for signs and for seasons and for days and years.'",
+        "refs": [
+          {
+            "book": "Genesis",
+            "bookId": 1,
+            "chapter": 1,
+            "verse": 14,
+            "reference": "Genesis 1:14",
+            "quote": "let them be for signs and for seasons and for days and years."
+          }
+        ]
+      },
+      {
+        "text": "The month of the exodus became the first month of the year.",
+        "refs": [
+          {
+            "book": "Exodus",
+            "bookId": 2,
+            "chapter": 12,
+            "verse": 2,
+            "reference": "Exodus 12:2",
+            "quote": "This month shall be for you the beginning of months. It shall be the first month of the year for you."
+          }
+        ]
+      },
+      {
+        "text": "The appointed times are YHWH's own.",
+        "refs": [
+          {
+            "book": "Leviticus",
+            "bookId": 3,
+            "chapter": 23,
+            "verse": 2,
+            "reference": "Leviticus 23:2",
+            "quote": "The appointed times of YHWH, which you shall proclaim as holy convocations, these are my appointed times."
+          }
+        ]
+      },
+      {
+        "text": "Three times a year all the males were to appear before YHWH.",
+        "refs": [
+          {
+            "book": "Deuteronomy",
+            "bookId": 5,
+            "chapter": 16,
+            "verse": 16,
+            "reference": "Deuteronomy 16:16",
+            "quote": "Three times a year all your males shall appear before YHWH your God at the place that he will choose: at the Feast of Unleavened Bread, at the Feast of Weeks, and at the Feast of Booths."
+          }
+        ]
+      },
+      {
+        "text": "The offerings for the appointed feasts were in addition to vows and freewill offerings.",
+        "refs": [
+          {
+            "book": "Numbers",
+            "bookId": 4,
+            "chapter": 29,
+            "verse": 39,
+            "reference": "Numbers 29:39",
+            "quote": "These you shall offer to YHWH at your appointed feasts, in addition to your vow offerings and your freewill offerings"
+          }
+        ]
+      },
+      {
+        "text": "The prophets rebuked feasts kept without faithfulness.",
+        "refs": [
+          {
+            "book": "Isaiah",
+            "bookId": 23,
+            "chapter": 1,
+            "verse": 14,
+            "reference": "Isaiah 1:14",
+            "quote": "Your new moons and your appointed feasts my soul hates; they have become a burden to me, I am weary of bearing them."
+          },
+          {
+            "book": "Amos",
+            "bookId": 30,
+            "chapter": 5,
+            "verse": 21,
+            "reference": "Amos 5:21",
+            "quote": "I hate, I reject your festivals, and I will not smell your solemn assemblies."
+          }
+        ]
+      },
+      {
+        "text": "Isaiah pictures YHWH making a feast for all peoples.",
+        "refs": [
+          {
+            "book": "Isaiah",
+            "bookId": 23,
+            "chapter": 25,
+            "verse": 6,
+            "reference": "Isaiah 25:6",
+            "quote": "On this mountain YHWH of hosts will make for all peoples a feast of rich food, a feast of well-aged wine"
+          }
+        ]
+      }
+    ]
+  },
+  "groups": [
+    {
+      "id": "weekly",
+      "title": "Weekly and monthly sacred times",
+      "entryIds": [
+        "sabbath",
+        "new-moon"
+      ]
+    },
+    {
+      "id": "annual",
+      "title": "The annual appointed feasts",
+      "entryIds": [
+        "passover",
+        "unleavened-bread",
+        "firstfruits",
+        "weeks",
+        "trumpets",
+        "atonement",
+        "booths",
+        "eighth-day"
+      ]
+    },
+    {
+      "id": "cycles",
+      "title": "Sabbatical years and cycles",
+      "entryIds": [
+        "sabbath-year",
+        "jubilee"
+      ]
+    },
+    {
+      "id": "later",
+      "title": "Feasts added later in Israel's history",
+      "entryIds": [
+        "purim",
+        "dedication-feast"
+      ]
+    },
+    {
+      "id": "history",
+      "title": "Notable observances and dedications in Israel's history",
+      "entryIds": [
+        "second-passover",
+        "gilgal-passover",
+        "hezekiah-passover",
+        "josiah-passover",
+        "return-passover",
+        "ezra-booths",
+        "tabernacle-dedication",
+        "solomon-dedication",
+        "second-temple-dedication",
+        "wall-dedication"
+      ]
+    },
+    {
+      "id": "nt",
+      "title": "New Testament gatherings",
+      "entryIds": [
+        "lords-supper",
+        "lords-day",
+        "love-feasts"
+      ]
+    },
+    {
+      "id": "family",
+      "title": "Family and community celebrations",
+      "entryIds": [
+        "weddings",
+        "sheep-shearing",
+        "harvest",
+        "weaning",
+        "birthdays",
+        "coronations",
+        "victory",
+        "ark-return",
+        "prodigal-feast",
+        "covenant-meals",
+        "family-sacrifice",
+        "shiloh-feast",
+        "job-feasts"
+      ]
+    },
+    {
+      "id": "foreign",
+      "title": "Foreign, royal, and false festivals",
+      "entryIds": [
+        "golden-calf",
+        "jeroboam-feast",
+        "dagon-feast",
+        "belshazzar-feast",
+        "baal-feasts",
+        "queen-of-heaven",
+        "statue-dedication",
+        "ahasuerus-feasts",
+        "shechem-festivities"
+      ]
+    },
+    {
+      "id": "related",
+      "title": "Related observances",
+      "entryIds": [
+        "wood-offering",
+        "fasts",
+        "wilderness-feast",
+        "unnamed-feast"
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "id": "sabbath",
+      "name": "The weekly Sabbath",
+      "group": "Weekly and monthly sacred times",
+      "groupId": "weekly",
+      "description": "The seventh day of the week, a day of rest holy to YHWH. It is the first sacred time listed among 'the appointed times of YHWH' (Leviticus 23:3), and it comes every week rather than once a year.",
+      "names": [
+        {
+          "lang": "Hebrew",
+          "term": "שַׁבָּת",
+          "translit": "shabbat",
+          "note": "Usually rendered 'Sabbath'"
+        },
+        {
+          "lang": "Hebrew",
+          "term": "שַׁבָּתוֹן",
+          "translit": "shabbaton",
+          "note": "'Solemn rest', used of the Sabbath and of some feast days"
+        },
+        {
+          "lang": "Greek",
+          "term": "σάββατον",
+          "translit": "sabbaton",
+          "note": "Also used in the plural for the week, as in 'the first of the sabbaths' (Matthew 28:1)"
+        }
+      ],
+      "when": "The seventh day of every week. Nehemiah closed the gates of Jerusalem 'when the gates of Jerusalem began to grow dark before the Sabbath' (Nehemiah 13:19), which fits a day running from evening to evening.",
+      "whatWasDone": "No work was to be done by anyone in the household, including slaves, livestock, and the sojourner (Exodus 20:10). No fire was to be kindled (Exodus 35:3), and no burdens were to be carried (Jeremiah 17:21-22). The daily offering was doubled (Numbers 28:9-10), and the bread on the table in the sanctuary was set out fresh every Sabbath (Leviticus 24:8). Breaking the Sabbath carried the death penalty (Exodus 31:14-15; Numbers 15:32-36).",
+      "meaning": "Exodus grounds the Sabbath in creation: God rested on the seventh day, blessed it, and made it holy (Exodus 2:2-3; 20:11). Deuteronomy grounds it in the exodus: 'you shall remember that you were a slave in the land of Egypt' (Deuteronomy 5:15). It is called 'a sign between me and you' (Exodus 31:13), and it gave rest to servants, animals, and foreigners (Exodus 23:12).",
+      "jesusAndNT": "Jesus taught in synagogues on the Sabbath 'as was his custom' (Luke 4:16). He clashed with the Pharisees over plucking grain and healing on the Sabbath, saying 'The sabbath came to be for the sake of the human being' (Mark 2:27) and 'the Son of Man is Lord of the Sabbath' (Matthew 12:8). Paul says festivals, new moons, and sabbaths 'are a shadow of the things to come, but the body is of Christ' (Colossians 2:16-17), and Hebrews says 'a sabbath rest remains for the people of God' (Hebrews 4:9). The women rested on the Sabbath after the burial 'according to the commandment' (Luke 23:56).",
+      "keyPassages": "Genesis 2:2-3; Exodus 16:23-30; 20:8-11; 31:12-17; 35:2-3; Leviticus 23:3; Deuteronomy 5:12-15; Nehemiah 13:15-22; Isaiah 58:13-14; Matthew 12:1-13; Mark 2:23-28; Luke 13:10-16; John 5:9-18; Colossians 2:16-17; Hebrews 4:9-10",
+      "refs": [
+        {
+          "book": "Genesis",
+          "bookId": 1,
+          "chapter": 2,
+          "verse": 3,
+          "reference": "Genesis 2:3",
+          "quote": "And God blessed the seventh day and made it holy, because on it he rested from all his work that God created to make."
+        },
+        {
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 20,
+          "verse": 8,
+          "reference": "Exodus 20:8",
+          "quote": "Remember the Sabbath day, to keep it holy."
+        },
+        {
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 31,
+          "verse": 13,
+          "reference": "Exodus 31:13",
+          "quote": "this is a sign between me and you throughout your generations, that you may know that I am YHWH who sanctifies you."
+        },
+        {
+          "book": "Deuteronomy",
+          "bookId": 5,
+          "chapter": 5,
+          "verse": 15,
+          "reference": "Deuteronomy 5:15",
+          "quote": "you shall remember that you were a slave in the land of Egypt"
+        },
+        {
+          "book": "Leviticus",
+          "bookId": 3,
+          "chapter": 23,
+          "verse": 3,
+          "reference": "Leviticus 23:3",
+          "quote": "on the seventh day is a sabbath of solemn rest, a holy convocation."
+        },
+        {
+          "book": "Isaiah",
+          "bookId": 23,
+          "chapter": 58,
+          "verse": 13,
+          "reference": "Isaiah 58:13",
+          "quote": "call the Sabbath a delight and the holy day of YHWH honorable"
+        },
+        {
+          "book": "Mark",
+          "bookId": 41,
+          "chapter": 2,
+          "verse": 27,
+          "reference": "Mark 2:27",
+          "quote": "The sabbath came to be for the sake of the human being, and not the human being for the sake of the sabbath."
+        },
+        {
+          "book": "Matthew",
+          "bookId": 40,
+          "chapter": 12,
+          "verse": 8,
+          "reference": "Matthew 12:8",
+          "quote": "For the Son of Man is Lord of the Sabbath."
+        },
+        {
+          "book": "Colossians",
+          "bookId": 51,
+          "chapter": 2,
+          "verse": 16,
+          "reference": "Colossians 2:16",
+          "quote": "in respect of a festival or of a new moon or of sabbaths,"
+        },
+        {
+          "book": "Hebrews",
+          "bookId": 58,
+          "chapter": 4,
+          "verse": 9,
+          "reference": "Hebrews 4:9",
+          "quote": "So then a sabbath rest remains for the people of God."
+        }
+      ],
+      "debated": false,
+      "background": "The Sabbath became one of the clearest marks of Jewish identity. By the first century, synagogue gatherings on the Sabbath were common, as Acts shows (Acts 13:14; 17:2; 18:4).",
+      "verseCount": 156,
+      "countMethod": "Union of Old Testament verses with the Hebrew lemma for shabbat or shabbaton, verses whose Miller English says 'Sabbath' or 'Sabbaths', and New Testament verses with a Greek word of the sabbaton family. Some of these verses use the word for the sabbath year or for a feast day called a sabbath, and some New Testament uses mean 'week'. 92 Old Testament, 64 New Testament."
+    },
+    {
+      "id": "new-moon",
+      "name": "The New Moons (beginnings of the months)",
+      "group": "Weekly and monthly sacred times",
+      "groupId": "weekly",
+      "description": "The first day of each month, marked by special offerings and trumpet blasts. The months of the biblical calendar follow the moon.",
+      "names": [
+        {
+          "lang": "Hebrew",
+          "term": "חֹדֶשׁ",
+          "translit": "chodesh",
+          "note": "Means both 'month' and 'new moon'; 'beginnings of your months' in Numbers 28:11"
+        },
+        {
+          "lang": "Greek",
+          "term": "νουμηνία",
+          "translit": "noumēnia",
+          "note": "'New moon', only in Colossians 2:16"
+        }
+      ],
+      "when": "The beginning of each month. The seventh new moon had its own appointed day (see the entry for the day of trumpet blasts).",
+      "whatWasDone": "A burnt offering of two bulls, one ram, and seven lambs, with grain and drink offerings, and a male goat for a sin offering (Numbers 28:11-15). The silver trumpets were blown over the offerings (Numbers 10:10). Saul held a meal at the new moon that lasted into a second day (1 Samuel 20:5, 24-27), and the husband of the Shunammite woman asked why she was going to Elisha when it was 'not new moon and not Sabbath' (2 Kings 4:23).",
+      "meaning": "The text presents the new moon as a time of offerings and trumpets before God, 'a reminder of you before your God' (Numbers 10:10). Psalm 81:3 links the trumpet at the new moon with 'our feast day'. Isaiah 66:23 looks ahead to all flesh coming to worship 'from new moon to new moon, and from Sabbath to Sabbath'.",
+      "jesusAndNT": "The New Testament mentions the new moon only in Colossians 2:16, where Paul lists it with festivals and sabbaths as things about which believers should not let others judge them, calling them 'a shadow of the things to come' (Colossians 2:17). The text does not describe Christians keeping new moons.",
+      "keyPassages": "Numbers 10:10; 28:11-15; 1 Samuel 20:5-27; 2 Kings 4:23; Psalm 81:3; Isaiah 66:23; Ezekiel 46:1-6; Colossians 2:16",
+      "refs": [
+        {
+          "book": "Numbers",
+          "bookId": 4,
+          "chapter": 28,
+          "verse": 11,
+          "reference": "Numbers 28:11",
+          "quote": "At the beginnings of your months, you shall offer a burnt offering to YHWH"
+        },
+        {
+          "book": "Numbers",
+          "bookId": 4,
+          "chapter": 10,
+          "verse": 10,
+          "reference": "Numbers 10:10",
+          "quote": "at your appointed feasts and at the beginnings of your months, you shall blow the trumpets over your burnt offerings"
+        },
+        {
+          "book": "1 Samuel",
+          "bookId": 9,
+          "chapter": 20,
+          "verse": 5,
+          "reference": "1 Samuel 20:5",
+          "quote": "Behold, tomorrow is the new moon, and I should sit with the king to eat"
+        },
+        {
+          "book": "2 Kings",
+          "bookId": 12,
+          "chapter": 4,
+          "verse": 23,
+          "reference": "2 Kings 4:23",
+          "quote": "It is not new moon and not Sabbath."
+        },
+        {
+          "book": "Psalms",
+          "bookId": 19,
+          "chapter": 81,
+          "verse": 3,
+          "reference": "Psalms 81:3",
+          "quote": "Blow the trumpet at the new moon, at the full moon, on our feast day."
+        },
+        {
+          "book": "Ezekiel",
+          "bookId": 26,
+          "chapter": 46,
+          "verse": 3,
+          "reference": "Ezekiel 46:3",
+          "quote": "The people of the land shall bow down at the entrance of that gate before YHWH on the Sabbaths and on the new moons."
+        },
+        {
+          "book": "Isaiah",
+          "bookId": 23,
+          "chapter": 66,
+          "verse": 23,
+          "reference": "Isaiah 66:23",
+          "quote": "From new moon to new moon, and from Sabbath to Sabbath, all flesh shall come to worship before me, declares YHWH."
+        },
+        {
+          "book": "Colossians",
+          "bookId": 51,
+          "chapter": 2,
+          "verse": 16,
+          "reference": "Colossians 2:16",
+          "quote": "in respect of a festival or of a new moon or of sabbaths,"
+        }
+      ],
+      "debated": false,
+      "background": "Because months began with the new moon, sighting the new crescent set the dates of the yearly feasts. Ezekiel's temple vision gives the prince duties on the Sabbath and the new moon (Ezekiel 46:1-6).",
+      "verseCount": 29,
+      "countMethod": "Verses whose Miller English says 'new moon', 'new moons', 'beginnings of your months', or 'beginnings of the months', plus Colossians 2:16. 28 Old Testament, 1 New Testament."
+    },
+    {
+      "id": "passover",
+      "name": "Passover",
+      "group": "The annual appointed feasts",
+      "groupId": "annual",
+      "description": "The memorial of the night YHWH struck the firstborn of Egypt and passed over the houses of Israel whose doorposts were marked with the lamb's blood. It begins the spring feasts.",
+      "names": [
+        {
+          "lang": "Hebrew",
+          "term": "פֶּסַח",
+          "translit": "pesach",
+          "note": "'Passover'; the verb pasach is rendered 'pass over' in Exodus 12:13"
+        },
+        {
+          "lang": "Greek",
+          "term": "πάσχα",
+          "translit": "pascha"
+        }
+      ],
+      "when": "The fourteenth day of the first month, at twilight (Leviticus 23:5). The first month is called Abib (Exodus 13:4) or Aviv (Deuteronomy 16:1), and Nisan in Esther 3:7. The lamb was chosen on the tenth day (Exodus 12:3).",
+      "whatWasDone": "Each household took a lamb without blemish, killed it at twilight, and put its blood on the two doorposts and the lintel (Exodus 12:5-7). The meat was roasted and eaten that night with unleavened bread and bitter herbs, dressed ready to travel (Exodus 12:8-11). None of it was to remain until morning, and no bone was to be broken (Exodus 12:10, 46). Only the circumcised could eat it (Exodus 12:48). Deuteronomy says it was to be sacrificed only 'at the place that YHWH your God will choose' (Deuteronomy 16:5-6).",
+      "meaning": "It is 'a memorial day' (Exodus 12:14). When children asked what the service meant, parents were to answer that it is 'the sacrifice of YHWH's Passover, for he passed over the houses of the sons of Israel in Egypt' (Exodus 12:26-27). The night is called 'a night of watching kept to YHWH' (Exodus 12:42).",
+      "jesusAndNT": "Jesus went up to Jerusalem for the Passover as a boy (Luke 2:41-42) and kept it with his disciples on the night he was betrayed (Luke 22:7-15). At that meal he gave the bread and the cup (see 'The Lord's Supper'). John notes that Jesus' legs were not broken, 'in order that the Scripture may be fulfilled: A bone of him will not be broken' (John 19:36; compare Exodus 12:46). Paul writes, 'Christ our Passover has been sacrificed' (1 Corinthians 5:7). Hebrews says that by faith Moses 'kept the Passover and the sprinkling of the blood' (Hebrews 11:28). John the Baptist's words 'Look, the lamb of God who takes away the sin of the world' (John 1:29) do not name the Passover, so this reference does not count them as a stated connection.",
+      "keyPassages": "Exodus 12:1-28, 43-49; Leviticus 23:5; Numbers 9:1-14; 28:16; Deuteronomy 16:1-7; Joshua 5:10-12; 2 Kings 23:21-23; 2 Chronicles 30; 35:1-19; Ezra 6:19-22; Matthew 26:17-19; Luke 22:7-20; John 19:14, 31-36; 1 Corinthians 5:7",
+      "refs": [
+        {
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 12,
+          "verse": 11,
+          "reference": "Exodus 12:11",
+          "quote": "And you shall eat it in haste. It is YHWH's Passover."
+        },
+        {
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 12,
+          "verse": 13,
+          "reference": "Exodus 12:13",
+          "quote": "when I see the blood, I will pass over you"
+        },
+        {
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 12,
+          "verse": 14,
+          "reference": "Exodus 12:14",
+          "quote": "This day shall be for you a memorial day, and you shall keep it as a feast to YHWH"
+        },
+        {
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 12,
+          "verse": 27,
+          "reference": "Exodus 12:27",
+          "quote": "It is the sacrifice of YHWH's Passover, for he passed over the houses of the sons of Israel in Egypt"
+        },
+        {
+          "book": "Leviticus",
+          "bookId": 3,
+          "chapter": 23,
+          "verse": 5,
+          "reference": "Leviticus 23:5",
+          "quote": "In the first month, on the fourteenth day of the month, at twilight, is YHWH's Passover."
+        },
+        {
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 12,
+          "verse": 46,
+          "reference": "Exodus 12:46",
+          "quote": "you shall not break any of its bones."
+        },
+        {
+          "book": "John",
+          "bookId": 43,
+          "chapter": 19,
+          "verse": 36,
+          "reference": "John 19:36",
+          "quote": "A bone of him will not be broken."
+        },
+        {
+          "book": "Luke",
+          "bookId": 42,
+          "chapter": 22,
+          "verse": 15,
+          "reference": "Luke 22:15",
+          "quote": "With desire I desired this the Passover to eat with you before the me to suffer;"
+        },
+        {
+          "book": "1 Corinthians",
+          "bookId": 46,
+          "chapter": 5,
+          "verse": 7,
+          "reference": "1 Corinthians 5:7",
+          "quote": "For indeed Christ our Passover has been sacrificed."
+        },
+        {
+          "book": "Hebrews",
+          "bookId": 58,
+          "chapter": 11,
+          "verse": 28,
+          "reference": "Hebrews 11:28",
+          "quote": "By faith he kept the Passover and the sprinkling of the blood"
+        }
+      ],
+      "debated": false,
+      "background": "In the Gospels the Passover and the Feast of Unleavened Bread are treated as one festival: 'the feast of the unleavened the one called Passover' (Luke 22:1). The timing of the Last Supper in John compared with Matthew, Mark, and Luke is discussed in the Gospel timeline.",
+      "verseCount": 73,
+      "countMethod": "Union of Old Testament verses with the Hebrew lemma pesach, verses whose Miller English says 'Passover', and New Testament verses with the Greek pascha. 46 Old Testament, 27 New Testament."
+    },
+    {
+      "id": "unleavened-bread",
+      "name": "The Feast of Unleavened Bread",
+      "group": "The annual appointed feasts",
+      "groupId": "annual",
+      "description": "Seven days, beginning the day after the Passover, when Israel ate unleavened bread and removed leaven from their houses. It is one of the three pilgrimage feasts.",
+      "names": [
+        {
+          "lang": "Hebrew",
+          "term": "חַג הַמַּצּוֹת",
+          "translit": "chag hammazzot",
+          "note": "'Feast of Unleavened Bread'; mazzot means unleavened bread"
+        },
+        {
+          "lang": "Greek",
+          "term": "τὰ ἄζυμα",
+          "translit": "ta azyma",
+          "note": "'The unleavened (bread)'"
+        }
+      ],
+      "when": "From the fifteenth to the twenty-first day of the first month (Leviticus 23:6; Exodus 12:18), in the month of Abib (Exodus 23:15).",
+      "whatWasDone": "For seven days Israel ate unleavened bread, and no leaven was to be found in their houses (Exodus 12:15, 19). The first and seventh days were holy assemblies with no ordinary work (Exodus 12:16), and offerings were presented each day (Leviticus 23:8; Numbers 28:17-25).",
+      "meaning": "It remembers the haste of the departure: the dough had no time to rise, 'because they were thrust out of Egypt and could not wait' (Exodus 12:39). Deuteronomy calls it 'the bread of affliction' and says it is eaten 'so that you may remember the day of your coming out of the land of Egypt all the days of your life' (Deuteronomy 16:3).",
+      "jesusAndNT": "The Gospels use 'the first day of Unleavened Bread' for the day the Passover was prepared (Matthew 26:17; Mark 14:12; Luke 22:7). Acts dates events by 'the days of Unleavened Bread' (Acts 12:3; 20:6). Paul uses leaven as a picture of sin: 'let us celebrate the feast, not with old leaven, nor with the leaven of malice and wickedness, but with the unleavened bread of sincerity and truth' (1 Corinthians 5:8).",
+      "keyPassages": "Exodus 12:15-20, 39; 13:3-10; 23:15; 34:18; Leviticus 23:6-8; Numbers 28:17-25; Deuteronomy 16:3-8; Ezra 6:22; Matthew 26:17; Acts 12:3; 20:6; 1 Corinthians 5:7-8",
+      "refs": [
+        {
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 12,
+          "verse": 15,
+          "reference": "Exodus 12:15",
+          "quote": "Seven days you shall eat unleavened bread. On the first day you shall remove leaven from your houses"
+        },
+        {
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 12,
+          "verse": 17,
+          "reference": "Exodus 12:17",
+          "quote": "You shall observe the Feast of Unleavened Bread, for on this very day I brought your hosts out of the land of Egypt."
+        },
+        {
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 12,
+          "verse": 39,
+          "reference": "Exodus 12:39",
+          "quote": "for it was not leavened, because they were thrust out of Egypt and could not wait"
+        },
+        {
+          "book": "Leviticus",
+          "bookId": 3,
+          "chapter": 23,
+          "verse": 6,
+          "reference": "Leviticus 23:6",
+          "quote": "on the fifteenth day of the same month is the Feast of Unleavened Bread to YHWH."
+        },
+        {
+          "book": "Deuteronomy",
+          "bookId": 5,
+          "chapter": 16,
+          "verse": 3,
+          "reference": "Deuteronomy 16:3",
+          "quote": "Seven days you shall eat unleavened bread with it, the bread of affliction, for in haste you came out of the land of Egypt"
+        },
+        {
+          "book": "Luke",
+          "bookId": 42,
+          "chapter": 22,
+          "verse": 1,
+          "reference": "Luke 22:1",
+          "quote": "And was drawing near the feast of the unleavened the one called Passover."
+        },
+        {
+          "book": "1 Corinthians",
+          "bookId": 46,
+          "chapter": 5,
+          "verse": 8,
+          "reference": "1 Corinthians 5:8",
+          "quote": "let us celebrate the feast, not with old leaven, nor with the leaven of malice and wickedness, but with the unleavened bread of sincerity and truth."
+        }
+      ],
+      "debated": false,
+      "background": "Passover and Unleavened Bread are closely joined in the law itself, since unleavened bread was eaten with the Passover meal (Exodus 12:8).",
+      "verseCount": 51,
+      "countMethod": "Verses whose Miller English says 'unleavened'. This includes verses about unleavened bread used in offerings and other meals, such as Genesis 19:3 and Leviticus 2:4. 42 Old Testament, 9 New Testament."
+    },
+    {
+      "id": "firstfruits",
+      "name": "Firstfruits (the wave sheaf)",
+      "group": "The annual appointed feasts",
+      "groupId": "annual",
+      "description": "The offering of the first sheaf of the harvest, waved before YHWH during the Feast of Unleavened Bread. It opened the harvest, and no new grain was eaten until it was brought.",
+      "names": [
+        {
+          "lang": "Hebrew",
+          "term": "רֵאשִׁית",
+          "translit": "reshit",
+          "note": "'First' or 'beginning'; 'the first of your harvest'"
+        },
+        {
+          "lang": "Hebrew",
+          "term": "בִּכּוּרִים",
+          "translit": "bikkurim",
+          "note": "'Firstfruits', used of the two loaves at the Feast of Weeks (Leviticus 23:17)"
+        },
+        {
+          "lang": "Greek",
+          "term": "ἀπαρχή",
+          "translit": "aparchē",
+          "note": "'Firstfruits'"
+        }
+      ],
+      "when": "'On the day after the Sabbath the priest shall wave it' (Leviticus 23:11), during the days of Unleavened Bread.",
+      "whatWasDone": "The people brought 'the sheaf of the first of your harvest to the priest', who waved it before YHWH, with a lamb, grain, and drink offerings (Leviticus 23:10-13). Until then they were not to eat bread, roasted grain, or fresh grain from the new harvest (Leviticus 23:14). From this day the fifty days to the Feast of Weeks were counted (Leviticus 23:15-16).",
+      "meaning": "The first of the harvest was given to God before the rest was used, acknowledging that the harvest came from him. Deuteronomy 26 describes a related offering of 'the first of all the fruit of the ground' brought in a basket with a confession of God's faithfulness (Deuteronomy 26:2-10).",
+      "jesusAndNT": "Paul calls the risen Christ 'the firstfruits of those who have fallen asleep' (1 Corinthians 15:20), and James says believers are 'a kind of firstfruits of his creatures' (James 1:18). Neither passage names the feast, but both use the language of firstfruits for what God does first and as a pledge of more.",
+      "keyPassages": "Leviticus 23:9-14; Exodus 23:19; Deuteronomy 26:1-11; 1 Corinthians 15:20-23; James 1:18",
+      "refs": [
+        {
+          "book": "Leviticus",
+          "bookId": 3,
+          "chapter": 23,
+          "verse": 10,
+          "reference": "Leviticus 23:10",
+          "quote": "you shall bring the sheaf of the first of your harvest to the priest."
+        },
+        {
+          "book": "Leviticus",
+          "bookId": 3,
+          "chapter": 23,
+          "verse": 11,
+          "reference": "Leviticus 23:11",
+          "quote": "On the day after the Sabbath the priest shall wave it."
+        },
+        {
+          "book": "Leviticus",
+          "bookId": 3,
+          "chapter": 23,
+          "verse": 14,
+          "reference": "Leviticus 23:14",
+          "quote": "you shall eat neither bread nor roasted grain nor fresh grain until this very day"
+        },
+        {
+          "book": "Deuteronomy",
+          "bookId": 5,
+          "chapter": 26,
+          "verse": 10,
+          "reference": "Deuteronomy 26:10",
+          "quote": "I have brought the first of the fruit of the ground that you, YHWH, have given me."
+        },
+        {
+          "book": "2 Kings",
+          "bookId": 12,
+          "chapter": 4,
+          "verse": 42,
+          "reference": "2 Kings 4:42",
+          "quote": "brought to the man of God bread of firstfruits, twenty loaves of barley and fresh grain in his sack."
+        },
+        {
+          "book": "1 Corinthians",
+          "bookId": 46,
+          "chapter": 15,
+          "verse": 20,
+          "reference": "1 Corinthians 15:20",
+          "quote": "But now Christ has been raised from the dead, the firstfruits of those who have fallen asleep."
+        },
+        {
+          "book": "James",
+          "bookId": 59,
+          "chapter": 1,
+          "verse": 18,
+          "reference": "James 1:18",
+          "quote": "so that we might be a kind of firstfruits of his creatures."
+        }
+      ],
+      "debated": true,
+      "background": "Which day is meant by 'the day after the Sabbath' was debated in later Jewish practice: some counted from the weekly Sabbath, others from the first holy day of Unleavened Bread. The text itself does not settle the question here.",
+      "verseCount": 42,
+      "countMethod": "Verses whose Miller English says 'firstfruits', 'first fruits', or 'first of your/the' harvest or fruit. This includes general firstfruits offerings and New Testament uses of 'firstfruits' as a picture. 27 Old Testament, 15 New Testament.",
+      "views": [
+        "'The day after the Sabbath' means the day after the weekly Sabbath falling during Unleavened Bread.",
+        "'The Sabbath' here means the first holy day of Unleavened Bread, so the sheaf was waved on the sixteenth of the first month."
+      ]
+    },
+    {
+      "id": "weeks",
+      "name": "The Feast of Weeks (Pentecost)",
+      "group": "The annual appointed feasts",
+      "groupId": "annual",
+      "description": "A one-day feast at the end of the wheat harvest, fifty days after the firstfruits sheaf. It is one of the three pilgrimage feasts. In the New Testament it is called Pentecost.",
+      "names": [
+        {
+          "lang": "Hebrew",
+          "term": "חַג שָׁבֻעוֹת",
+          "translit": "chag shavuot",
+          "note": "'Feast of Weeks'"
+        },
+        {
+          "lang": "Hebrew",
+          "term": "חַג הַקָּצִיר",
+          "translit": "chag haqqatsir",
+          "note": "'Feast of Harvest' (Exodus 23:16)"
+        },
+        {
+          "lang": "Hebrew",
+          "term": "יוֹם הַבִּכּוּרִים",
+          "translit": "yom habikkurim",
+          "note": "'Day of the firstfruits' (Numbers 28:26)"
+        },
+        {
+          "lang": "Greek",
+          "term": "πεντηκοστή",
+          "translit": "pentēkostē",
+          "note": "'Fiftieth', rendered 'Pentecost'"
+        }
+      ],
+      "when": "Fifty days counted 'from the day after the Sabbath, from the day you brought the sheaf of the wave offering' (Leviticus 23:15-16). Deuteronomy says to count seven weeks 'from the time the sickle is first put to the standing grain' (Deuteronomy 16:9).",
+      "whatWasDone": "A holy convocation with no ordinary work (Numbers 28:26). Two loaves baked with leaven were waved as firstfruits, with lambs, a bull, rams, a goat, and peace offerings (Leviticus 23:17-20). A freewill offering was given 'as YHWH your God blesses you' (Deuteronomy 16:10), and the whole household, with the Levite, sojourner, fatherless, and widow, was to rejoice (Deuteronomy 16:11). The harvest command to leave the edges of the field for the poor follows at once (Leviticus 23:22).",
+      "meaning": "It gives thanks for the wheat harvest, 'the firstfruits of wheat harvest' (Exodus 34:22), and Deuteronomy ties the rejoicing to remembering 'that you were a slave in Egypt' (Deuteronomy 16:12).",
+      "jesusAndNT": "On the day of Pentecost the disciples were all together when the Holy Spirit came (Acts 2:1). Paul planned his travel around it: he was 'hastening to be at Jerusalem, if possible, on the day of Pentecost' (Acts 20:16), and he stayed in Ephesus 'until Pentecost' (1 Corinthians 16:8). The text does not itself say that the Spirit came because it was Pentecost.",
+      "keyPassages": "Exodus 23:16; 34:22; Leviticus 23:15-22; Numbers 28:26-31; Deuteronomy 16:9-12; Acts 2:1; 20:16; 1 Corinthians 16:8",
+      "refs": [
+        {
+          "book": "Leviticus",
+          "bookId": 3,
+          "chapter": 23,
+          "verse": 16,
+          "reference": "Leviticus 23:16",
+          "quote": "You shall count fifty days to the day after the seventh Sabbath, and then you shall present a new grain offering to YHWH."
+        },
+        {
+          "book": "Leviticus",
+          "bookId": 3,
+          "chapter": 23,
+          "verse": 17,
+          "reference": "Leviticus 23:17",
+          "quote": "They shall be baked with leaven as firstfruits to YHWH."
+        },
+        {
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 34,
+          "verse": 22,
+          "reference": "Exodus 34:22",
+          "quote": "You shall observe the Feast of Weeks, the firstfruits of wheat harvest"
+        },
+        {
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 23,
+          "verse": 16,
+          "reference": "Exodus 23:16",
+          "quote": "You shall keep the Feast of Harvest, of the firstfruits of your labor"
+        },
+        {
+          "book": "Deuteronomy",
+          "bookId": 5,
+          "chapter": 16,
+          "verse": 11,
+          "reference": "Deuteronomy 16:11",
+          "quote": "And you shall rejoice before YHWH your God"
+        },
+        {
+          "book": "Acts",
+          "bookId": 44,
+          "chapter": 2,
+          "verse": 1,
+          "reference": "Acts 2:1",
+          "quote": "And when the day of Pentecost was being fulfilled, they were all together in one place."
+        },
+        {
+          "book": "Acts",
+          "bookId": 44,
+          "chapter": 20,
+          "verse": 16,
+          "reference": "Acts 20:16",
+          "quote": "for he was hastening to be at Jerusalem, if possible, on the day of Pentecost."
+        }
+      ],
+      "debated": false,
+      "background": "Later Jewish tradition connected the Feast of Weeks with the giving of the law at Sinai, but the Old Testament texts about the feast do not state this.",
+      "verseCount": 9,
+      "countMethod": "Verses whose Miller English says 'Feast of Weeks', 'Pentecost', or 'Feast of Harvest', plus New Testament verses with the Greek pentēkostē. 6 Old Testament, 3 New Testament."
+    },
+    {
+      "id": "trumpets",
+      "name": "The day of trumpet blasts",
+      "group": "The annual appointed feasts",
+      "groupId": "annual",
+      "description": "A day of solemn rest on the first day of the seventh month, marked by trumpet blasts. The law does not give it a festival name.",
+      "names": [
+        {
+          "lang": "Hebrew",
+          "term": "זִכְרוֹן תְּרוּעָה",
+          "translit": "zichron teruah",
+          "note": "'A memorial proclaimed with trumpet blasts' (Leviticus 23:24)"
+        },
+        {
+          "lang": "Hebrew",
+          "term": "יוֹם תְּרוּעָה",
+          "translit": "yom teruah",
+          "note": "'A day for you to blow the trumpets' (Numbers 29:1)"
+        },
+        {
+          "lang": "Hebrew",
+          "term": "תְּרוּעָה",
+          "translit": "teruah",
+          "note": "A shout or blast; also used of shouts of joy and alarms"
+        }
+      ],
+      "when": "'In the seventh month, on the first day of the month' (Leviticus 23:24). This is also a new moon, and Numbers 29:6 adds its offerings 'besides the burnt offering of the new moon'.",
+      "whatWasDone": "A solemn rest and holy convocation with no ordinary work, and a food offering to YHWH (Leviticus 23:24-25; Numbers 29:1-6). When Ezra read the law to the people on 'the first day of the seventh month' (Nehemiah 8:2), they were told, 'This day is holy to YHWH your God; do not mourn and do not weep' (Nehemiah 8:9).",
+      "meaning": "The text calls it 'a memorial' but does not explain what is to be remembered. It opens the seventh month, which also holds the Day of Atonement and the Feast of Booths.",
+      "jesusAndNT": "The New Testament does not mention this day.",
+      "keyPassages": "Leviticus 23:23-25; Numbers 29:1-6; Nehemiah 8:2-12",
+      "refs": [
+        {
+          "book": "Leviticus",
+          "bookId": 3,
+          "chapter": 23,
+          "verse": 24,
+          "reference": "Leviticus 23:24",
+          "quote": "In the seventh month, on the first day of the month, you shall have a solemn rest, a memorial proclaimed with trumpet blasts, a holy convocation."
+        },
+        {
+          "book": "Numbers",
+          "bookId": 4,
+          "chapter": 29,
+          "verse": 1,
+          "reference": "Numbers 29:1",
+          "quote": "It is a day for you to blow the trumpets,"
+        },
+        {
+          "book": "Numbers",
+          "bookId": 4,
+          "chapter": 29,
+          "verse": 6,
+          "reference": "Numbers 29:6",
+          "quote": "besides the burnt offering of the new moon"
+        },
+        {
+          "book": "Nehemiah",
+          "bookId": 16,
+          "chapter": 8,
+          "verse": 2,
+          "reference": "Nehemiah 8:2",
+          "quote": "on the first day of the seventh month."
+        },
+        {
+          "book": "Nehemiah",
+          "bookId": 16,
+          "chapter": 8,
+          "verse": 10,
+          "reference": "Nehemiah 8:10",
+          "quote": "for the joy of YHWH is your strength."
+        }
+      ],
+      "debated": false,
+      "background": "Later Jewish tradition made this day the New Year, Rosh Hashanah, but the Bible does not call it that. Exodus 12:2 makes the spring month the first month of the year.",
+      "verseCount": 2,
+      "countMethod": "The two verses that command the day: Leviticus 23:24 and Numbers 29:1. Other verses mention trumpets or the first day of the seventh month without clearly referring to this appointed day."
+    },
+    {
+      "id": "atonement",
+      "name": "The Day of Atonement",
+      "group": "The annual appointed feasts",
+      "groupId": "annual",
+      "description": "The yearly day on which atonement was made for the sanctuary, the priests, and the people, and Israel afflicted themselves and did no work.",
+      "names": [
+        {
+          "lang": "Hebrew",
+          "term": "יוֹם הַכִּפֻּרִים",
+          "translit": "yom hakkippurim",
+          "note": "'Day of Atonement'"
+        },
+        {
+          "lang": "Hebrew",
+          "term": "שַׁבַּת שַׁבָּתוֹן",
+          "translit": "shabbat shabbaton",
+          "note": "'A sabbath of solemn rest', said of this day (Leviticus 16:31; 23:32)"
+        }
+      ],
+      "when": "'In the seventh month, on the tenth day of the month' (Leviticus 16:29), kept 'from evening to evening' beginning on the ninth day at evening (Leviticus 23:32).",
+      "whatWasDone": "The high priest entered the holy place inside the veil with incense and the blood of a bull and a goat, sprinkling the mercy seat (Leviticus 16:12-15). He confessed Israel's sins over a live goat, which was sent away into the wilderness (Leviticus 16:21-22). The people afflicted themselves and did no work (Leviticus 16:29-31). In the jubilee year the trumpet was sounded on this day (Leviticus 25:9).",
+      "meaning": "'For on this day atonement shall be made for you to cleanse you. From all your sins you shall be clean before YHWH' (Leviticus 16:30). It was done 'once a year' (Leviticus 16:34).",
+      "jesusAndNT": "Hebrews recalls that the high priest went into the second part of the tent 'only once a year' (Hebrews 9:7), and contrasts this with Christ, who entered the holy places once for all. Acts 27:9 dates a voyage by saying 'the Fast was already over', which many readers take as the Day of Atonement, though the verse does not name it.",
+      "keyPassages": "Leviticus 16; 23:26-32; Numbers 29:7-11; Hebrews 9:7; Acts 27:9",
+      "refs": [
+        {
+          "book": "Leviticus",
+          "bookId": 3,
+          "chapter": 16,
+          "verse": 29,
+          "reference": "Leviticus 16:29",
+          "quote": "in the seventh month, on the tenth day of the month, you shall afflict yourselves and do no work"
+        },
+        {
+          "book": "Leviticus",
+          "bookId": 3,
+          "chapter": 16,
+          "verse": 30,
+          "reference": "Leviticus 16:30",
+          "quote": "For on this day atonement shall be made for you to cleanse you. From all your sins you shall be clean before YHWH."
+        },
+        {
+          "book": "Leviticus",
+          "bookId": 3,
+          "chapter": 23,
+          "verse": 27,
+          "reference": "Leviticus 23:27",
+          "quote": "Now on the tenth day of this seventh month is the Day of Atonement."
+        },
+        {
+          "book": "Leviticus",
+          "bookId": 3,
+          "chapter": 16,
+          "verse": 21,
+          "reference": "Leviticus 16:21",
+          "quote": "And Aaron shall lay both his hands on the head of the live goat and confess over it all the iniquities of the children of Israel"
+        },
+        {
+          "book": "Leviticus",
+          "bookId": 3,
+          "chapter": 23,
+          "verse": 32,
+          "reference": "Leviticus 23:32",
+          "quote": "from evening to evening, you shall keep your sabbath."
+        },
+        {
+          "book": "Leviticus",
+          "bookId": 3,
+          "chapter": 25,
+          "verse": 9,
+          "reference": "Leviticus 25:9",
+          "quote": "On the Day of Atonement you shall sound the trumpet throughout all your land."
+        },
+        {
+          "book": "Hebrews",
+          "bookId": 58,
+          "chapter": 9,
+          "verse": 7,
+          "reference": "Hebrews 9:7",
+          "quote": "but into the second only once a year the high priest alone, not without blood"
+        },
+        {
+          "book": "Acts",
+          "bookId": 44,
+          "chapter": 27,
+          "verse": 9,
+          "reference": "Acts 27:9",
+          "quote": "because even the Fast was already over, Paul advised them,"
+        }
+      ],
+      "debated": false,
+      "background": "In later Jewish practice this day is known as Yom Kippur. Leviticus 16 opens by referring to the death of Aaron's two sons, who had approached before YHWH (Leviticus 16:1)."
+    },
+    {
+      "id": "booths",
+      "name": "The Feast of Booths (Tabernacles)",
+      "group": "The annual appointed feasts",
+      "groupId": "annual",
+      "description": "A seven-day feast of rejoicing at the end of the harvest, when Israel lived in booths. It is one of the three pilgrimage feasts, and it is followed by an eighth-day assembly.",
+      "names": [
+        {
+          "lang": "Hebrew",
+          "term": "חַג הַסֻּכּוֹת",
+          "translit": "chag hassukkot",
+          "note": "'Feast of Booths'; sukkah means booth or shelter"
+        },
+        {
+          "lang": "Hebrew",
+          "term": "חַג הָאָסִף",
+          "translit": "chag ha'asif",
+          "note": "'Feast of Ingathering' (Exodus 23:16; 34:22)"
+        },
+        {
+          "lang": "Greek",
+          "term": "σκηνοπηγία",
+          "translit": "skēnopēgia",
+          "note": "'Tabernacles' (John 7:2)"
+        }
+      ],
+      "when": "'On the fifteenth day of this seventh month' (Leviticus 23:34), 'when you have gathered in from your threshing floor and from your winepress' (Deuteronomy 16:13).",
+      "whatWasDone": "Israel lived in booths for seven days (Leviticus 23:42) and took 'the fruit of splendid trees, branches of palm trees, boughs of leafy trees, and willows of the brook' to rejoice before YHWH (Leviticus 23:40). Many offerings were presented, beginning with thirteen bulls and decreasing by one each day (Numbers 29:12-34). Every seventh year, at Booths, the law was read before all Israel (Deuteronomy 31:10-11).",
+      "meaning": "The booths are a reminder: 'so that your generations may know that I made the children of Israel dwell in booths when I brought them out of the land of Egypt' (Leviticus 23:43). It is also a harvest feast of joy, 'so that you will be altogether joyful' (Deuteronomy 16:15).",
+      "jesusAndNT": "John 7 is set during the feast: 'the festival of the Jews, the Tabernacles, was near' (John 7:2). 'On the last day, the great one of the festival' Jesus called the thirsty to come to him and drink, which John explains as referring to the Spirit (John 7:37-39). Zechariah foresees the nations going up 'to keep the Feast of Booths' (Zechariah 14:16).",
+      "keyPassages": "Exodus 23:16; 34:22; Leviticus 23:33-43; Numbers 29:12-38; Deuteronomy 16:13-15; 31:10-13; Ezra 3:4; Nehemiah 8:13-18; Zechariah 14:16-19; John 7:2-39",
+      "refs": [
+        {
+          "book": "Leviticus",
+          "bookId": 3,
+          "chapter": 23,
+          "verse": 34,
+          "reference": "Leviticus 23:34",
+          "quote": "On the fifteenth day of this seventh month is the Feast of Booths for seven days to YHWH."
+        },
+        {
+          "book": "Leviticus",
+          "bookId": 3,
+          "chapter": 23,
+          "verse": 40,
+          "reference": "Leviticus 23:40",
+          "quote": "and you shall rejoice before YHWH your God for seven days."
+        },
+        {
+          "book": "Leviticus",
+          "bookId": 3,
+          "chapter": 23,
+          "verse": 42,
+          "reference": "Leviticus 23:42",
+          "quote": "You shall dwell in booths for seven days."
+        },
+        {
+          "book": "Leviticus",
+          "bookId": 3,
+          "chapter": 23,
+          "verse": 43,
+          "reference": "Leviticus 23:43",
+          "quote": "so that your generations may know that I made the children of Israel dwell in booths when I brought them out of the land of Egypt."
+        },
+        {
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 23,
+          "verse": 16,
+          "reference": "Exodus 23:16",
+          "quote": "You shall keep the Feast of Ingathering at the end of the year"
+        },
+        {
+          "book": "Deuteronomy",
+          "bookId": 5,
+          "chapter": 16,
+          "verse": 13,
+          "reference": "Deuteronomy 16:13",
+          "quote": "when you have gathered in from your threshing floor and from your winepress."
+        },
+        {
+          "book": "Deuteronomy",
+          "bookId": 5,
+          "chapter": 31,
+          "verse": 10,
+          "reference": "Deuteronomy 31:10",
+          "quote": "at the set time in the year of release, at the Feast of Booths,"
+        },
+        {
+          "book": "John",
+          "bookId": 43,
+          "chapter": 7,
+          "verse": 2,
+          "reference": "John 7:2",
+          "quote": "But the festival of the Jews, the Tabernacles, was near."
+        },
+        {
+          "book": "John",
+          "bookId": 43,
+          "chapter": 7,
+          "verse": 37,
+          "reference": "John 7:37",
+          "quote": "But on the last day, the great one of the festival, Jesus stood and cried out saying: If anyone thirsts let him come to me and let him drink."
+        },
+        {
+          "book": "Zechariah",
+          "bookId": 38,
+          "chapter": 14,
+          "verse": 16,
+          "reference": "Zechariah 14:16",
+          "quote": "shall go up year after year to worship the King, YHWH of hosts, and to keep the Feast of Booths."
+        }
+      ],
+      "debated": false,
+      "background": "Later Jewish practice added ceremonies such as a water-pouring and lighting in the temple during this feast. John does not mention them, so this reference does not use them to explain John 7:37.",
+      "verseCount": 22,
+      "countMethod": "Verses whose Miller English says 'booths' in the sense of the feast, 'Tabernacles', or 'Feast of Ingathering', plus John 7:2. 21 Old Testament, 1 New Testament."
+    },
+    {
+      "id": "eighth-day",
+      "name": "The eighth-day assembly",
+      "group": "The annual appointed feasts",
+      "groupId": "annual",
+      "description": "A holy convocation on the day after the seven days of Booths, called 'a solemn assembly'.",
+      "names": [
+        {
+          "lang": "Hebrew",
+          "term": "עֲצֶרֶת",
+          "translit": "atseret",
+          "note": "'Solemn assembly'; also used of the seventh day of Unleavened Bread (Deuteronomy 16:8)"
+        }
+      ],
+      "when": "The eighth day, after the seven days of Booths that began on the fifteenth of the seventh month (Leviticus 23:36).",
+      "whatWasDone": "A holy convocation with no ordinary work and a food offering (Leviticus 23:36). The offerings were one bull, one ram, and seven lambs (Numbers 29:35-36), far fewer than on the days of the feast itself.",
+      "meaning": "The text does not explain the day beyond calling it a solemn assembly and a solemn rest (Leviticus 23:39). It closes the feast season of the seventh month.",
+      "jesusAndNT": "John speaks of 'the last day, the great one of the festival' at Tabernacles (John 7:37). The text does not say whether this means the seventh day or the eighth-day assembly.",
+      "keyPassages": "Leviticus 23:36, 39; Numbers 29:35-38; Nehemiah 8:18; 2 Chronicles 7:9; John 7:37",
+      "refs": [
+        {
+          "book": "Leviticus",
+          "bookId": 3,
+          "chapter": 23,
+          "verse": 36,
+          "reference": "Leviticus 23:36",
+          "quote": "On the eighth day there shall be a holy convocation for you, and you shall present a food offering to YHWH. It is a solemn assembly."
+        },
+        {
+          "book": "Leviticus",
+          "bookId": 3,
+          "chapter": 23,
+          "verse": 39,
+          "reference": "Leviticus 23:39",
+          "quote": "On the first day is a solemn rest, and on the eighth day is a solemn rest."
+        },
+        {
+          "book": "Numbers",
+          "bookId": 4,
+          "chapter": 29,
+          "verse": 35,
+          "reference": "Numbers 29:35",
+          "quote": "On the eighth day you shall have a solemn assembly. You shall not do any ordinary work,"
+        },
+        {
+          "book": "Nehemiah",
+          "bookId": 16,
+          "chapter": 8,
+          "verse": 18,
+          "reference": "Nehemiah 8:18",
+          "quote": "they made the feast seven days, and on the eighth day there was a solemn assembly according to the ordinance."
+        },
+        {
+          "book": "2 Chronicles",
+          "bookId": 14,
+          "chapter": 7,
+          "verse": 9,
+          "reference": "2 Chronicles 7:9",
+          "quote": "And on the eighth day they made a solemn assembly, for they made the dedication of the altar seven days and the feast seven days."
+        },
+        {
+          "book": "John",
+          "bookId": 43,
+          "chapter": 7,
+          "verse": 37,
+          "reference": "John 7:37",
+          "quote": "But on the last day, the great one of the festival, Jesus stood and cried out"
+        }
+      ],
+      "debated": true,
+      "background": "In later Jewish practice the eighth day is kept as a separate festival, Shemini Atzeret.",
+      "views": [
+        "'The last day, the great one of the festival' is the seventh day of Booths.",
+        "It is the eighth-day assembly that follows Booths."
+      ]
+    },
+    {
+      "id": "sabbath-year",
+      "name": "The Sabbath year (the seventh year of release)",
+      "group": "Sabbatical years and cycles",
+      "groupId": "cycles",
+      "description": "Every seventh year the land was to rest, and debts were to be released. It applies the Sabbath pattern to years.",
+      "names": [
+        {
+          "lang": "Hebrew",
+          "term": "שַׁבַּת שַׁבָּתוֹן",
+          "translit": "shabbat shabbaton",
+          "note": "'A sabbath of solemn rest', said of the land (Leviticus 25:4)"
+        },
+        {
+          "lang": "Hebrew",
+          "term": "שְׁמִטָּה",
+          "translit": "shemittah",
+          "note": "'Release' (Deuteronomy 15:1-2)"
+        }
+      ],
+      "when": "Every seventh year (Exodus 23:10-11; Leviticus 25:4). The law was read at the Feast of Booths 'in the year of release' (Deuteronomy 31:10).",
+      "whatWasDone": "Fields and vineyards were not sown or pruned, and what grew of itself was not harvested as usual (Leviticus 25:4-5). What the land produced was food for the household, servants, hired workers, sojourners, livestock, and wild animals (Leviticus 25:6-7). Creditors released what they had lent to fellow Israelites (Deuteronomy 15:1-2). After returning from exile, the people pledged to 'forgo the seventh year and every debt of every hand' (Nehemiah 10:31).",
+      "meaning": "The land keeps 'a sabbath to YHWH' (Leviticus 25:2, 4), and the rest provides for the poor (Exodus 23:11). God promised a blessing in the sixth year to carry the people through (Leviticus 25:20-22). Chronicles says the land lay desolate 'until the land had enjoyed its sabbaths' (2 Chronicles 36:21), linking the exile to the neglected sabbath years (compare Leviticus 26:34-35).",
+      "jesusAndNT": "The New Testament does not mention the sabbath year.",
+      "keyPassages": "Exodus 23:10-11; Leviticus 25:1-7, 20-22; 26:34-35; Deuteronomy 15:1-11; 31:10-13; Nehemiah 10:31; 2 Chronicles 36:21",
+      "refs": [
+        {
+          "book": "Leviticus",
+          "bookId": 3,
+          "chapter": 25,
+          "verse": 4,
+          "reference": "Leviticus 25:4",
+          "quote": "But in the seventh year there shall be a sabbath of solemn rest for the land, a sabbath to YHWH."
+        },
+        {
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 23,
+          "verse": 11,
+          "reference": "Exodus 23:11",
+          "quote": "but the seventh year you shall let it rest and lie fallow, that the poor of your people may eat"
+        },
+        {
+          "book": "Leviticus",
+          "bookId": 3,
+          "chapter": 25,
+          "verse": 6,
+          "reference": "Leviticus 25:6",
+          "quote": "And the sabbath of the land shall be food for you"
+        },
+        {
+          "book": "Deuteronomy",
+          "bookId": 5,
+          "chapter": 15,
+          "verse": 1,
+          "reference": "Deuteronomy 15:1",
+          "quote": "At the end of every seven years you shall grant a release."
+        },
+        {
+          "book": "Deuteronomy",
+          "bookId": 5,
+          "chapter": 31,
+          "verse": 10,
+          "reference": "Deuteronomy 31:10",
+          "quote": "At the end of every seven years, at the set time in the year of release, at the Feast of Booths,"
+        },
+        {
+          "book": "Nehemiah",
+          "bookId": 16,
+          "chapter": 10,
+          "verse": 31,
+          "reference": "Nehemiah 10:31",
+          "quote": "and we will forgo the seventh year and every debt of every hand."
+        },
+        {
+          "book": "2 Chronicles",
+          "bookId": 14,
+          "chapter": 36,
+          "verse": 21,
+          "reference": "2 Chronicles 36:21",
+          "quote": "until the land had enjoyed its sabbaths. All the days of its desolation it kept sabbath, to fulfill seventy years."
+        }
+      ],
+      "debated": false,
+      "background": "Deuteronomy 15:12 also sets free a Hebrew servant 'in the seventh year', but that is counted from the start of each person's service, not necessarily the same year as the land's sabbath."
+    },
+    {
+      "id": "jubilee",
+      "name": "The Jubilee",
+      "group": "Sabbatical years and cycles",
+      "groupId": "cycles",
+      "description": "The fiftieth year, after seven sabbaths of years, when liberty was proclaimed, land returned to its families, and Israelite servants went free.",
+      "names": [
+        {
+          "lang": "Hebrew",
+          "term": "יוֹבֵל",
+          "translit": "yovel",
+          "note": "'Jubilee'; the same word is used for the ram's horn in Exodus 19:13 and Joshua 6"
+        }
+      ],
+      "when": "'Seven sabbaths of years, seven times seven years', and then the trumpet on 'the tenth day of the seventh month', the Day of Atonement (Leviticus 25:8-9), announcing the fiftieth year (Leviticus 25:10-11).",
+      "whatWasDone": "Liberty was proclaimed 'throughout the land to all its inhabitants' (Leviticus 25:10). Each person returned to his property and clan (Leviticus 25:10, 13). The land was not sown (Leviticus 25:11). Land was priced by the number of crops remaining until the jubilee (Leviticus 25:15-16), and an Israelite who had sold himself as a servant went free with his children (Leviticus 25:40, 54).",
+      "meaning": "It kept family land within the family line and limited lasting poverty and servitude among Israelites, 'for the children of Israel are servants to me' (Leviticus 25:55). The land ultimately belonged to God.",
+      "jesusAndNT": "The New Testament does not mention the jubilee by name. When Jesus read in the synagogue at Nazareth, he read Isaiah's words about announcing 'release to the captives' and 'the acceptable year of the Lord' (Luke 4:18-19), but the text does not call this the jubilee.",
+      "keyPassages": "Leviticus 25:8-55; 27:17-24; Numbers 36:4",
+      "refs": [
+        {
+          "book": "Leviticus",
+          "bookId": 3,
+          "chapter": 25,
+          "verse": 8,
+          "reference": "Leviticus 25:8",
+          "quote": "And you shall count for yourself seven sabbaths of years, seven times seven years"
+        },
+        {
+          "book": "Leviticus",
+          "bookId": 3,
+          "chapter": 25,
+          "verse": 9,
+          "reference": "Leviticus 25:9",
+          "quote": "Then you shall sound the loud trumpet on the tenth day of the seventh month."
+        },
+        {
+          "book": "Leviticus",
+          "bookId": 3,
+          "chapter": 25,
+          "verse": 10,
+          "reference": "Leviticus 25:10",
+          "quote": "And you shall consecrate the fiftieth year and proclaim liberty throughout the land to all its inhabitants."
+        },
+        {
+          "book": "Leviticus",
+          "bookId": 3,
+          "chapter": 25,
+          "verse": 13,
+          "reference": "Leviticus 25:13",
+          "quote": "In this year of jubilee each of you shall return to his property."
+        },
+        {
+          "book": "Leviticus",
+          "bookId": 3,
+          "chapter": 25,
+          "verse": 55,
+          "reference": "Leviticus 25:55",
+          "quote": "For the children of Israel are servants to me."
+        },
+        {
+          "book": "Numbers",
+          "bookId": 4,
+          "chapter": 36,
+          "verse": 4,
+          "reference": "Numbers 36:4",
+          "quote": "And when the jubilee of the people of Israel comes"
+        }
+      ],
+      "debated": false,
+      "background": "The Bible never records a jubilee being kept. Numbers 36:4 mentions the jubilee of the people of Israel as a known point in the calendar.",
+      "verseCount": 19,
+      "countMethod": "Verses whose Miller English says 'jubilee'. 19 Old Testament, 0 New Testament."
+    },
+    {
+      "id": "purim",
+      "name": "Purim",
+      "group": "Feasts added later in Israel's history",
+      "groupId": "later",
+      "description": "A yearly feast of joy and feasting remembering how the Jews of the Persian Empire were delivered from Haman's plan to destroy them.",
+      "names": [
+        {
+          "lang": "Hebrew",
+          "term": "פּוּרִים",
+          "translit": "purim",
+          "note": "Named 'on account of the name of the Pur', the lot (Esther 9:26)"
+        },
+        {
+          "lang": "Hebrew",
+          "term": "פּוּר",
+          "translit": "pur",
+          "note": "'Pur, that is the lot' (Esther 3:7)"
+        }
+      ],
+      "when": "The fourteenth and fifteenth days of the twelfth month, Adar (Esther 9:21). The Jews outside Shushan rested on the fourteenth, and those in Shushan on the fifteenth (Esther 9:17-19).",
+      "whatWasDone": "Days of 'banquet and joy and of sending portions, a man to his neighbor, and gifts to the poor' (Esther 9:22). The days were to be 'remembered and done in every generation' (Esther 9:28). The letter also mentions 'the matters of the fasts and their cry' (Esther 9:31).",
+      "meaning": "It remembers the month 'that was turned for them from sorrow to joy and from mourning to a good day' (Esther 9:22), after Haman 'cast Pur, that is the lot, to confuse them and to destroy them' (Esther 9:24).",
+      "jesusAndNT": "The New Testament does not mention Purim.",
+      "keyPassages": "Esther 3:7; 8:15-17; 9:17-32",
+      "refs": [
+        {
+          "book": "Esther",
+          "bookId": 17,
+          "chapter": 3,
+          "verse": 7,
+          "reference": "Esther 3:7",
+          "quote": "he cast pur, that is the lot, before Haman from day to day and from month to month, the twelfth, which is the month Adar."
+        },
+        {
+          "book": "Esther",
+          "bookId": 17,
+          "chapter": 9,
+          "verse": 17,
+          "reference": "Esther 9:17",
+          "quote": "and they had rest on the fourteenth in it, and they made it a day of banquet and joy."
+        },
+        {
+          "book": "Esther",
+          "bookId": 17,
+          "chapter": 9,
+          "verse": 22,
+          "reference": "Esther 9:22",
+          "quote": "the month that was turned for them from sorrow to joy and from mourning to a good day"
+        },
+        {
+          "book": "Esther",
+          "bookId": 17,
+          "chapter": 9,
+          "verse": 26,
+          "reference": "Esther 9:26",
+          "quote": "Therefore they called these days Purim, on account of the name of the Pur."
+        },
+        {
+          "book": "Esther",
+          "bookId": 17,
+          "chapter": 9,
+          "verse": 28,
+          "reference": "Esther 9:28",
+          "quote": "And these days of the Purim shall not pass from the midst of the Jews"
+        },
+        {
+          "book": "Esther",
+          "bookId": 17,
+          "chapter": 9,
+          "verse": 31,
+          "reference": "Esther 9:31",
+          "quote": "the matters of the fasts and their cry."
+        }
+      ],
+      "debated": false,
+      "background": "The book of Esther never names God, yet it records the deliverance that Purim celebrates. Purim is not one of the appointed times of Leviticus 23; it was established by the Jews themselves through Mordecai and Esther (Esther 9:20-32).",
+      "verseCount": 5,
+      "countMethod": "Verses whose Miller English says 'Purim': Esther 9:26, 28, 29, 31, 32."
+    },
+    {
+      "id": "dedication-feast",
+      "name": "The Feast of Dedication (John 10:22)",
+      "group": "Feasts added later in Israel's history",
+      "groupId": "later",
+      "description": "A feast in Jerusalem in winter, mentioned once in the New Testament, when Jesus was walking in the temple.",
+      "names": [
+        {
+          "lang": "Greek",
+          "term": "τὰ ἐγκαίνια",
+          "translit": "ta enkainia",
+          "note": "'The dedication' (John 10:22)"
+        },
+        {
+          "lang": "Hebrew",
+          "term": "חֲנֻכָּה",
+          "translit": "chanukkah",
+          "note": "'Dedication', used in the Old Testament for the dedication of the altar (Numbers 7:10) and of the wall (Nehemiah 12:27)"
+        }
+      ],
+      "when": "'It was winter' (John 10:22). The text gives no month or day.",
+      "whatWasDone": "The text does not describe what was done at the feast. It says only that Jesus was walking in the temple in Solomon's portico when the Jews gathered around him and asked if he was the Christ (John 10:23-24).",
+      "meaning": "John does not explain the feast.",
+      "jesusAndNT": "This is the only mention. John uses the setting to place the exchange about Jesus' works and his oneness with the Father (John 10:25-38).",
+      "keyPassages": "John 10:22-39",
+      "refs": [
+        {
+          "book": "John",
+          "bookId": 43,
+          "chapter": 10,
+          "verse": 22,
+          "reference": "John 10:22",
+          "quote": "Then the dedication occurred in Jerusalem; it was winter,"
+        },
+        {
+          "book": "John",
+          "bookId": 43,
+          "chapter": 10,
+          "verse": 23,
+          "reference": "John 10:23",
+          "quote": "and Jesus was walking in the temple in the portico of Solomon."
+        }
+      ],
+      "debated": false,
+      "background": "This feast is commonly identified with Hanukkah, which remembers the rededication of the temple in 164 BC after its desecration under Antiochus IV, told in 1 Maccabees 4, a book outside the 66 books of this Bible. John does not name that event."
+    },
+    {
+      "id": "second-passover",
+      "name": "The second Passover (the delayed Passover)",
+      "group": "Notable observances and dedications in Israel's history",
+      "groupId": "history",
+      "description": "A provision allowing those who were unclean through contact with a dead person, or away on a journey, to keep the Passover one month later.",
+      "names": [
+        {
+          "lang": "Hebrew",
+          "term": "פֶּסַח",
+          "translit": "pesach",
+          "note": "The same word as Passover; the text calls it keeping the Passover in the second month"
+        }
+      ],
+      "when": "'In the second month on the fourteenth day at twilight' (Numbers 9:11).",
+      "whatWasDone": "It was kept like the regular Passover, 'with unleavened bread and bitter herbs', leaving none until morning and breaking no bones (Numbers 9:11-12). Anyone clean and not on a journey who failed to keep the Passover at its appointed time was to be cut off (Numbers 9:13).",
+      "meaning": "It arose from a real case: men unclean from touching a dead body asked, 'Why are we kept from bringing YHWH's offering at its appointed time' (Numbers 9:7). Moses waited to hear what YHWH would command (Numbers 9:8), and the answer made room for them without making the Passover optional.",
+      "jesusAndNT": "The New Testament does not mention the second Passover.",
+      "keyPassages": "Numbers 9:6-13",
+      "refs": [
+        {
+          "book": "Numbers",
+          "bookId": 4,
+          "chapter": 9,
+          "verse": 6,
+          "reference": "Numbers 9:6",
+          "quote": "And there were certain men who were unclean through contact with a dead person, so that they could not keep the Passover on that day"
+        },
+        {
+          "book": "Numbers",
+          "bookId": 4,
+          "chapter": 9,
+          "verse": 10,
+          "reference": "Numbers 9:10",
+          "quote": "is unclean through contact with a dead person or is on a long journey, he shall still keep the Passover to YHWH."
+        },
+        {
+          "book": "Numbers",
+          "bookId": 4,
+          "chapter": 9,
+          "verse": 11,
+          "reference": "Numbers 9:11",
+          "quote": "In the second month on the fourteenth day at twilight they shall keep it. They shall eat it with unleavened bread and bitter herbs."
+        },
+        {
+          "book": "Numbers",
+          "bookId": 4,
+          "chapter": 9,
+          "verse": 13,
+          "reference": "Numbers 9:13",
+          "quote": "because he did not bring YHWH's offering at its appointed time"
+        }
+      ],
+      "debated": false,
+      "background": "Hezekiah's Passover was also kept in the second month, but for different reasons (see the entry on Hezekiah's Passover)."
+    },
+    {
+      "id": "gilgal-passover",
+      "name": "The Passover at Gilgal",
+      "group": "Notable observances and dedications in Israel's history",
+      "groupId": "history",
+      "description": "The first Passover kept in the land, on the plains of Jericho, after Israel crossed the Jordan.",
+      "names": [],
+      "when": "'On the fourteenth day of the month in the evening' (Joshua 5:10).",
+      "whatWasDone": "Israel kept the Passover at Gilgal, and 'they ate of the produce of the land on the day after the Passover, unleavened bread and roasted grain' (Joshua 5:11). The manna stopped the next day (Joshua 5:12).",
+      "meaning": "It marks the move from the wilderness to the land: the food of the wilderness ended as Israel began to eat 'the yield of the land of Canaan' (Joshua 5:12).",
+      "jesusAndNT": "The New Testament does not mention this Passover.",
+      "keyPassages": "Joshua 5:10-12; Numbers 9:1-5",
+      "refs": [
+        {
+          "book": "Joshua",
+          "bookId": 6,
+          "chapter": 5,
+          "verse": 10,
+          "reference": "Joshua 5:10",
+          "quote": "And the children of Israel camped at Gilgal and kept the Passover on the fourteenth day of the month in the evening, in the plains of Jericho."
+        },
+        {
+          "book": "Joshua",
+          "bookId": 6,
+          "chapter": 5,
+          "verse": 11,
+          "reference": "Joshua 5:11",
+          "quote": "And they ate of the produce of the land on the day after the Passover, unleavened bread and roasted grain, on that very day."
+        },
+        {
+          "book": "Joshua",
+          "bookId": 6,
+          "chapter": 5,
+          "verse": 12,
+          "reference": "Joshua 5:12",
+          "quote": "And the manna ceased on the next day when they ate of the produce of the land"
+        },
+        {
+          "book": "Numbers",
+          "bookId": 4,
+          "chapter": 9,
+          "verse": 5,
+          "reference": "Numbers 9:5",
+          "quote": "And they kept the Passover in the first month, on the fourteenth day of the month, at twilight, in the wilderness of Sinai"
+        }
+      ],
+      "debated": false,
+      "background": "Numbers 9:1-5 records an earlier Passover kept 'in the wilderness of Sinai' in the second year after the exodus."
+    },
+    {
+      "id": "hezekiah-passover",
+      "name": "Hezekiah's Passover",
+      "group": "Notable observances and dedications in Israel's history",
+      "groupId": "history",
+      "description": "A great Passover in Jerusalem to which Hezekiah invited all Israel and Judah, including the northern tribes, kept in the second month and extended by another seven days.",
+      "names": [],
+      "when": "'In the second month' (2 Chronicles 30:2), because the priests had not consecrated themselves in sufficient number and the people had not assembled in time (2 Chronicles 30:3).",
+      "whatWasDone": "Letters went out 'from Beer-sheba to Dan' (2 Chronicles 30:5); many in the north laughed, but some came (2 Chronicles 30:10-11). The Passover lambs were slaughtered on the fourteenth of the second month, with Levites slaughtering for those who were not clean (2 Chronicles 30:15-17). Hezekiah prayed for those who ate without being purified, and 'YHWH heard Hezekiah and healed the people' (2 Chronicles 30:18-20). The assembly kept another seven days (2 Chronicles 30:23).",
+      "meaning": "It was part of Hezekiah's return to YHWH after the unfaithfulness of his father Ahaz, and a call to the northern tribes to return (2 Chronicles 30:6-9). 'There was great joy in Jerusalem, for since the days of Solomon the son of David king of Israel there had not been the like in Jerusalem' (2 Chronicles 30:26).",
+      "jesusAndNT": "The New Testament does not mention it.",
+      "keyPassages": "2 Chronicles 30",
+      "refs": [
+        {
+          "book": "2 Chronicles",
+          "bookId": 14,
+          "chapter": 30,
+          "verse": 1,
+          "reference": "2 Chronicles 30:1",
+          "quote": "that they should come to the house of YHWH in Jerusalem to keep the Passover to YHWH, the God of Israel."
+        },
+        {
+          "book": "2 Chronicles",
+          "bookId": 14,
+          "chapter": 30,
+          "verse": 2,
+          "reference": "2 Chronicles 30:2",
+          "quote": "took counsel to keep the Passover in the second month."
+        },
+        {
+          "book": "2 Chronicles",
+          "bookId": 14,
+          "chapter": 30,
+          "verse": 3,
+          "reference": "2 Chronicles 30:3",
+          "quote": "because the priests had not consecrated themselves in sufficient number, and the people had not assembled in Jerusalem."
+        },
+        {
+          "book": "2 Chronicles",
+          "bookId": 14,
+          "chapter": 30,
+          "verse": 18,
+          "reference": "2 Chronicles 30:18",
+          "quote": "yet they ate the Passover contrary to what was written. But Hezekiah prayed for them"
+        },
+        {
+          "book": "2 Chronicles",
+          "bookId": 14,
+          "chapter": 30,
+          "verse": 20,
+          "reference": "2 Chronicles 30:20",
+          "quote": "And YHWH heard Hezekiah and healed the people."
+        },
+        {
+          "book": "2 Chronicles",
+          "bookId": 14,
+          "chapter": 30,
+          "verse": 23,
+          "reference": "2 Chronicles 30:23",
+          "quote": "And the whole assembly took counsel to keep another seven days, and they kept seven days with gladness."
+        },
+        {
+          "book": "2 Chronicles",
+          "bookId": 14,
+          "chapter": 30,
+          "verse": 26,
+          "reference": "2 Chronicles 30:26",
+          "quote": "for since the days of Solomon the son of David king of Israel there had not been the like in Jerusalem."
+        }
+      ],
+      "debated": false,
+      "background": "The delay to the second month follows the kind of provision made in Numbers 9, though here the reasons were the readiness of the priests and the gathering of the people."
+    },
+    {
+      "id": "josiah-passover",
+      "name": "Josiah's Passover",
+      "group": "Notable observances and dedications in Israel's history",
+      "groupId": "history",
+      "description": "The Passover Josiah commanded after the book of the covenant was found in the temple, remembered as unlike any before it.",
+      "names": [],
+      "when": "'On the fourteenth of the first month' (2 Chronicles 35:1), 'in the eighteenth year of King Josiah' (2 Kings 23:23).",
+      "whatWasDone": "Josiah told the Levites to put the ark in the temple and to prepare for their brothers (2 Chronicles 35:3-6). He gave thirty thousand lambs and kids and three thousand cattle from his own property (2 Chronicles 35:7). The Levites roasted the Passover with fire 'according to the ordinance' (2 Chronicles 35:13), and the people kept Unleavened Bread for seven days (2 Chronicles 35:17).",
+      "meaning": "It was kept 'as it is written on this book of the covenant' (2 Kings 23:21). 'Such a Passover had not been made from the days of the judges who judged Israel' (2 Kings 23:22), and Chronicles says 'there was no Passover like it kept in Israel from the days of Samuel the prophet' (2 Chronicles 35:18).",
+      "jesusAndNT": "The New Testament does not mention it.",
+      "keyPassages": "2 Kings 23:21-23; 2 Chronicles 35:1-19",
+      "refs": [
+        {
+          "book": "2 Kings",
+          "bookId": 12,
+          "chapter": 23,
+          "verse": 21,
+          "reference": "2 Kings 23:21",
+          "quote": "Make the Passover to YHWH your God as it is written on this book of the covenant."
+        },
+        {
+          "book": "2 Kings",
+          "bookId": 12,
+          "chapter": 23,
+          "verse": 22,
+          "reference": "2 Kings 23:22",
+          "quote": "For such a Passover had not been made from the days of the judges who judged Israel"
+        },
+        {
+          "book": "2 Chronicles",
+          "bookId": 14,
+          "chapter": 35,
+          "verse": 1,
+          "reference": "2 Chronicles 35:1",
+          "quote": "And Josiah kept a Passover to YHWH in Jerusalem, and they slaughtered the Passover on the fourteenth of the first month."
+        },
+        {
+          "book": "2 Chronicles",
+          "bookId": 14,
+          "chapter": 35,
+          "verse": 7,
+          "reference": "2 Chronicles 35:7",
+          "quote": "to the number of thirty thousand, and three thousand cattle; these were from the property of the king."
+        },
+        {
+          "book": "2 Chronicles",
+          "bookId": 14,
+          "chapter": 35,
+          "verse": 18,
+          "reference": "2 Chronicles 35:18",
+          "quote": "And there was no Passover like it kept in Israel from the days of Samuel the prophet"
+        }
+      ],
+      "debated": false,
+      "background": "It came after Josiah's reforms, which removed idols and high places (2 Kings 23:4-20)."
+    },
+    {
+      "id": "return-passover",
+      "name": "The Passover of the returned exiles",
+      "group": "Notable observances and dedications in Israel's history",
+      "groupId": "history",
+      "description": "The Passover kept by those who returned from exile, soon after the second temple was finished.",
+      "names": [],
+      "when": "'On the fourteenth day of the first month' (Ezra 6:19), after the temple was finished 'on the third day of the month Adar' (Ezra 6:15).",
+      "whatWasDone": "The priests and Levites purified themselves and slaughtered the Passover for all the returned exiles (Ezra 6:20). Those who had separated themselves from the impurity of the nations joined in eating it (Ezra 6:21). They kept Unleavened Bread seven days with joy (Ezra 6:22).",
+      "meaning": "It celebrated God's goodness to the returned community: 'the Lord had made them joyful and had turned the heart of the king of Assyria toward them to strengthen their hands in the work of the house of God' (Ezra 6:22).",
+      "jesusAndNT": "The New Testament does not mention it.",
+      "keyPassages": "Ezra 6:15-22",
+      "refs": [
+        {
+          "book": "Ezra",
+          "bookId": 15,
+          "chapter": 6,
+          "verse": 19,
+          "reference": "Ezra 6:19",
+          "quote": "And the sons of the exile kept the Passover on the fourteenth day of the first month."
+        },
+        {
+          "book": "Ezra",
+          "bookId": 15,
+          "chapter": 6,
+          "verse": 20,
+          "reference": "Ezra 6:20",
+          "quote": "For the priests and the Levites had purified themselves together; all of them were clean."
+        },
+        {
+          "book": "Ezra",
+          "bookId": 15,
+          "chapter": 6,
+          "verse": 21,
+          "reference": "Ezra 6:21",
+          "quote": "and everyone who had separated himself from the impurity of the nations of the land to them, to seek YHWH, the God of Israel."
+        },
+        {
+          "book": "Ezra",
+          "bookId": 15,
+          "chapter": 6,
+          "verse": 22,
+          "reference": "Ezra 6:22",
+          "quote": "And they kept the Feast of Unleavened Bread seven days with joy"
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "ezra-booths",
+      "name": "The reading of the law and Booths in Ezra and Nehemiah's day",
+      "group": "Notable observances and dedications in Israel's history",
+      "groupId": "history",
+      "description": "The gathering on the first day of the seventh month when Ezra read the law, followed by a Feast of Booths that the text says had not been kept this way since the days of Joshua.",
+      "names": [],
+      "when": "'On the first day of the seventh month' (Nehemiah 8:2); the feast followed in the same month (Nehemiah 8:14).",
+      "whatWasDone": "Ezra read the law from morning until midday, and the Levites explained it (Nehemiah 8:3-8). The people wept, but were told to rejoice, eat, and send portions (Nehemiah 8:9-12). Finding the command about booths, they built booths on their roofs, in courts, and in the squares (Nehemiah 8:14-16). The law was read every day of the feast, and the eighth day was a solemn assembly (Nehemiah 8:18). On the twenty-fourth day the people gathered to fast and confess (Nehemiah 9:1).",
+      "meaning": "'For the sons of Israel had not done so from the days of Joshua the son of Nun until that day, and there was very great rejoicing' (Nehemiah 8:17). Earlier, the returned exiles had kept Booths soon after rebuilding the altar (Ezra 3:4).",
+      "jesusAndNT": "The New Testament does not mention it.",
+      "keyPassages": "Nehemiah 8; 9:1-3; Ezra 3:1-6",
+      "refs": [
+        {
+          "book": "Nehemiah",
+          "bookId": 16,
+          "chapter": 8,
+          "verse": 2,
+          "reference": "Nehemiah 8:2",
+          "quote": "on the first day of the seventh month."
+        },
+        {
+          "book": "Nehemiah",
+          "bookId": 16,
+          "chapter": 8,
+          "verse": 10,
+          "reference": "Nehemiah 8:10",
+          "quote": "for the joy of YHWH is your strength."
+        },
+        {
+          "book": "Nehemiah",
+          "bookId": 16,
+          "chapter": 8,
+          "verse": 14,
+          "reference": "Nehemiah 8:14",
+          "quote": "that the sons of Israel should dwell in booths in the feast in the seventh month."
+        },
+        {
+          "book": "Nehemiah",
+          "bookId": 16,
+          "chapter": 8,
+          "verse": 17,
+          "reference": "Nehemiah 8:17",
+          "quote": "for the sons of Israel had not done so from the days of Joshua the son of Nun until that day, and there was very great rejoicing."
+        },
+        {
+          "book": "Nehemiah",
+          "bookId": 16,
+          "chapter": 8,
+          "verse": 18,
+          "reference": "Nehemiah 8:18",
+          "quote": "and on the eighth day there was a solemn assembly according to the ordinance."
+        },
+        {
+          "book": "Nehemiah",
+          "bookId": 16,
+          "chapter": 9,
+          "verse": 1,
+          "reference": "Nehemiah 9:1",
+          "quote": "And on the twenty-fourth day of this month the sons of Israel were assembled with fasting and with sackcloth and earth upon them."
+        },
+        {
+          "book": "Ezra",
+          "bookId": 15,
+          "chapter": 3,
+          "verse": 4,
+          "reference": "Ezra 3:4",
+          "quote": "And they kept the feast of booths as it is written"
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "tabernacle-dedication",
+      "name": "The setting up and dedication of the tabernacle",
+      "group": "Notable observances and dedications in Israel's history",
+      "groupId": "history",
+      "description": "The day the tabernacle was set up and filled with God's glory, followed by twelve days of dedication offerings from the tribal leaders for the altar.",
+      "names": [
+        {
+          "lang": "Hebrew",
+          "term": "חֲנֻכָּה",
+          "translit": "chanukkah",
+          "note": "'Dedication' (Numbers 7:10, 84, 88)"
+        }
+      ],
+      "when": "'In the first month in the second year, on the first day of the month, the tabernacle was erected' (Exodus 40:17).",
+      "whatWasDone": "Moses set up the tabernacle and its furnishings (Exodus 40:18-33). 'Then the cloud covered the tent of meeting, and the glory of YHWH filled the tabernacle' (Exodus 40:34). The leaders brought wagons and oxen, and each leader offered gifts for the dedication of the altar, one leader each day (Numbers 7:3, 10-11).",
+      "meaning": "The dedication set apart the altar and the dwelling where God would meet with his people; afterward Moses heard God's voice from above the mercy seat (Numbers 7:89). When Aaron began his service, fire came out from before YHWH and consumed the offering (Leviticus 9:24).",
+      "jesusAndNT": "The New Testament does not mention this dedication directly.",
+      "keyPassages": "Exodus 40; Leviticus 9:22-24; Numbers 7",
+      "refs": [
+        {
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 40,
+          "verse": 17,
+          "reference": "Exodus 40:17",
+          "quote": "In the first month in the second year, on the first day of the month, the tabernacle was erected."
+        },
+        {
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 40,
+          "verse": 34,
+          "reference": "Exodus 40:34",
+          "quote": "Then the cloud covered the tent of meeting, and the glory of YHWH filled the tabernacle."
+        },
+        {
+          "book": "Numbers",
+          "bookId": 4,
+          "chapter": 7,
+          "verse": 10,
+          "reference": "Numbers 7:10",
+          "quote": "And the leaders offered the dedication offering for the altar on the day it was anointed"
+        },
+        {
+          "book": "Numbers",
+          "bookId": 4,
+          "chapter": 7,
+          "verse": 11,
+          "reference": "Numbers 7:11",
+          "quote": "One leader each day, one leader each day, they shall offer their offering for the dedication of the altar."
+        },
+        {
+          "book": "Numbers",
+          "bookId": 4,
+          "chapter": 7,
+          "verse": 88,
+          "reference": "Numbers 7:88",
+          "quote": "This was the dedication offering for the altar after it was anointed."
+        },
+        {
+          "book": "Leviticus",
+          "bookId": 3,
+          "chapter": 9,
+          "verse": 24,
+          "reference": "Leviticus 9:24",
+          "quote": "And fire came out from before YHWH and consumed the burnt offering and the fat portions on the altar"
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "solomon-dedication",
+      "name": "The dedication of Solomon's temple",
+      "group": "Notable observances and dedications in Israel's history",
+      "groupId": "history",
+      "description": "The bringing of the ark into the temple Solomon built, the filling of the house with God's glory, Solomon's prayer, and fourteen days of sacrifices and feasting.",
+      "names": [
+        {
+          "lang": "Hebrew",
+          "term": "חֲנֻכָּה",
+          "translit": "chanukkah",
+          "note": "'Dedication', used of the altar in 2 Chronicles 7:9"
+        }
+      ],
+      "when": "'At the feast in the month of Ethanim, that is the seventh month' (1 Kings 8:2). The people were sent home 'on the twenty-third day of the seventh month' (2 Chronicles 7:10).",
+      "whatWasDone": "The ark was brought into the most holy place, and 'the glory of YHWH filled the house of YHWH' (1 Kings 8:6, 11). Solomon blessed the people and prayed (1 Kings 8:14-53). Huge peace offerings were made, and 'the king and all the sons of Israel dedicated the house of YHWH' (1 Kings 8:63). Chronicles describes the singers and priests praising 'for he is good, for his steadfast love is forever' as the cloud filled the house (2 Chronicles 5:13).",
+      "meaning": "The temple was built 'for the name of YHWH' (1 Kings 8:20), yet Solomon confessed that heaven itself cannot contain God (1 Kings 8:27). The feast joined the dedication to the festival season of the seventh month.",
+      "jesusAndNT": "The New Testament does not mention this dedication.",
+      "keyPassages": "1 Kings 8; 2 Chronicles 5-7",
+      "refs": [
+        {
+          "book": "1 Kings",
+          "bookId": 11,
+          "chapter": 8,
+          "verse": 2,
+          "reference": "1 Kings 8:2",
+          "quote": "And all the men of Israel assembled to King Solomon at the feast in the month of Ethanim, that is the seventh month."
+        },
+        {
+          "book": "1 Kings",
+          "bookId": 11,
+          "chapter": 8,
+          "verse": 11,
+          "reference": "1 Kings 8:11",
+          "quote": "for the glory of YHWH filled the house of YHWH."
+        },
+        {
+          "book": "1 Kings",
+          "bookId": 11,
+          "chapter": 8,
+          "verse": 27,
+          "reference": "1 Kings 8:27",
+          "quote": "the heavens and the heaven of heavens cannot contain you; how much less this house that I have built."
+        },
+        {
+          "book": "1 Kings",
+          "bookId": 11,
+          "chapter": 8,
+          "verse": 63,
+          "reference": "1 Kings 8:63",
+          "quote": "and the king and all the sons of Israel dedicated the house of YHWH."
+        },
+        {
+          "book": "1 Kings",
+          "bookId": 11,
+          "chapter": 8,
+          "verse": 65,
+          "reference": "1 Kings 8:65",
+          "quote": "before YHWH our God, seven days and seven days, fourteen days."
+        },
+        {
+          "book": "2 Chronicles",
+          "bookId": 14,
+          "chapter": 5,
+          "verse": 13,
+          "reference": "2 Chronicles 5:13",
+          "quote": "for he is good, for his steadfast love is forever, then the house was filled with a cloud, the house of YHWH."
+        },
+        {
+          "book": "2 Chronicles",
+          "bookId": 14,
+          "chapter": 7,
+          "verse": 9,
+          "reference": "2 Chronicles 7:9",
+          "quote": "for they made the dedication of the altar seven days and the feast seven days."
+        }
+      ],
+      "debated": false,
+      "background": "Chronicles distinguishes 'the dedication of the altar seven days and the feast seven days' (2 Chronicles 7:9). The temple was finished earlier, 'in the month of Bul, that is the eighth month' (1 Kings 6:38)."
+    },
+    {
+      "id": "second-temple-dedication",
+      "name": "The foundation and dedication of the second temple",
+      "group": "Notable observances and dedications in Israel's history",
+      "groupId": "history",
+      "description": "The celebration when the foundation of the rebuilt temple was laid, and the dedication when it was finished.",
+      "names": [
+        {
+          "lang": "Aramaic",
+          "term": "חֲנֻכָּה",
+          "translit": "chanukkah",
+          "note": "'Dedication' (Ezra 6:16-17)"
+        }
+      ],
+      "when": "The foundation was laid 'in the second year of their coming to the house of God at Jerusalem, in the second month' (Ezra 3:8). The house was finished 'on the third day of the month Adar, which was the sixth year of the reign of Darius the king' (Ezra 6:15).",
+      "whatWasDone": "At the foundation, priests with trumpets and Levites with cymbals praised YHWH, and the people shouted; but many older people who had seen the first temple wept aloud (Ezra 3:10-13). At the dedication, the returned exiles offered a hundred bulls, two hundred rams, four hundred lambs, and twelve male goats 'according to the number of the tribes of Israel' (Ezra 6:16-17), and set the priests and Levites in their divisions (Ezra 6:18).",
+      "meaning": "The celebrations marked the restoration of worship in Jerusalem after the exile, with joy mixed with grief over the glory of the first house (Ezra 3:12).",
+      "jesusAndNT": "The New Testament does not mention these events.",
+      "keyPassages": "Ezra 3:8-13; 6:13-18",
+      "refs": [
+        {
+          "book": "Ezra",
+          "bookId": 15,
+          "chapter": 3,
+          "verse": 11,
+          "reference": "Ezra 3:11",
+          "quote": "And all the people shouted with a great shout in praising YHWH, because the foundation of the house of YHWH was laid."
+        },
+        {
+          "book": "Ezra",
+          "bookId": 15,
+          "chapter": 3,
+          "verse": 12,
+          "reference": "Ezra 3:12",
+          "quote": "weeping with a loud voice, and many with a shout of joy, lifting up the voice."
+        },
+        {
+          "book": "Ezra",
+          "bookId": 15,
+          "chapter": 6,
+          "verse": 15,
+          "reference": "Ezra 6:15",
+          "quote": "And this house was finished on the third day of the month Adar, which was the sixth year of the reign of Darius the king."
+        },
+        {
+          "book": "Ezra",
+          "bookId": 15,
+          "chapter": 6,
+          "verse": 16,
+          "reference": "Ezra 6:16",
+          "quote": "celebrated the dedication of this house of God with joy."
+        },
+        {
+          "book": "Ezra",
+          "bookId": 15,
+          "chapter": 6,
+          "verse": 17,
+          "reference": "Ezra 6:17",
+          "quote": "and as a sin offering for all Israel twelve male goats, according to the number of the tribes of Israel."
+        }
+      ],
+      "debated": false,
+      "background": "Ezra 6:14 names the prophets Haggai and Zechariah, through whose prophesying the builders prospered."
+    },
+    {
+      "id": "wall-dedication",
+      "name": "The dedication of the wall of Jerusalem",
+      "group": "Notable observances and dedications in Israel's history",
+      "groupId": "history",
+      "description": "The joyful dedication of Jerusalem's rebuilt wall under Nehemiah, with two thanksgiving processions walking on the wall.",
+      "names": [
+        {
+          "lang": "Hebrew",
+          "term": "חֲנֻכָּה",
+          "translit": "chanukkah",
+          "note": "'Dedication' (Nehemiah 12:27)"
+        }
+      ],
+      "when": "After the wall was finished. Nehemiah 6:15 says it was finished on the twenty-fifth of Elul; Nehemiah 12 does not give the date of the dedication.",
+      "whatWasDone": "Levites and singers were gathered from around Jerusalem (Nehemiah 12:27-29). Priests and Levites purified themselves, the people, the gates, and the wall (Nehemiah 12:30). Two great choirs went in procession on the wall in opposite directions and met at the house of God (Nehemiah 12:31-40). Great sacrifices were offered (Nehemiah 12:43).",
+      "meaning": "'For God had made them rejoice with great joy; and the women and the children also rejoiced, and the joy of Jerusalem was heard from far away' (Nehemiah 12:43).",
+      "jesusAndNT": "The New Testament does not mention it.",
+      "keyPassages": "Nehemiah 12:27-43",
+      "refs": [
+        {
+          "book": "Nehemiah",
+          "bookId": 16,
+          "chapter": 12,
+          "verse": 27,
+          "reference": "Nehemiah 12:27",
+          "quote": "And at the dedication of the wall of Jerusalem they sought the Levites from all their places to bring them to Jerusalem to make the dedication and joy"
+        },
+        {
+          "book": "Nehemiah",
+          "bookId": 16,
+          "chapter": 12,
+          "verse": 30,
+          "reference": "Nehemiah 12:30",
+          "quote": "And the priests and the Levites purified themselves, and they purified the people and the gates and the wall."
+        },
+        {
+          "book": "Nehemiah",
+          "bookId": 16,
+          "chapter": 12,
+          "verse": 31,
+          "reference": "Nehemiah 12:31",
+          "quote": "and I stationed two great thanksgivings and processions"
+        },
+        {
+          "book": "Nehemiah",
+          "bookId": 16,
+          "chapter": 12,
+          "verse": 43,
+          "reference": "Nehemiah 12:43",
+          "quote": "and the joy of Jerusalem was heard from far away."
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "lords-supper",
+      "name": "The Lord's Supper and the breaking of bread",
+      "group": "New Testament gatherings",
+      "groupId": "nt",
+      "description": "The meal Jesus gave his disciples on the night he was betrayed, with bread and cup, which the church continued to share.",
+      "names": [
+        {
+          "lang": "Greek",
+          "term": "κυριακὸν δεῖπνον",
+          "translit": "kyriakon deipnon",
+          "note": "'The Lord's supper' (1 Corinthians 11:20)"
+        },
+        {
+          "lang": "Greek",
+          "term": "κλάσις τοῦ ἄρτου",
+          "translit": "klasis tou artou",
+          "note": "'The breaking of bread' (Acts 2:42)"
+        }
+      ],
+      "when": "Instituted 'on the night in which he was betrayed' (1 Corinthians 11:23), during the Passover meal (Luke 22:7-20). Afterward the believers broke bread 'day by day' (Acts 2:46), and at Troas they gathered 'on the first day of the week' to break bread (Acts 20:7).",
+      "whatWasDone": "Jesus took bread, gave thanks, broke it, and gave it to his disciples, saying 'this is my body'; he took the cup, saying 'This cup is the new covenant in my blood' (1 Corinthians 11:24-25). He told them to do this in remembrance of him.",
+      "meaning": "'For as often as you eat this bread and drink the cup, you proclaim the death of the Lord until he comes' (1 Corinthians 11:26). It looks back to Jesus' death and forward to his coming. Jesus said he would not drink of the fruit of the vine again 'until that day when I drink it new with you in the kingdom of my Father' (Matthew 26:29). Paul calls the cup and bread 'a sharing in the blood of Christ' and 'in the body of Christ' (1 Corinthians 10:16).",
+      "jesusAndNT": "The meal is described in Matthew 26:26-29, Mark 14:22-25, Luke 22:15-20, and 1 Corinthians 11:23-26. Luke tells how the risen Jesus was recognized 'in the breaking of the bread' (Luke 24:35). Paul rebuked the Corinthians because their gathering had become divided, with some hungry and others drunk (1 Corinthians 11:20-22).",
+      "keyPassages": "Matthew 26:26-29; Mark 14:22-25; Luke 22:15-20; 24:30-35; Acts 2:42, 46; 20:7, 11; 1 Corinthians 10:16-17; 11:20-34",
+      "refs": [
+        {
+          "book": "1 Corinthians",
+          "bookId": 46,
+          "chapter": 11,
+          "verse": 23,
+          "reference": "1 Corinthians 11:23",
+          "quote": "that the Lord Jesus on the night in which he was betrayed took bread"
+        },
+        {
+          "book": "1 Corinthians",
+          "bookId": 46,
+          "chapter": 11,
+          "verse": 24,
+          "reference": "1 Corinthians 11:24",
+          "quote": "This is my body which is for you; do this in remembrance of me."
+        },
+        {
+          "book": "1 Corinthians",
+          "bookId": 46,
+          "chapter": 11,
+          "verse": 25,
+          "reference": "1 Corinthians 11:25",
+          "quote": "This cup is the new covenant in my blood; do this, as often as you drink it, in remembrance of me."
+        },
+        {
+          "book": "1 Corinthians",
+          "bookId": 46,
+          "chapter": 11,
+          "verse": 26,
+          "reference": "1 Corinthians 11:26",
+          "quote": "you proclaim the death of the Lord until he comes."
+        },
+        {
+          "book": "1 Corinthians",
+          "bookId": 46,
+          "chapter": 11,
+          "verse": 20,
+          "reference": "1 Corinthians 11:20",
+          "quote": "it is not to eat the Lord's supper."
+        },
+        {
+          "book": "Luke",
+          "bookId": 42,
+          "chapter": 22,
+          "verse": 19,
+          "reference": "Luke 22:19",
+          "quote": "This is the body of me the for you being given; this do for the my remembrance."
+        },
+        {
+          "book": "Matthew",
+          "bookId": 40,
+          "chapter": 26,
+          "verse": 29,
+          "reference": "Matthew 26:29",
+          "quote": "until that day when I drink it new with you in the kingdom of my Father."
+        },
+        {
+          "book": "Acts",
+          "bookId": 44,
+          "chapter": 2,
+          "verse": 42,
+          "reference": "Acts 2:42",
+          "quote": "to the breaking of bread and to the prayers."
+        },
+        {
+          "book": "Acts",
+          "bookId": 44,
+          "chapter": 2,
+          "verse": 46,
+          "reference": "Acts 2:46",
+          "quote": "And day by day, attending the temple together and breaking bread in their homes, they received their food with gladness and simplicity of heart,"
+        },
+        {
+          "book": "1 Corinthians",
+          "bookId": 46,
+          "chapter": 10,
+          "verse": 16,
+          "reference": "1 Corinthians 10:16",
+          "quote": "The bread that we break, is it not a sharing in the body of Christ?"
+        }
+      ],
+      "debated": false,
+      "background": "The words 'new covenant in my blood' echo Exodus 24:8, 'Behold the blood of the covenant that YHWH has made with you'. The setting at Passover links the meal with Israel's deliverance."
+    },
+    {
+      "id": "lords-day",
+      "name": "The first day of the week and the Lord's Day",
+      "group": "New Testament gatherings",
+      "groupId": "nt",
+      "description": "The day of Jesus' resurrection, on which believers gathered to break bread. Revelation calls it 'the Lord's day'.",
+      "names": [
+        {
+          "lang": "Greek",
+          "term": "μία σαββάτων",
+          "translit": "mia sabbatōn",
+          "note": "'The first of the sabbaths', that is, the first day of the week"
+        },
+        {
+          "lang": "Greek",
+          "term": "κυριακὴ ἡμέρα",
+          "translit": "kyriakē hēmera",
+          "note": "'The Lord's day' (Revelation 1:10)"
+        }
+      ],
+      "when": "The first day of the week. The women came to the tomb 'at the dawning toward the first of sabbaths' (Matthew 28:1), and Jesus appeared to the disciples 'on that day the first of the Sabbaths' (John 20:19).",
+      "whatWasDone": "At Troas, 'on the first day of the week, when we were gathered together to break bread, Paul talked with them' (Acts 20:7). Paul told the Corinthians that 'on the first day of every week each of you is to put something aside' for the collection (1 Corinthians 16:2). John 'came to be in the Spirit on the Lord's day' (Revelation 1:10).",
+      "meaning": "The text ties the first day to the resurrection but does not explain the phrase 'the Lord's day'.",
+      "jesusAndNT": "The New Testament never says that the first day replaced the Sabbath. Paul taught in synagogues on the Sabbath 'as was his custom' (Acts 17:2), and he also speaks of believers who differ over regarding days (Romans 14:5-6).",
+      "keyPassages": "Matthew 28:1; John 20:19, 26; Acts 20:7; 1 Corinthians 16:2; Revelation 1:10",
+      "refs": [
+        {
+          "book": "Matthew",
+          "bookId": 40,
+          "chapter": 28,
+          "verse": 1,
+          "reference": "Matthew 28:1",
+          "quote": "at the dawning toward the first of sabbaths, Mary the Magdalene and the other Mary came to see the tomb."
+        },
+        {
+          "book": "John",
+          "bookId": 43,
+          "chapter": 20,
+          "verse": 19,
+          "reference": "John 20:19",
+          "quote": "It being therefore evening on that day the first of the Sabbaths"
+        },
+        {
+          "book": "Acts",
+          "bookId": 44,
+          "chapter": 20,
+          "verse": 7,
+          "reference": "Acts 20:7",
+          "quote": "On the first day of the week, when we were gathered together to break bread, Paul talked with them"
+        },
+        {
+          "book": "1 Corinthians",
+          "bookId": 46,
+          "chapter": 16,
+          "verse": 2,
+          "reference": "1 Corinthians 16:2",
+          "quote": "On the first day of every week each of you is to put something aside and store it up, as he may prosper"
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 1,
+          "verse": 10,
+          "reference": "Revelation 1:10",
+          "quote": "I came to be in the Spirit on the Lord's day, and I heard behind me a loud voice like a trumpet"
+        },
+        {
+          "book": "Acts",
+          "bookId": 44,
+          "chapter": 17,
+          "verse": 2,
+          "reference": "Acts 17:2",
+          "quote": "And Paul went in, as was his custom, and on three Sabbath days he reasoned with them from the Scriptures,"
+        },
+        {
+          "book": "Romans",
+          "bookId": 45,
+          "chapter": 14,
+          "verse": 5,
+          "reference": "Romans 14:5",
+          "quote": "One judges one day above another day, another judges every day alike"
+        }
+      ],
+      "debated": true,
+      "background": "That 'the Lord's day' means the first day of the week is the common Christian reading, supported by early Christian writers after the New Testament, but Revelation itself does not define it.",
+      "views": [
+        "'The Lord's day' is the first day of the week, the day of the resurrection.",
+        "It is the day of the Lord, the coming day of judgment."
+      ]
+    },
+    {
+      "id": "love-feasts",
+      "name": "Love feasts",
+      "group": "New Testament gatherings",
+      "groupId": "nt",
+      "description": "Shared meals of the early church, mentioned by name only in Jude.",
+      "names": [
+        {
+          "lang": "Greek",
+          "term": "ἀγάπαι",
+          "translit": "agapai",
+          "note": "'Love feasts' (Jude 12)"
+        }
+      ],
+      "when": "Not stated.",
+      "whatWasDone": "Jude warns of ungodly people who are 'hidden reefs in your love feasts when they feast with you without fear, shepherding themselves' (Jude 12). 2 Peter speaks of similar people 'reveling in their deceits while feasting with you' (2 Peter 2:13).",
+      "meaning": "The name suggests meals expressing Christian love and fellowship. The text does not describe how they were held.",
+      "jesusAndNT": "The relationship of these meals to the Lord's Supper is not stated. Paul describes the Corinthians coming together to eat (1 Corinthians 11:20-22, 33), but he calls that meal the Lord's supper, not a love feast.",
+      "keyPassages": "Jude 12; 2 Peter 2:13",
+      "refs": [
+        {
+          "book": "Jude",
+          "bookId": 65,
+          "chapter": 1,
+          "verse": 12,
+          "reference": "Jude 1:12",
+          "quote": "These are the ones who are hidden reefs in your love feasts when they feast with you without fear, shepherding themselves"
+        },
+        {
+          "book": "2 Peter",
+          "bookId": 61,
+          "chapter": 2,
+          "verse": 13,
+          "reference": "2 Peter 2:13",
+          "quote": "they are spots and blemishes, reveling in their deceits while feasting with you."
+        },
+        {
+          "book": "1 Corinthians",
+          "bookId": 46,
+          "chapter": 11,
+          "verse": 33,
+          "reference": "1 Corinthians 11:33",
+          "quote": "when you come together to eat, wait for one another."
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "weddings",
+      "name": "Weddings and wedding feasts",
+      "group": "Family and community celebrations",
+      "groupId": "family",
+      "description": "Marriage celebrations, often lasting several days, used by Jesus and the prophets as pictures of joy and of God's relationship with his people.",
+      "names": [
+        {
+          "lang": "Hebrew",
+          "term": "חֲתֻנָּה",
+          "translit": "chatunnah",
+          "note": "'Wedding' (Song of Solomon 3:11)"
+        },
+        {
+          "lang": "Hebrew",
+          "term": "מִשְׁתֶּה",
+          "translit": "mishteh",
+          "note": "'Feast' or 'banquet', used of Samson's wedding feast (Judges 14:10)"
+        },
+        {
+          "lang": "Greek",
+          "term": "γάμος",
+          "translit": "gamos",
+          "note": "'Wedding' or 'wedding feast'"
+        }
+      ],
+      "when": "Not fixed. Samson's feast lasted seven days (Judges 14:12), and Laban spoke of completing 'the week of this one' (Genesis 29:27).",
+      "whatWasDone": "Laban 'gathered all the men of the place and made a feast' for Jacob's wedding (Genesis 29:22). Samson 'made a feast there, for so the young men used to do' (Judges 14:10). Jesus attended a wedding in Cana, where there was a 'master of the feast' (John 2:1-9). Guests could be expected to wear a wedding garment (Matthew 22:11-12).",
+      "meaning": "The prophets use the loss of 'the voice of the bridegroom and the voice of the bride' as a picture of judgment (Jeremiah 7:34). Jesus called his followers 'the sons of the bridal chamber' who do not mourn while the bridegroom is with them (Matthew 9:15).",
+      "jesusAndNT": "Jesus told parables of a king who made a wedding feast for his son (Matthew 22:2) and of ten virgins waiting for the bridegroom (Matthew 25:1-13). John the Baptist called himself 'the friend of the bridegroom' (John 3:29). Revelation announces 'the marriage supper of the Lamb' (Revelation 19:9).",
+      "keyPassages": "Genesis 29:22-28; Judges 14:10-17; Song of Solomon 3:11; Jeremiah 7:34; Matthew 22:1-14; 25:1-13; John 2:1-11; 3:29; Revelation 19:7-9",
+      "refs": [
+        {
+          "book": "Genesis",
+          "bookId": 1,
+          "chapter": 29,
+          "verse": 22,
+          "reference": "Genesis 29:22",
+          "quote": "And Laban gathered all the men of the place and made a feast."
+        },
+        {
+          "book": "Judges",
+          "bookId": 7,
+          "chapter": 14,
+          "verse": 10,
+          "reference": "Judges 14:10",
+          "quote": "and Samson made a feast there, for so the young men used to do."
+        },
+        {
+          "book": "Judges",
+          "bookId": 7,
+          "chapter": 14,
+          "verse": 12,
+          "reference": "Judges 14:12",
+          "quote": "if you indeed tell it to me within the seven days of the feast"
+        },
+        {
+          "book": "Song of Solomon",
+          "bookId": 22,
+          "chapter": 3,
+          "verse": 11,
+          "reference": "Song of Solomon 3:11",
+          "quote": "on the day of his wedding and on the day of the gladness of his heart."
+        },
+        {
+          "book": "Jeremiah",
+          "bookId": 24,
+          "chapter": 7,
+          "verse": 34,
+          "reference": "Jeremiah 7:34",
+          "quote": "the voice of the bridegroom and the voice of the bride"
+        },
+        {
+          "book": "John",
+          "bookId": 43,
+          "chapter": 2,
+          "verse": 1,
+          "reference": "John 2:1",
+          "quote": "And on the third day a wedding took place in Cana of Galilee, and the mother of Jesus was there."
+        },
+        {
+          "book": "Matthew",
+          "bookId": 40,
+          "chapter": 9,
+          "verse": 15,
+          "reference": "Matthew 9:15",
+          "quote": "Can the sons of the bridal chamber mourn as long as the bridegroom is with them?"
+        },
+        {
+          "book": "Matthew",
+          "bookId": 40,
+          "chapter": 22,
+          "verse": 2,
+          "reference": "Matthew 22:2",
+          "quote": "The kingdom of the heavens was likened to a man, a king, who made a wedding feast for his son."
+        },
+        {
+          "book": "Revelation",
+          "bookId": 66,
+          "chapter": 19,
+          "verse": 9,
+          "reference": "Revelation 19:9",
+          "quote": "Blessed are those who are invited to the marriage supper of the Lamb."
+        }
+      ],
+      "debated": false,
+      "verseCount": 36,
+      "countMethod": "Verses whose Miller English says 'wedding', 'bridegroom', or 'bridal'. 12 Old Testament, 24 New Testament."
+    },
+    {
+      "id": "sheep-shearing",
+      "name": "Sheep-shearing",
+      "group": "Family and community celebrations",
+      "groupId": "family",
+      "description": "The time of shearing sheep, which was an occasion for gatherings and feasting.",
+      "names": [],
+      "when": "Seasonal; no date is given.",
+      "whatWasDone": "Nabal was shearing his sheep in Carmel (1 Samuel 25:2-4), and later 'he had a feast in his house like the feast of a king' (1 Samuel 25:36). David's men said they had come 'on a good day' (1 Samuel 25:8). Absalom 'had sheep-shearers at Baal-hazor' and invited all the king's sons (2 Samuel 13:23-24). Laban and Judah are also mentioned going to shear (Genesis 31:19; 38:12-13).",
+      "meaning": "The text does not explain sheep-shearing as a religious observance. It shows it as a time of plenty and hospitality.",
+      "jesusAndNT": "The New Testament does not mention sheep-shearing celebrations.",
+      "keyPassages": "Genesis 31:19; 38:12-13; 1 Samuel 25:2-36; 2 Samuel 13:23-29",
+      "refs": [
+        {
+          "book": "1 Samuel",
+          "bookId": 9,
+          "chapter": 25,
+          "verse": 4,
+          "reference": "1 Samuel 25:4",
+          "quote": "And David heard in the wilderness that Nabal was shearing his sheep."
+        },
+        {
+          "book": "1 Samuel",
+          "bookId": 9,
+          "chapter": 25,
+          "verse": 8,
+          "reference": "1 Samuel 25:8",
+          "quote": "for we have come on a good day."
+        },
+        {
+          "book": "1 Samuel",
+          "bookId": 9,
+          "chapter": 25,
+          "verse": 36,
+          "reference": "1 Samuel 25:36",
+          "quote": "And Abigail came to Nabal, and behold, he had a feast in his house like the feast of a king."
+        },
+        {
+          "book": "2 Samuel",
+          "bookId": 10,
+          "chapter": 13,
+          "verse": 23,
+          "reference": "2 Samuel 13:23",
+          "quote": "Absalom had sheep-shearers at Baal-hazor, which is near Ephraim, and Absalom invited all the king's sons."
+        },
+        {
+          "book": "Genesis",
+          "bookId": 1,
+          "chapter": 38,
+          "verse": 13,
+          "reference": "Genesis 38:13",
+          "quote": "Behold, your father-in-law is going up to Timnah to shear his sheep."
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "harvest",
+      "name": "Harvest and vintage celebrations",
+      "group": "Family and community celebrations",
+      "groupId": "family",
+      "description": "The joy of bringing in the grain harvest and treading the grapes, which the Bible uses as a picture of joy and whose loss as a picture of judgment.",
+      "names": [],
+      "when": "At harvest and grape harvest. The Feast of Ingathering came 'when you gather in from the field the fruit of your labor' (Exodus 23:16).",
+      "whatWasDone": "Isaiah speaks of rejoicing 'as with the joy of harvest' (Isaiah 9:3). In Shechem the people 'gathered their vineyards and trod them and made festivities', though they then went into the house of their god (Judges 9:27). Jeremiah describes winepresses trodden 'with shouts of joy' (Jeremiah 48:33).",
+      "meaning": "Harvest joy is a gift of God, and its removal is a sign of judgment. The appointed harvest feasts (Weeks and Booths) gave this joy a place before YHWH.",
+      "jesusAndNT": "Jesus uses the harvest as a picture of gathering people (Matthew 9:37-38; John 4:35), and Revelation pictures the harvest of the earth (Revelation 14:15).",
+      "keyPassages": "Exodus 23:16; Judges 9:27; Isaiah 9:3; 16:9-10; Jeremiah 48:33",
+      "refs": [
+        {
+          "book": "Isaiah",
+          "bookId": 23,
+          "chapter": 9,
+          "verse": 3,
+          "reference": "Isaiah 9:3",
+          "quote": "They rejoice before you as with the joy of harvest, as they rejoice when they divide the spoil."
+        },
+        {
+          "book": "Judges",
+          "bookId": 7,
+          "chapter": 9,
+          "verse": 27,
+          "reference": "Judges 9:27",
+          "quote": "And they went out into the field and gathered their vineyards and trod them and made festivities"
+        },
+        {
+          "book": "Jeremiah",
+          "bookId": 24,
+          "chapter": 48,
+          "verse": 33,
+          "reference": "Jeremiah 48:33",
+          "quote": "no one treads them with shouts of joy; the shouting is not the shout of joy."
+        },
+        {
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 23,
+          "verse": 16,
+          "reference": "Exodus 23:16",
+          "quote": "when you gather in from the field the fruit of your labor."
+        },
+        {
+          "book": "Genesis",
+          "bookId": 1,
+          "chapter": 8,
+          "verse": 22,
+          "reference": "Genesis 8:22",
+          "quote": "seedtime and harvest, cold and heat, summer and winter, day and night, shall not cease."
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "weaning",
+      "name": "The weaning feast",
+      "group": "Family and community celebrations",
+      "groupId": "family",
+      "description": "A feast held when a child was weaned.",
+      "names": [],
+      "when": "When the child was weaned; no age is given.",
+      "whatWasDone": "'Abraham made a great feast on the day that Isaac was weaned' (Genesis 21:8). It was at this time that Sarah saw Ishmael laughing, which led to Hagar and Ishmael being sent away (Genesis 21:9-10).",
+      "meaning": "The text presents it as a family celebration of the promised son's growth.",
+      "jesusAndNT": "The New Testament does not mention weaning feasts.",
+      "keyPassages": "Genesis 21:8-10",
+      "refs": [
+        {
+          "book": "Genesis",
+          "bookId": 1,
+          "chapter": 21,
+          "verse": 8,
+          "reference": "Genesis 21:8",
+          "quote": "And the child grew and was weaned. And Abraham made a great feast on the day that Isaac was weaned."
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "birthdays",
+      "name": "Birthdays",
+      "group": "Family and community celebrations",
+      "groupId": "family",
+      "description": "Birthday feasts, mentioned only for foreign or Herodian rulers.",
+      "names": [
+        {
+          "lang": "Greek",
+          "term": "γενέσια",
+          "translit": "genesia",
+          "note": "'Birthday' (Matthew 14:6; Mark 6:21); the same Greek word is used of Jesus' birth in Matthew 1:18"
+        }
+      ],
+      "when": "The ruler's birthday.",
+      "whatWasDone": "On 'Pharaoh's birthday' he 'made a feast for all his servants' and decided the fate of the chief cupbearer and chief baker (Genesis 40:20). Herod 'on his birthday made a banquet for his nobles and the chiliarchs and the leading men of Galilee' (Mark 6:21), and it was there that John the Baptist's death was ordered (Matthew 14:6-10).",
+      "meaning": "The Bible does not record Israelites celebrating birthdays.",
+      "jesusAndNT": "The only New Testament birthday is Herod's.",
+      "keyPassages": "Genesis 40:20-22; Matthew 14:6-11; Mark 6:21-28",
+      "refs": [
+        {
+          "book": "Genesis",
+          "bookId": 1,
+          "chapter": 40,
+          "verse": 20,
+          "reference": "Genesis 40:20",
+          "quote": "And it came to pass on the third day, which was Pharaoh's birthday, that he made a feast for all his servants"
+        },
+        {
+          "book": "Matthew",
+          "bookId": 40,
+          "chapter": 14,
+          "verse": 6,
+          "reference": "Matthew 14:6",
+          "quote": "But when Herod's birthday came the daughter of Herodias danced in the midst and pleased Herod,"
+        },
+        {
+          "book": "Mark",
+          "bookId": 41,
+          "chapter": 6,
+          "verse": 21,
+          "reference": "Mark 6:21",
+          "quote": "when Herod on his birthday made a banquet for his nobles and the chiliarchs and the leading men of Galilee,"
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "coronations",
+      "name": "Coronations and the making of kings",
+      "group": "Family and community celebrations",
+      "groupId": "family",
+      "description": "Public celebrations when a king was anointed and proclaimed.",
+      "names": [],
+      "when": "When a king was made.",
+      "whatWasDone": "At Gilgal 'they made Saul king before YHWH', sacrificed peace offerings, and 'rejoiced greatly' (1 Samuel 11:15). Solomon was anointed at Gihon, 'they blew the ram's horn, and all the people said, Long live King Solomon', and the people played flutes and rejoiced (1 Kings 1:39-40). Joash was crowned, given 'the testimony', anointed, and greeted with 'Let the king live' (2 Kings 11:12).",
+      "meaning": "These celebrations publicly acknowledged the new king, often with anointing and covenant (2 Kings 11:12; 2 Chronicles 23:3).",
+      "jesusAndNT": "The New Testament does not describe a coronation.",
+      "keyPassages": "1 Samuel 11:14-15; 1 Kings 1:32-40; 2 Kings 11:12; 2 Chronicles 23:11",
+      "refs": [
+        {
+          "book": "1 Samuel",
+          "bookId": 9,
+          "chapter": 11,
+          "verse": 15,
+          "reference": "1 Samuel 11:15",
+          "quote": "and there they made Saul king before YHWH in Gilgal, and they sacrificed there peace offerings before YHWH, and Saul and all the men of Israel rejoiced greatly there."
+        },
+        {
+          "book": "1 Kings",
+          "bookId": 11,
+          "chapter": 1,
+          "verse": 39,
+          "reference": "1 Kings 1:39",
+          "quote": "and they blew the ram's horn, and all the people said, Long live King Solomon."
+        },
+        {
+          "book": "1 Kings",
+          "bookId": 11,
+          "chapter": 1,
+          "verse": 40,
+          "reference": "1 Kings 1:40",
+          "quote": "and the people were playing on flutes and rejoicing with great joy, so that the earth was split with their sound."
+        },
+        {
+          "book": "2 Kings",
+          "bookId": 12,
+          "chapter": 11,
+          "verse": 12,
+          "reference": "2 Kings 11:12",
+          "quote": "and they made him king and anointed him, and they struck the hand and said, Let the king live."
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "victory",
+      "name": "Victory songs and dances",
+      "group": "Family and community celebrations",
+      "groupId": "family",
+      "description": "Celebrations after deliverance or victory, with singing, tambourines, and dancing.",
+      "names": [],
+      "when": "After a victory or deliverance.",
+      "whatWasDone": "After crossing the sea, Miriam led the women 'with tambourines and dancing' and sang, 'Sing to YHWH, for he has triumphed gloriously' (Exodus 15:20-21). When David returned from striking the Philistine, the women came out 'singing and dancing' (1 Samuel 18:6-7). Jephthah's daughter came out to meet him 'with tambourines and with dances' (Judges 11:34).",
+      "meaning": "They give thanks to God for deliverance and honor those who won the victory.",
+      "jesusAndNT": "The New Testament does not describe a victory celebration of this kind.",
+      "keyPassages": "Exodus 15:1-21; Judges 11:34; 1 Samuel 18:6-7",
+      "refs": [
+        {
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 15,
+          "verse": 20,
+          "reference": "Exodus 15:20",
+          "quote": "and all the women went out after her with tambourines and dancing."
+        },
+        {
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 15,
+          "verse": 21,
+          "reference": "Exodus 15:21",
+          "quote": "Sing to YHWH, for he has triumphed gloriously; the horse and his rider he has thrown into the sea."
+        },
+        {
+          "book": "1 Samuel",
+          "bookId": 9,
+          "chapter": 18,
+          "verse": 6,
+          "reference": "1 Samuel 18:6",
+          "quote": "that the women came out from all the cities of Israel, singing and dancing, to meet King Saul with tambourines, with joy, and with three-stringed instruments."
+        },
+        {
+          "book": "1 Samuel",
+          "bookId": 9,
+          "chapter": 18,
+          "verse": 7,
+          "reference": "1 Samuel 18:7",
+          "quote": "Saul has struck down his thousands, and David his ten thousands."
+        },
+        {
+          "book": "Judges",
+          "bookId": 7,
+          "chapter": 11,
+          "verse": 34,
+          "reference": "Judges 11:34",
+          "quote": "his daughter was coming out to meet him with tambourines and with dances"
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "ark-return",
+      "name": "Bringing the ark to Jerusalem",
+      "group": "Family and community celebrations",
+      "groupId": "family",
+      "description": "The joyful procession in which David brought the ark of the covenant up to the city of David.",
+      "names": [],
+      "when": "In David's reign.",
+      "whatWasDone": "David and all Israel brought up the ark 'with shouting and with the sound of the shofar' (2 Samuel 6:15), and David danced 'with all his strength before YHWH' (2 Samuel 6:14). Sacrifices were offered (2 Samuel 6:13, 17), and David gave each person food (2 Samuel 6:19). Chronicles adds trumpets, cymbals, harps, and lyres (1 Chronicles 15:28).",
+      "meaning": "It celebrated YHWH coming to dwell in the midst of his people in Jerusalem. Michal despised David for dancing (2 Samuel 6:16).",
+      "jesusAndNT": "The New Testament does not mention it.",
+      "keyPassages": "2 Samuel 6:12-19; 1 Chronicles 15:25-29; 16:1-7",
+      "refs": [
+        {
+          "book": "2 Samuel",
+          "bookId": 10,
+          "chapter": 6,
+          "verse": 12,
+          "reference": "2 Samuel 6:12",
+          "quote": "And David went and brought up the ark of God from the house of Obed-edom to the city of David with joy."
+        },
+        {
+          "book": "2 Samuel",
+          "bookId": 10,
+          "chapter": 6,
+          "verse": 14,
+          "reference": "2 Samuel 6:14",
+          "quote": "And David was dancing with all his strength before YHWH, and David was girded with a linen ephod."
+        },
+        {
+          "book": "2 Samuel",
+          "bookId": 10,
+          "chapter": 6,
+          "verse": 15,
+          "reference": "2 Samuel 6:15",
+          "quote": "were bringing up the ark of YHWH with shouting and with the sound of the shofar."
+        },
+        {
+          "book": "2 Samuel",
+          "bookId": 10,
+          "chapter": 6,
+          "verse": 19,
+          "reference": "2 Samuel 6:19",
+          "quote": "to each a cake of bread, and a portion of meat, and a raisin cake"
+        },
+        {
+          "book": "1 Chronicles",
+          "bookId": 13,
+          "chapter": 15,
+          "verse": 28,
+          "reference": "1 Chronicles 15:28",
+          "quote": "All Israel brought up the ark of the covenant of YHWH with a shout and with the sound of the horn and with trumpets and with cymbals"
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "prodigal-feast",
+      "name": "The feast for the returned son",
+      "group": "Family and community celebrations",
+      "groupId": "family",
+      "description": "In Jesus' parable, the feast the father made when his lost son came home.",
+      "names": [],
+      "when": "When the younger son returned.",
+      "whatWasDone": "The father ordered the best robe, a ring, and sandals, and said, 'bring the calf the fattened one, slaughter, and eating let us be glad' (Luke 15:22-23). The older son heard 'music and dancing' (Luke 15:25).",
+      "meaning": "'Because this my son was dead and lived again, was lost and was found' (Luke 15:24). The feast pictures the joy of restoration.",
+      "jesusAndNT": "It is a parable told by Jesus (Luke 15:11-32).",
+      "keyPassages": "Luke 15:11-32",
+      "refs": [
+        {
+          "book": "Luke",
+          "bookId": 42,
+          "chapter": 15,
+          "verse": 23,
+          "reference": "Luke 15:23",
+          "quote": "And bring the calf the fattened one, slaughter, and eating let us be glad,"
+        },
+        {
+          "book": "Luke",
+          "bookId": 42,
+          "chapter": 15,
+          "verse": 24,
+          "reference": "Luke 15:24",
+          "quote": "Because this my son was dead and lived again, was lost and was found. And they began to be glad."
+        },
+        {
+          "book": "Luke",
+          "bookId": 42,
+          "chapter": 15,
+          "verse": 25,
+          "reference": "Luke 15:25",
+          "quote": "he heard music and dancing,"
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "covenant-meals",
+      "name": "Covenant meals and shared meals before God",
+      "group": "Family and community celebrations",
+      "groupId": "family",
+      "description": "Meals shared to seal an agreement or to celebrate God's presence and goodness.",
+      "names": [],
+      "when": "Not fixed.",
+      "whatWasDone": "After the covenant at Sinai, Moses, Aaron, Nadab, Abihu, and seventy elders 'saw the God of Israel' and 'ate and drank' (Exodus 24:9-11). Isaac made a feast for Abimelech when they made a covenant (Genesis 26:28-30). Jethro offered sacrifices, and the elders ate bread with him 'before God' (Exodus 18:12). Solomon 'made a feast for all his servants' after God appeared to him (1 Kings 3:15).",
+      "meaning": "Eating together expressed fellowship, peace, and covenant.",
+      "jesusAndNT": "The Lord's Supper is given with the words 'This cup is the new covenant in my blood' (1 Corinthians 11:25).",
+      "keyPassages": "Genesis 26:26-31; Exodus 18:12; 24:9-11; 1 Kings 3:15",
+      "refs": [
+        {
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 24,
+          "verse": 11,
+          "reference": "Exodus 24:11",
+          "quote": "they beheld God, and ate and drank."
+        },
+        {
+          "book": "Genesis",
+          "bookId": 1,
+          "chapter": 26,
+          "verse": 30,
+          "reference": "Genesis 26:30",
+          "quote": "And he made them a feast, and they ate and drank."
+        },
+        {
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 18,
+          "verse": 12,
+          "reference": "Exodus 18:12",
+          "quote": "and Aaron came with all the elders of Israel to eat bread with Moses' father-in-law before God."
+        },
+        {
+          "book": "1 Kings",
+          "bookId": 11,
+          "chapter": 3,
+          "verse": 15,
+          "reference": "1 Kings 3:15",
+          "quote": "and he offered up burnt offerings and made peace offerings and made a feast for all his servants."
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "family-sacrifice",
+      "name": "The yearly family sacrifice",
+      "group": "Family and community celebrations",
+      "groupId": "family",
+      "description": "A yearly sacrifice kept by a family in its own town, mentioned in the story of David and Jonathan.",
+      "names": [],
+      "when": "Yearly; the occasion fell at the new moon in 1 Samuel 20.",
+      "whatWasDone": "David asked to go 'to Bethlehem his city, for the yearly sacrifice is there for the whole family' (1 Samuel 20:6), and Jonathan said, 'we have a family sacrifice in the city' (1 Samuel 20:29).",
+      "meaning": "The text does not describe the sacrifice beyond calling it yearly and for the whole family.",
+      "jesusAndNT": "The New Testament does not mention it.",
+      "keyPassages": "1 Samuel 20:6, 29",
+      "refs": [
+        {
+          "book": "1 Samuel",
+          "bookId": 9,
+          "chapter": 20,
+          "verse": 6,
+          "reference": "1 Samuel 20:6",
+          "quote": "for the yearly sacrifice is there for the whole family."
+        },
+        {
+          "book": "1 Samuel",
+          "bookId": 9,
+          "chapter": 20,
+          "verse": 29,
+          "reference": "1 Samuel 20:29",
+          "quote": "for we have a family sacrifice in the city, and my brother has commanded me."
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "shiloh-feast",
+      "name": "The yearly feast of YHWH at Shiloh",
+      "group": "Family and community celebrations",
+      "groupId": "family",
+      "description": "A yearly feast at Shiloh, where the daughters of Shiloh came out to dance.",
+      "names": [],
+      "when": "'From year to year' (Judges 21:19).",
+      "whatWasDone": "The elders told the Benjaminites to wait in the vineyards and take wives from the daughters of Shiloh when they came out to dance (Judges 21:20-21).",
+      "meaning": "The text calls it 'a feast of YHWH' but does not say which feast it was.",
+      "jesusAndNT": "The New Testament does not mention it.",
+      "keyPassages": "Judges 21:19-21",
+      "refs": [
+        {
+          "book": "Judges",
+          "bookId": 7,
+          "chapter": 21,
+          "verse": 19,
+          "reference": "Judges 21:19",
+          "quote": "Behold, there is a feast of YHWH at Shiloh from year to year"
+        },
+        {
+          "book": "Judges",
+          "bookId": 7,
+          "chapter": 21,
+          "verse": 21,
+          "reference": "Judges 21:21",
+          "quote": "if the daughters of Shiloh come out to dance in the dances"
+        }
+      ],
+      "debated": true,
+      "background": "Some readers identify it with the Feast of Booths, but the text does not say so.",
+      "views": [
+        "It was the Feast of Booths, the feast most associated with rejoicing.",
+        "It was a local yearly feast at Shiloh, where the tabernacle was in those days."
+      ]
+    },
+    {
+      "id": "job-feasts",
+      "name": "The feast days of Job's children",
+      "group": "Family and community celebrations",
+      "groupId": "family",
+      "description": "The regular feasts held in turn by Job's sons, to which they invited their sisters.",
+      "names": [],
+      "when": "'In the house of each one on his day' (Job 1:4).",
+      "whatWasDone": "The sons held feasts and invited their three sisters 'to eat and drink with them' (Job 1:4). Afterward Job offered burnt offerings for them, in case they had sinned (Job 1:5).",
+      "meaning": "The text shows a close family and Job's care for his children's standing before God.",
+      "jesusAndNT": "The New Testament does not mention it.",
+      "keyPassages": "Job 1:4-5",
+      "refs": [
+        {
+          "book": "Job",
+          "bookId": 18,
+          "chapter": 1,
+          "verse": 4,
+          "reference": "Job 1:4",
+          "quote": "And his sons used to go and hold a feast in the house of each one on his day, and they would send and invite their three sisters to eat and drink with them."
+        },
+        {
+          "book": "Job",
+          "bookId": 18,
+          "chapter": 1,
+          "verse": 5,
+          "reference": "Job 1:5",
+          "quote": "Perhaps my sons have sinned and cursed God in their hearts."
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "golden-calf",
+      "name": "The golden calf: 'a feast to YHWH'",
+      "group": "Foreign, royal, and false festivals",
+      "groupId": "foreign",
+      "description": "The feast Aaron proclaimed before the golden calf at Sinai, using the name of YHWH.",
+      "names": [],
+      "when": "'Tomorrow' after the calf was made (Exodus 32:5).",
+      "whatWasDone": "Aaron built an altar before the calf and proclaimed, 'Tomorrow shall be a feast to YHWH' (Exodus 32:5). The people offered burnt offerings and peace offerings, 'and the people sat down to eat and drink and rose up to play' (Exodus 32:6). Moses saw 'the calf and the dancing' and broke the tablets (Exodus 32:19).",
+      "meaning": "The feast borrowed the language of worship of YHWH for an image, which broke the command against making gods (Exodus 32:4). Paul cites this verse when warning the Corinthians against idolatry (1 Corinthians 10:7).",
+      "jesusAndNT": "1 Corinthians 10:7 quotes Exodus 32:6.",
+      "keyPassages": "Exodus 32:1-20; 1 Corinthians 10:7",
+      "refs": [
+        {
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 32,
+          "verse": 5,
+          "reference": "Exodus 32:5",
+          "quote": "Tomorrow shall be a feast to YHWH."
+        },
+        {
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 32,
+          "verse": 6,
+          "reference": "Exodus 32:6",
+          "quote": "and the people sat down to eat and drink and rose up to play."
+        },
+        {
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 32,
+          "verse": 18,
+          "reference": "Exodus 32:18",
+          "quote": "it is the sound of singing that I hear."
+        },
+        {
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 32,
+          "verse": 19,
+          "reference": "Exodus 32:19",
+          "quote": "he saw the calf and the dancing; and Moses' anger burned"
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "jeroboam-feast",
+      "name": "Jeroboam's feast in the eighth month",
+      "group": "Foreign, royal, and false festivals",
+      "groupId": "foreign",
+      "description": "A feast Jeroboam set up in the northern kingdom, modeled on the feast in Judah but held a month later, at Bethel before the golden calves.",
+      "names": [],
+      "when": "'In the eighth month on the fifteenth day of the month' (1 Kings 12:32), 'in the month that he devised from his heart' (1 Kings 12:33).",
+      "whatWasDone": "Jeroboam made a feast 'like the feast that is in Judah' and sacrificed at Bethel 'to the calves that he made', with priests of the high places who were not Levites (1 Kings 12:31-33).",
+      "meaning": "It kept the form of YHWH's feast but changed its time and place and joined it to calf worship. The text presents it as Jeroboam's own invention.",
+      "jesusAndNT": "The New Testament does not mention it.",
+      "keyPassages": "1 Kings 12:26-33",
+      "refs": [
+        {
+          "book": "1 Kings",
+          "bookId": 11,
+          "chapter": 12,
+          "verse": 32,
+          "reference": "1 Kings 12:32",
+          "quote": "And Jeroboam made a feast in the eighth month on the fifteenth day of the month, like the feast that is in Judah"
+        },
+        {
+          "book": "1 Kings",
+          "bookId": 11,
+          "chapter": 12,
+          "verse": 33,
+          "reference": "1 Kings 12:33",
+          "quote": "in the month that he devised from his heart, and he made a feast for the sons of Israel"
+        },
+        {
+          "book": "Leviticus",
+          "bookId": 3,
+          "chapter": 23,
+          "verse": 34,
+          "reference": "Leviticus 23:34",
+          "quote": "On the fifteenth day of this seventh month is the Feast of Booths for seven days to YHWH."
+        }
+      ],
+      "debated": false,
+      "background": "The feast in Judah that it imitated is generally understood to be the Feast of Booths, which fell on the fifteenth day of the seventh month (Leviticus 23:34). The text says only 'like the feast that is in Judah'."
+    },
+    {
+      "id": "dagon-feast",
+      "name": "The Philistine feast to Dagon",
+      "group": "Foreign, royal, and false festivals",
+      "groupId": "foreign",
+      "description": "A sacrificial celebration of the Philistines to their god Dagon when Samson was captured.",
+      "names": [],
+      "when": "Not stated.",
+      "whatWasDone": "'The lords of the Philistines gathered to sacrifice a great sacrifice to Dagon their god and for rejoicing', saying their god had given Samson into their hand (Judges 16:23). They called for Samson to entertain them (Judges 16:25).",
+      "meaning": "It celebrated a victory credited to Dagon.",
+      "jesusAndNT": "The New Testament does not mention it.",
+      "keyPassages": "Judges 16:23-30",
+      "refs": [
+        {
+          "book": "Judges",
+          "bookId": 7,
+          "chapter": 16,
+          "verse": 23,
+          "reference": "Judges 16:23",
+          "quote": "And the lords of the Philistines gathered to sacrifice a great sacrifice to Dagon their god and for rejoicing, and they said, \"Our god has given into our hand Samson our enemy.\""
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "belshazzar-feast",
+      "name": "Belshazzar's feast",
+      "group": "Foreign, royal, and false festivals",
+      "groupId": "foreign",
+      "description": "A great feast of the king of Babylon at which the vessels from the temple in Jerusalem were used and other gods were praised.",
+      "names": [],
+      "when": "Not stated.",
+      "whatWasDone": "'King Belshazzar made a great feast for a thousand of his lords' (Daniel 5:1). He had the gold and silver vessels taken from the temple brought in, and they drank from them 'and praised the gods of gold and silver, bronze, iron, wood, and stone' (Daniel 5:2-4). A hand then wrote on the wall (Daniel 5:5).",
+      "meaning": "Daniel told Belshazzar that he had lifted himself up against the Lord of heaven by using the vessels of his house (Daniel 5:23).",
+      "jesusAndNT": "The New Testament does not mention it.",
+      "keyPassages": "Daniel 5",
+      "refs": [
+        {
+          "book": "Daniel",
+          "bookId": 27,
+          "chapter": 5,
+          "verse": 1,
+          "reference": "Daniel 5:1",
+          "quote": "King Belshazzar made a great feast for a thousand of his lords and drank wine in front of the thousand."
+        },
+        {
+          "book": "Daniel",
+          "bookId": 27,
+          "chapter": 5,
+          "verse": 2,
+          "reference": "Daniel 5:2",
+          "quote": "commanded to bring the vessels of gold and of silver that Nebuchadnezzar his father had taken out of the temple in Jerusalem"
+        },
+        {
+          "book": "Daniel",
+          "bookId": 27,
+          "chapter": 5,
+          "verse": 4,
+          "reference": "Daniel 5:4",
+          "quote": "They drank wine and praised the gods of gold and silver, bronze, iron, wood, and stone."
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "baal-feasts",
+      "name": "The feast days of the Baals",
+      "group": "Foreign, royal, and false festivals",
+      "groupId": "foreign",
+      "description": "Feast days kept for Baal, named by Hosea, and an assembly proclaimed for Baal by Jehu.",
+      "names": [],
+      "when": "Not stated.",
+      "whatWasDone": "Hosea says Israel 'burned offerings to them and adorned herself with her ring and jewelry, and went after her lovers and forgot me' on 'the feast days of the Baals' (Hosea 2:13). Jehu said, 'Sanctify an assembly for Baal', as a ruse to destroy Baal's worshipers (2 Kings 10:19-20).",
+      "meaning": "Hosea presents these feast days as unfaithfulness to YHWH.",
+      "jesusAndNT": "The New Testament does not mention them.",
+      "keyPassages": "Hosea 2:11-13; 2 Kings 10:18-27",
+      "refs": [
+        {
+          "book": "Hosea",
+          "bookId": 28,
+          "chapter": 2,
+          "verse": 13,
+          "reference": "Hosea 2:13",
+          "quote": "And I will punish her for the feast days of the Baals when she burned offerings to them"
+        },
+        {
+          "book": "Hosea",
+          "bookId": 28,
+          "chapter": 2,
+          "verse": 11,
+          "reference": "Hosea 2:11",
+          "quote": "And I will put an end to all her mirth, her feasts, her new moons, her Sabbaths, and all her appointed feasts."
+        },
+        {
+          "book": "2 Kings",
+          "bookId": 12,
+          "chapter": 10,
+          "verse": 20,
+          "reference": "2 Kings 10:20",
+          "quote": "And Jehu said, Sanctify an assembly for Baal; and they proclaimed it."
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "queen-of-heaven",
+      "name": "Offerings to the queen of heaven",
+      "group": "Foreign, royal, and false festivals",
+      "groupId": "foreign",
+      "description": "Offerings, drink offerings, and cakes made for 'the queen of heaven' by people of Judah.",
+      "names": [],
+      "when": "Not stated.",
+      "whatWasDone": "'The children gather wood, the fathers kindle the fire, and the women knead dough, to make cakes for the queen of heaven', with drink offerings to other gods (Jeremiah 7:18). In Egypt the people vowed to continue, saying that when they did so they had plenty (Jeremiah 44:17-19).",
+      "meaning": "YHWH calls it provocation (Jeremiah 7:18) and announces judgment on those who persisted (Jeremiah 44:25-27).",
+      "jesusAndNT": "The New Testament does not mention it.",
+      "keyPassages": "Jeremiah 7:18; 44:17-25",
+      "refs": [
+        {
+          "book": "Jeremiah",
+          "bookId": 24,
+          "chapter": 7,
+          "verse": 18,
+          "reference": "Jeremiah 7:18",
+          "quote": "to make cakes for the queen of heaven. And they pour out drink offerings to other gods, to provoke me to anger."
+        },
+        {
+          "book": "Jeremiah",
+          "bookId": 24,
+          "chapter": 44,
+          "verse": 17,
+          "reference": "Jeremiah 44:17",
+          "quote": "make offerings to the queen of heaven and pour out drink offerings to her, as we did, both we and our fathers, our kings and our officials"
+        },
+        {
+          "book": "Jeremiah",
+          "bookId": 24,
+          "chapter": 44,
+          "verse": 19,
+          "reference": "Jeremiah 44:19",
+          "quote": "we made cakes for her bearing her image and poured out drink offerings to her?"
+        }
+      ],
+      "debated": false,
+      "background": "The text does not say who the queen of heaven was."
+    },
+    {
+      "id": "statue-dedication",
+      "name": "The dedication of Nebuchadnezzar's golden image",
+      "group": "Foreign, royal, and false festivals",
+      "groupId": "foreign",
+      "description": "A dedication ceremony for a huge golden image set up by Nebuchadnezzar, at which all officials were commanded to worship it.",
+      "names": [],
+      "when": "Not stated.",
+      "whatWasDone": "Officials from all the provinces were gathered 'to come to the dedication of the image' (Daniel 3:2-3). When the music sounded, they were to fall down and worship, or be thrown into a fiery furnace (Daniel 3:5-6). Shadrach, Meshach, and Abednego refused (Daniel 3:12).",
+      "meaning": "It demanded worship of an image on the king's command, which the three men refused out of loyalty to God (Daniel 3:16-18).",
+      "jesusAndNT": "The New Testament does not mention it.",
+      "keyPassages": "Daniel 3",
+      "refs": [
+        {
+          "book": "Daniel",
+          "bookId": 27,
+          "chapter": 3,
+          "verse": 2,
+          "reference": "Daniel 3:2",
+          "quote": "to come to the dedication of the image that King Nebuchadnezzar had set up."
+        },
+        {
+          "book": "Daniel",
+          "bookId": 27,
+          "chapter": 3,
+          "verse": 5,
+          "reference": "Daniel 3:5",
+          "quote": "you are to fall down and worship the golden image that King Nebuchadnezzar has set up."
+        },
+        {
+          "book": "Daniel",
+          "bookId": 27,
+          "chapter": 3,
+          "verse": 6,
+          "reference": "Daniel 3:6",
+          "quote": "And whoever does not fall down and worship shall immediately be cast into a burning fiery furnace."
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "ahasuerus-feasts",
+      "name": "The banquets of Ahasuerus",
+      "group": "Foreign, royal, and false festivals",
+      "groupId": "foreign",
+      "description": "Royal banquets of the Persian king in the book of Esther, including one lasting 180 days.",
+      "names": [
+        {
+          "lang": "Hebrew",
+          "term": "מִשְׁתֶּה",
+          "translit": "mishteh",
+          "note": "'Banquet' or 'feast'"
+        }
+      ],
+      "when": "'In the third year of his reign' (Esther 1:3).",
+      "whatWasDone": "The king made a banquet for his officials and servants, displaying his wealth 'for many days, one hundred and eighty days' (Esther 1:3-4), then 'a banquet of seven days' for all the people of Shushan (Esther 1:5). Vashti made a banquet for the women (Esther 1:9). Later the king made 'the banquet of Esther' (Esther 2:18).",
+      "meaning": "These were displays of royal splendor. They set the scene for Esther's rise and the deliverance celebrated at Purim.",
+      "jesusAndNT": "The New Testament does not mention them.",
+      "keyPassages": "Esther 1:3-9; 2:18",
+      "refs": [
+        {
+          "book": "Esther",
+          "bookId": 17,
+          "chapter": 1,
+          "verse": 3,
+          "reference": "Esther 1:3",
+          "quote": "In the third year of his reign he made a banquet for all his officials and his servants"
+        },
+        {
+          "book": "Esther",
+          "bookId": 17,
+          "chapter": 1,
+          "verse": 4,
+          "reference": "Esther 1:4",
+          "quote": "for many days, one hundred and eighty days."
+        },
+        {
+          "book": "Esther",
+          "bookId": 17,
+          "chapter": 1,
+          "verse": 5,
+          "reference": "Esther 1:5",
+          "quote": "a banquet of seven days in the court of the garden of the king's palace."
+        },
+        {
+          "book": "Esther",
+          "bookId": 17,
+          "chapter": 1,
+          "verse": 9,
+          "reference": "Esther 1:9",
+          "quote": "Also Vashti the queen made a banquet for the women in the royal house that belonged to King Ahasuerus."
+        },
+        {
+          "book": "Esther",
+          "bookId": 17,
+          "chapter": 2,
+          "verse": 18,
+          "reference": "Esther 2:18",
+          "quote": "the banquet of Esther, and he made a remission for the provinces and gave gifts according to the hand of the king."
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "shechem-festivities",
+      "name": "The vintage festivities at Shechem",
+      "group": "Foreign, royal, and false festivals",
+      "groupId": "foreign",
+      "description": "A grape harvest celebration in Shechem that turned into a gathering against Abimelech.",
+      "names": [],
+      "when": "At the grape harvest.",
+      "whatWasDone": "'They went out into the field and gathered their vineyards and trod them and made festivities, and they came into the house of their god and ate and drank and cursed Abimelech' (Judges 9:27).",
+      "meaning": "The text shows a harvest celebration turned into a religious and political gathering against Abimelech.",
+      "jesusAndNT": "The New Testament does not mention it.",
+      "keyPassages": "Judges 9:27",
+      "refs": [
+        {
+          "book": "Judges",
+          "bookId": 7,
+          "chapter": 9,
+          "verse": 27,
+          "reference": "Judges 9:27",
+          "quote": "and they came into the house of their god and ate and drank and cursed Abimelech."
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "wood-offering",
+      "name": "The wood offering",
+      "group": "Related observances",
+      "groupId": "related",
+      "description": "An arrangement for bringing wood for the altar at appointed times each year.",
+      "names": [],
+      "when": "'At appointed times year by year' (Nehemiah 10:34).",
+      "whatWasDone": "Lots were cast among the priests, Levites, and people to decide who would bring wood 'to burn on the altar of YHWH our God' (Nehemiah 10:34). Nehemiah later asked to be remembered 'for the wood offering at the appointed times and for the firstfruits' (Nehemiah 13:31).",
+      "meaning": "It kept the altar supplied. The text does not describe it as a feast.",
+      "jesusAndNT": "The New Testament does not mention it.",
+      "keyPassages": "Nehemiah 10:34; 13:31",
+      "refs": [
+        {
+          "book": "Nehemiah",
+          "bookId": 16,
+          "chapter": 10,
+          "verse": 34,
+          "reference": "Nehemiah 10:34",
+          "quote": "And we cast the lots concerning the wood offering"
+        },
+        {
+          "book": "Nehemiah",
+          "bookId": 16,
+          "chapter": 13,
+          "verse": 31,
+          "reference": "Nehemiah 13:31",
+          "quote": "And for the wood offering at the appointed times and for the firstfruits."
+        }
+      ],
+      "debated": false,
+      "background": "It is included here because it was set 'at appointed times', like the feasts, though it is a supply duty rather than a celebration."
+    },
+    {
+      "id": "fasts",
+      "name": "Fasts that were to become feasts",
+      "group": "Related observances",
+      "groupId": "related",
+      "description": "Fasts kept in memory of the fall of Jerusalem, which Zechariah promised would become joyful feasts.",
+      "names": [],
+      "when": "The fourth, fifth, seventh, and tenth months (Zechariah 8:19).",
+      "whatWasDone": "The people fasted and mourned 'in the fifth month and in the seventh, for these seventy years' (Zechariah 7:5).",
+      "meaning": "'The fast of the fourth month and the fast of the fifth and the fast of the seventh and the fast of the tenth shall be to the house of Judah seasons of joy and gladness and cheerful feasts' (Zechariah 8:19).",
+      "jesusAndNT": "Acts 27:9 mentions 'the Fast', often understood as the Day of Atonement (see that entry).",
+      "keyPassages": "Zechariah 7:1-7; 8:18-19",
+      "refs": [
+        {
+          "book": "Zechariah",
+          "bookId": 38,
+          "chapter": 7,
+          "verse": 5,
+          "reference": "Zechariah 7:5",
+          "quote": "When you fasted and mourned in the fifth month and in the seventh, for these seventy years, was it for me that you fasted?"
+        },
+        {
+          "book": "Zechariah",
+          "bookId": 38,
+          "chapter": 8,
+          "verse": 19,
+          "reference": "Zechariah 8:19",
+          "quote": "shall be to the house of Judah seasons of joy and gladness and cheerful feasts."
+        },
+        {
+          "book": "Jeremiah",
+          "bookId": 24,
+          "chapter": 52,
+          "verse": 12,
+          "reference": "Jeremiah 52:12",
+          "quote": "In the fifth month, on the tenth day of the month"
+        }
+      ],
+      "debated": false,
+      "background": "The fasts are commonly linked to events of Jerusalem's fall, such as the burning of the temple 'in the fifth month' (Jeremiah 52:12), but Zechariah does not name the events."
+    },
+    {
+      "id": "wilderness-feast",
+      "name": "The feast in the wilderness requested from Pharaoh",
+      "group": "Related observances",
+      "groupId": "related",
+      "description": "The feast to YHWH that Moses and Aaron asked Pharaoh to let Israel go and hold in the wilderness.",
+      "names": [],
+      "when": "Not stated.",
+      "whatWasDone": "'Let my people go, that they may hold a feast to me in the wilderness' (Exodus 5:1). Moses said they must go with their children and flocks, 'for we must hold a feast to YHWH' (Exodus 10:9).",
+      "meaning": "The request was for Israel to worship YHWH away from Egypt.",
+      "jesusAndNT": "The New Testament does not mention it.",
+      "keyPassages": "Exodus 5:1-3; 10:9",
+      "refs": [
+        {
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 5,
+          "verse": 1,
+          "reference": "Exodus 5:1",
+          "quote": "Let my people go, that they may hold a feast to me in the wilderness."
+        },
+        {
+          "book": "Exodus",
+          "bookId": 2,
+          "chapter": 10,
+          "verse": 9,
+          "reference": "Exodus 10:9",
+          "quote": "for we must hold a feast to YHWH."
+        }
+      ],
+      "debated": false
+    },
+    {
+      "id": "unnamed-feast",
+      "name": "The unnamed feast of John 5:1",
+      "group": "Related observances",
+      "groupId": "related",
+      "description": "A feast of the Jews at which Jesus went up to Jerusalem and healed a man at the pool.",
+      "names": [],
+      "when": "Not stated.",
+      "whatWasDone": "'After these things there was a feast of the Jews, and Jesus went up into Jerusalem' (John 5:1).",
+      "meaning": "John does not say which feast it was.",
+      "jesusAndNT": "This is the only mention.",
+      "keyPassages": "John 5:1",
+      "refs": [
+        {
+          "book": "John",
+          "bookId": 43,
+          "chapter": 5,
+          "verse": 1,
+          "reference": "John 5:1",
+          "quote": "After these things there was a feast of the Jews, and Jesus went up into Jerusalem."
+        }
+      ],
+      "debated": true,
+      "views": [
+        "It was one of the pilgrimage feasts, such as Passover or Booths.",
+        "It was another feast, such as Purim or the Feast of Weeks. The text does not settle it."
+      ]
+    }
+  ],
+  "notIncluded": [
+    {
+      "item": "The daily offering",
+      "reason": "The morning and evening offering (Numbers 28:3-8) is a daily sacrifice, not a festival or celebration."
+    },
+    {
+      "item": "Days of mourning, such as the seven days of mourning for Jacob (Genesis 50:10)",
+      "reason": "These are lamentations, not celebrations."
+    },
+    {
+      "item": "The Day of YHWH",
+      "reason": "A prophetic day of judgment and salvation, not a festival."
+    },
+    {
+      "item": "The temple tax (Matthew 17:24-27; Exodus 30:13)",
+      "reason": "A yearly payment for the service of the sanctuary, not a celebration."
+    },
+    {
+      "item": "Esther's banquets for the king and Haman (Esther 5-7)",
+      "reason": "Private meals within the story, covered by the setting of the royal banquets of Ahasuerus and the events behind Purim."
+    }
+  ],
+  "stats": {
+    "entries": 53,
+    "groups": 9,
+    "debatedEntries": 5,
+    "keyReferences": 264,
+    "distinctVersesCited": 252
+  }
+}
