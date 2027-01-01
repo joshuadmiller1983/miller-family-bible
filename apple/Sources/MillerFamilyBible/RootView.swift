@@ -3,7 +3,7 @@ import MillerBibleCore
 
 struct RootView: View {
     @EnvironmentObject var model: AppModel
-    @State private var path: [Route] = []
+    @State private var path: [Route] = ScreenshotLaunch.initialPath
 
     var body: some View {
         NavigationStack(path: $path) {

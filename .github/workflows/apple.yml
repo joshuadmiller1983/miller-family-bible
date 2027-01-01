@@ -2,7 +2,7 @@ name: Apple
 
 on:
   push:
-    branches: [main, cursor/apple-0741]
+    branches: [main, cursor/apple-0741, cursor/apple-release-prep]
   workflow_dispatch:
 
 jobs:
@@ -35,6 +35,27 @@ jobs:
             echo "::error::macOS build failed. Open the xcodebuild log above for the Swift error."
             exit 1
           fi
+      - name: Confirm the app icon is in both products
+        run: |
+          set -euo pipefail
+          ios_app="$(find apple/build/ios/Build/Products -name 'MillerFamilyBible.app' -type d | head -n 1)"
+          mac_app="$(find apple/build/mac/Build/Products -name 'MillerFamilyBible.app' -type d | head -n 1)"
+          if [ -z "$ios_app" ] || [ -z "$mac_app" ]; then
+            echo "::error::Built app bundles were not found."
+            exit 1
+          fi
+          ios_icon="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIcons:CFBundlePrimaryIcon:CFBundleIconName' "$ios_app/Info.plist" 2>/dev/null || /usr/libexec/PlistBuddy -c 'Print :CFBundleIconName' "$ios_app/Info.plist")"
+          mac_icon="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIconFile' "$mac_app/Contents/Info.plist" 2>/dev/null || /usr/libexec/PlistBuddy -c 'Print :CFBundleIconName' "$mac_app/Contents/Info.plist")"
+          echo "iOS icon: $ios_icon"
+          echo "Mac icon: $mac_icon"
+          if [ "$ios_icon" != "AppIcon" ]; then
+            echo "::error::iOS app is missing the AppIcon asset catalog name."
+            exit 1
+          fi
+          if [ -z "$mac_icon" ]; then
+            echo "::error::Mac app is missing an icon."
+            exit 1
+          fi
       - uses: actions/upload-artifact@v4
         with:
           name: apple-unsigned
@@ -42,8 +63,35 @@ jobs:
             apple/build/ios/Build/Products
             apple/build/mac/Build/Products
 
+  screenshots:
+    runs-on: macos-15-intel
+    needs: build
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: apple-unsigned
+          path: apple-unsigned
+      - name: Capture App Store screenshots
+        run: |
+          set -euo pipefail
+          ios_app="$(find apple-unsigned -path '*iphonesimulator*' -name 'MillerFamilyBible.app' -type d | head -n 1)"
+          mac_app="$(find apple-unsigned -path '*macos*' -name 'MillerFamilyBible.app' -type d | head -n 1)"
+          if [ -z "$mac_app" ]; then
+            mac_app="$(find apple-unsigned -name 'MillerFamilyBible.app' -type d | grep -v iphonesimulator | head -n 1)"
+          fi
+          chmod +x tools/capture_apple_screenshots.sh
+          tools/capture_apple_screenshots.sh apple-screenshots "$ios_app" "$mac_app"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: apple-screenshots
+          path: apple-screenshots
+
   upload:
-    runs-on: ubuntu-latest
+    runs-on: macos-15-intel
+    needs: build
     env:
       APP_STORE_CONNECT_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
       APP_STORE_CONNECT_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
@@ -59,32 +107,14 @@ jobs:
             echo "Upload skipped because App Store Connect secrets are not set."
             echo "ready=false" >> "$GITHUB_OUTPUT"
           else
-            echo "::error::App Store secrets are set, but this upload job is waiting for a macOS runner change before it can archive. See docs/APPLE-RELEASE.md."
-            exit 1
+            echo "App Store Connect secrets are present. The signed iOS and Mac upload will run."
+            echo "ready=true" >> "$GITHUB_OUTPUT"
           fi
       - uses: actions/checkout@v4
         if: steps.gate.outputs.ready == 'true'
-      - run: python3 tools/prepare_apple_resources.py
-        if: steps.gate.outputs.ready == 'true'
-      - run: brew install xcodegen
-        if: steps.gate.outputs.ready == 'true'
-      - name: Archive and upload
+      - name: Archive, export, and upload iOS and Mac
         if: steps.gate.outputs.ready == 'true'
         run: |
           set -euo pipefail
-          cd apple
-          xcodegen generate
-          if ! xcodebuild -project MillerFamilyBible.xcodeproj -scheme MillerFamilyBible -destination 'generic/platform=iOS' -archivePath build/MillerFamilyBible.xcarchive archive DEVELOPMENT_TEAM="$APPLE_TEAM_ID" PRODUCT_BUNDLE_IDENTIFIER="${APPLE_BUNDLE_ID:-com.millerfamily.bible}"; then
-            echo "::error::Signed iOS archive failed. Check the Team ID, bundle ID, and signing setup."
-            exit 1
-          fi
-          mkdir -p ~/.appstoreconnect/private_keys
-          printf '%s' "$APP_STORE_CONNECT_API_KEY" > ~/.appstoreconnect/private_keys/AuthKey_${APP_STORE_CONNECT_KEY_ID}.p8
-          if ! xcodebuild -exportArchive -archivePath build/MillerFamilyBible.xcarchive -exportPath build/export -exportOptionsPlist ExportOptions.plist; then
-            echo "::error::Export of the App Store archive failed."
-            exit 1
-          fi
-          if ! xcrun altool --upload-app -f build/export/MillerFamilyBible.ipa -t ios --apiKey "$APP_STORE_CONNECT_KEY_ID" --apiIssuer "$APP_STORE_CONNECT_ISSUER_ID"; then
-            echo "::error::App Store Connect upload failed. Check the API key, issuer ID, and that the app record exists."
-            exit 1
-          fi
+          chmod +x tools/apple_signed_upload.sh
+          tools/apple_signed_upload.sh

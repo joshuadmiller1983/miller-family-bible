@@ -143,7 +143,12 @@ struct ReaderView: View {
                 }
                 .padding()
             }
-            .onAppear { proxy.scrollTo(verse, anchor: .top) }
+            .onAppear {
+                proxy.scrollTo(verse, anchor: .top)
+                if ScreenshotLaunch.opensVerseSheet {
+                    sheetVerse = verse
+                }
+            }
         }
         .navigationTitle("\(BibleBooks.book(book).name) \(chapter)")
         .toolbar {

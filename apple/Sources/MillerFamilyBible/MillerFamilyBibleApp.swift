@@ -11,5 +11,8 @@ struct MillerFamilyBibleApp: App {
                 .environmentObject(model)
                 .task { await model.start() }
         }
+        #if os(macOS)
+        .defaultSize(width: 1280, height: 800)
+        #endif
     }
 }
