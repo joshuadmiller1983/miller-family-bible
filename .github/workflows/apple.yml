@@ -43,7 +43,7 @@ jobs:
             apple/build/mac/Build/Products
 
   upload:
-    runs-on: macos-latest
+    runs-on: ubuntu-latest
     env:
       APP_STORE_CONNECT_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
       APP_STORE_CONNECT_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
@@ -59,7 +59,8 @@ jobs:
             echo "Upload skipped because App Store Connect secrets are not set."
             echo "ready=false" >> "$GITHUB_OUTPUT"
           else
-            echo "ready=true" >> "$GITHUB_OUTPUT"
+            echo "::error::App Store secrets are set, but this upload job is waiting for a macOS runner change before it can archive. See docs/APPLE-RELEASE.md."
+            exit 1
           fi
       - uses: actions/checkout@v4
         if: steps.gate.outputs.ready == 'true'
