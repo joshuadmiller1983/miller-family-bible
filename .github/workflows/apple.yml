@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 jobs:
-  build-intel:
+  build:
     runs-on: macos-15-intel
     steps:
       - uses: actions/checkout@v4
@@ -37,64 +37,10 @@ jobs:
           fi
       - uses: actions/upload-artifact@v4
         with:
-          name: apple-unsigned-intel
+          name: apple-unsigned
           path: |
             apple/build/ios/Build/Products
             apple/build/mac/Build/Products
-
-  build-arm:
-    runs-on: macos-15
-    continue-on-error: true
-    steps:
-      - uses: actions/checkout@v4
-      - name: Prepare unchanged bundled data
-        run: |
-          set -euo pipefail
-          python3 tools/prepare_apple_resources.py
-      - name: Core tests
-        run: |
-          set -euo pipefail
-          swift test --package-path apple
-      - name: Install XcodeGen
-        run: |
-          set -euo pipefail
-          brew install xcodegen
-      - name: Build iOS simulator and macOS
-        run: |
-          set -euo pipefail
-          cd apple
-          xcodegen generate
-          if ! xcodebuild -project MillerFamilyBible.xcodeproj -scheme MillerFamilyBible -destination 'generic/platform=iOS Simulator' -derivedDataPath build/ios CODE_SIGNING_ALLOWED=NO build; then
-            echo "::error::iOS Simulator build failed. Open the xcodebuild log above for the Swift error."
-            exit 1
-          fi
-          if ! xcodebuild -project MillerFamilyBible.xcodeproj -scheme MillerFamilyBible -destination 'generic/platform=macOS' -derivedDataPath build/mac CODE_SIGNING_ALLOWED=NO build; then
-            echo "::error::macOS build failed. Open the xcodebuild log above for the Swift error."
-            exit 1
-          fi
-      - uses: actions/upload-artifact@v4
-        with:
-          name: apple-unsigned-arm
-          path: |
-            apple/build/ios/Build/Products
-            apple/build/mac/Build/Products
-
-  apple-result:
-    needs: [build-intel, build-arm]
-    if: always()
-    runs-on: ubuntu-latest
-    steps:
-      - name: Require one macOS build
-        run: |
-          set -euo pipefail
-          echo "Intel build: ${{ needs.build-intel.result }}"
-          echo "Arm build: ${{ needs.build-arm.result }}"
-          if [ "${{ needs.build-intel.result }}" = success ] || [ "${{ needs.build-arm.result }}" = success ]; then
-            echo "At least one macOS build succeeded."
-          else
-            echo "::error::Neither the Intel nor the arm64 macOS build succeeded."
-            exit 1
-          fi
 
   upload:
     runs-on: ubuntu-latest
