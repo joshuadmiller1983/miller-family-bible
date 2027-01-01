@@ -97,6 +97,9 @@ capture_device() {
 capture_mac() {
   local app="$1"
   xattr -cr "$app" >/dev/null 2>&1 || true
+  chmod +x "$app/Contents/MacOS/MillerFamilyBible" || true
+  # Artifact download drops the executable bit, and an unsigned CI build will not launch until it is ad-hoc signed.
+  codesign --force --deep --sign - "$app" >/dev/null || log "Ad-hoc signing of the Mac app failed."
   local scene
   for scene in home read verse listen more; do
     pkill -f "MillerFamilyBible.app/Contents/MacOS/MillerFamilyBible" >/dev/null 2>&1 || true
