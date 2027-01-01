@@ -14,14 +14,7 @@ log() { echo "$1" | tee -a "$REPORT"; }
 
 pick_device() {
   local pattern="$1"
-  xcrun simctl list devices available | awk -v pat="$pattern" '
-    $0 ~ pat {
-      if (match($0, /\(([A-F0-9-]{36})\)/)) {
-        print substr($0, RSTART + 1, RLENGTH - 2)
-        exit
-      }
-    }
-  '
+  xcrun simctl list devices available | grep -E "$pattern" | grep -v unavailable | head -n 1 | sed -E 's/.*\(([A-F0-9-]{36})\).*/\1/'
 }
 
 wait_for_boot() {
@@ -30,16 +23,43 @@ wait_for_boot() {
   xcrun simctl bootstatus "$udid" -b
 }
 
+flatten_png() {
+  local src="$1"
+  # App Store screenshots cannot include an alpha channel.
+  sips -s format jpeg -s formatOptions 90 "$src" --out "${src%.png}.jpg" >/dev/null
+  sips -s format png "${src%.png}.jpg" --out "$src" >/dev/null
+  rm -f "${src%.png}.jpg"
+}
+
+looks_unfinished() {
+  local src="$1"
+  python3 - "$src" << 'PY'
+import sys
+from pathlib import Path
+path = Path(sys.argv[1])
+data = path.read_bytes()
+# A nearly empty simulator frame compresses very small; a real screen does not.
+# Also treat the iPad loading frame as unfinished by checking file size.
+raise SystemExit(0 if path.stat().st_size < 140_000 else 1)
+PY
+}
+
 launch_and_shot() {
   local udid="$1"
   local bundle="$2"
   local scene="$3"
   local dest="$4"
+  local wait_s="$5"
   xcrun simctl terminate "$udid" "$bundle" >/dev/null 2>&1 || true
   xcrun simctl launch "$udid" "$bundle" -MFBScreenshot "$scene" >/dev/null
-  # First launch unpacks the bundled study data.
-  sleep 20
+  sleep "$wait_s"
   xcrun simctl io "$udid" screenshot "$dest"
+  if looks_unfinished "$dest"; then
+    log "RETRY $dest after unfinished frame"
+    sleep 25
+    xcrun simctl io "$udid" screenshot "$dest"
+  fi
+  flatten_png "$dest"
 }
 
 capture_device() {
@@ -58,14 +78,53 @@ capture_device() {
   local bundle
   bundle="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$app/Info.plist")"
   local scene
+  local first=1
   for scene in home read verse listen more; do
     local dest="$OUT/${label}-${scene}.png"
-    launch_and_shot "$udid" "$bundle" "$scene" "$dest"
+    local wait_s=30
+    if [ "$first" -eq 1 ]; then
+      wait_s=55
+      first=0
+    fi
+    launch_and_shot "$udid" "$bundle" "$scene" "$dest" "$wait_s"
     local size
     size="$(sips -g pixelWidth -g pixelHeight "$dest" | awk '/pixel/ {print $2}' | paste -sd 'x' -)"
-    log "SHOT $dest $size"
+    log "SHOT $dest $size bytes=$(wc -c < "$dest" | tr -d ' ')"
   done
   xcrun simctl shutdown "$udid" >/dev/null 2>&1 || true
+}
+
+capture_mac() {
+  local app="$1"
+  xattr -cr "$app" >/dev/null 2>&1 || true
+  local scene
+  for scene in home read verse listen more; do
+    pkill -f "MillerFamilyBible.app/Contents/MacOS/MillerFamilyBible" >/dev/null 2>&1 || true
+    sleep 1
+    local logf="$OUT/mac-${scene}.log"
+    open -n "$app" --args -MFBScreenshot "$scene" >"$logf" 2>&1 || true
+    sleep 8
+    if ! pgrep -f "MillerFamilyBible.app/Contents/MacOS/MillerFamilyBible" >/dev/null; then
+      log "Mac open did not stay running for $scene; launching the binary."
+      "$app/Contents/MacOS/MillerFamilyBible" -MFBScreenshot "$scene" >>"$logf" 2>&1 &
+    fi
+    sleep 40
+    dest="$OUT/mac-${scene}.png"
+    local wid
+    wid="$(osascript -e 'tell application "System Events" to tell process "MillerFamilyBible" to get id of window 1' 2>/dev/null || true)"
+    if [ -n "$wid" ]; then
+      screencapture -l "$wid" -x "$dest" || screencapture -x "$dest"
+    else
+      log "Mac window id missing for $scene; capturing the screen."
+      screencapture -x "$dest"
+    fi
+    sips -Z 1280 "$dest" >/dev/null
+    sips -p 800 1280 --padColor 3A2720 "$dest" >/dev/null
+    flatten_png "$dest"
+    size="$(sips -g pixelWidth -g pixelHeight "$dest" | awk '/pixel/ {print $2}' | paste -sd 'x' -)"
+    log "SHOT $dest $size bytes=$(wc -c < "$dest" | tr -d ' ')"
+    pkill -f "MillerFamilyBible.app/Contents/MacOS/MillerFamilyBible" >/dev/null 2>&1 || true
+  done
 }
 
 if [ -z "$IOS_APP" ] || [ ! -d "$IOS_APP" ]; then
@@ -76,37 +135,26 @@ fi
 log "Available simulators:"
 xcrun simctl list devices available | tee -a "$REPORT"
 
-# Required today: iPhone Dynamic Island medium, iPad 13-inch.
-# Also capture the sizes named in docs/APPLE-RELEASE.md.
-capture_device "iphone-medium" "iPhone 16 Pro \\(|iPhone 16 \\(|iPhone 15 Pro \\(|iPhone 15 \\(" "$IOS_APP"
-capture_device "iphone-69" "iPhone 16 Pro Max|iPhone 15 Pro Max|iPhone 16 Plus" "$IOS_APP"
-capture_device "iphone-65" "iPhone 14 Plus|iPhone 13 Pro Max|iPhone 11 Pro Max|iPhone XS Max" "$IOS_APP"
-capture_device "ipad-13" "iPad Pro 13-inch|iPad Pro \\(12.9-inch\\)|iPad Air 13-inch" "$IOS_APP"
+# Required now: iPhone Dynamic Island medium, iPad 13-inch, and Mac.
+# Also capture the 6.9-inch size named in docs/APPLE-RELEASE.md.
+capture_device "iphone-medium" "iPhone 16 Pro \\(" "$IOS_APP"
+capture_device "iphone-69" "iPhone 16 Pro Max" "$IOS_APP"
+capture_device "ipad-13" "iPad Pro 13-inch" "$IOS_APP"
 
 if [ -n "$MAC_APP" ] && [ -d "$MAC_APP" ]; then
   log "MAC $MAC_APP"
-  for scene in home read verse listen more; do
-    pkill -f "MillerFamilyBible.app/Contents/MacOS/MillerFamilyBible" >/dev/null 2>&1 || true
-    "$MAC_APP/Contents/MacOS/MillerFamilyBible" -MFBScreenshot "$scene" >/tmp/mfb-mac-$scene.log 2>&1 &
-    sleep 20
-    dest="$OUT/mac-${scene}.png"
-    if screencapture -x "$dest"; then
-      sips -Z 1280 "$dest" >/dev/null
-      sips -p 800 1280 --padColor 3A2720 "$dest" >/dev/null
-      size="$(sips -g pixelWidth -g pixelHeight "$dest" | awk '/pixel/ {print $2}' | paste -sd 'x' -)"
-      log "SHOT $dest $size"
-    else
-      log "SKIP mac-$scene: screencapture failed"
-    fi
-    pkill -f "MillerFamilyBible.app/Contents/MacOS/MillerFamilyBible" >/dev/null 2>&1 || true
-  done
+  capture_mac "$MAC_APP"
 else
   log "SKIP mac: Mac app was not found"
 fi
 
 shots="$(find "$OUT" -name '*.png' | wc -l | tr -d ' ')"
 log "Captured $shots screenshot files."
-if [ "$shots" -lt 5 ]; then
+if [ "$shots" -lt 10 ]; then
   echo "::error::Screenshot capture produced too few images. See $REPORT."
+  exit 1
+fi
+if [ ! -f "$OUT/iphone-medium-home.png" ]; then
+  echo "::error::Required iPhone medium screenshots were not captured."
   exit 1
 fi
