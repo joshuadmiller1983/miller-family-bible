@@ -114,7 +114,16 @@ capture_mac() {
     sleep 40
     dest="$OUT/mac-${scene}.png"
     local wid
-    wid="$(osascript -e 'tell application "System Events" to tell process "MillerFamilyBible" to get id of window 1' 2>/dev/null || true)"
+    wid="$(swift -e 'import CoreGraphics
+let info = CGWindowListCopyWindowInfo([.optionOnScreenOnly, .excludeDesktopElements], kCGNullWindowID) as? [[String: Any]] ?? []
+for window in info {
+  let owner = window[kCGWindowOwnerName as String] as? String ?? ""
+  let layer = window[kCGWindowLayer as String] as? Int ?? -1
+  if owner == "MillerFamilyBible" && layer == 0, let number = window[kCGWindowNumber as String] {
+    print(number)
+    break
+  }
+}' 2>/dev/null || true)"
     if [ -n "$wid" ]; then
       screencapture -l "$wid" -x "$dest" || screencapture -x "$dest"
     else
